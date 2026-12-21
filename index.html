@@ -17,8 +17,11 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700&family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho+B1:wght@700;800&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.min.js","three/addons/":"./assets/vendor/three/addons/"}}</script>
+  <script type="module" src="assets/js/devices.js" onerror="window.dev3dFail && window.dev3dFail()"></script>
   <script>
     // 動きの準備：動きを減らす設定の人には付けない。main.js が3秒以内に動かなければ外して、内容を必ず見せる
     (function (root) {
@@ -50,53 +53,61 @@
 
 <main>
   <!-- 1. ファーストビュー -->
-  <section class="hero">
-    <div class="hero-shape" aria-hidden="true"></div>
+  <section class="hero hero-v3 hero-v4 hero-v5">
     <div class="wrap">
       <div class="hero-text">
-        <p class="hero-lead">会社の「いろは」を、全員に届ける。</p>
-        <h1><span>会社のルールと資料を、</span><span>動画で全員に届ける</span></h1>
-        <p class="hero-sub">動画とクイズで「伝わったか」まで記録する社内ポータル<br><strong>イロハナビ</strong></p>
-        <ul class="hero-points">
-          <li><svg class="icon"><use href="#i-check"/></svg>PDFを入れるだけ</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>誰が見て、理解したかが残る</li>
-          <li><svg class="icon"><use href="#i-check"/></svg>法律で決まった周知も記録つきで</li>
-        </ul>
+        <p class="hero-lead">会社の「いろは」を、全員に届ける</p>
+        <h1><span>会社のルールと資料を、</span><span>動画で<em class="key">全員に届ける</em></span></h1>
+        <p class="hero-sub">PDFを入れるだけで、1〜2分の動画とクイズに。<br><b>誰が見て、理解したか</b>まで記録する社内ポータル、イロハナビ。</p>
         <div class="hero-btns">
           <a class="btn btn-cta btn-lg" href="contact.html?source=trial">14日間 無料で試す<span class="arrow"><svg class="icon"><use href="#i-arrow-right"/></svg></span></a>
           <a class="btn btn-outline btn-lg" href="contact.html?source=meeting"><span>Web商談を予約する<small>30分。その場で御社のPDFを動画に</small></span><span class="arrow"><svg class="icon"><use href="#i-calendar"/></svg></span></a>
-          <a class="text-link" href="contact.html?source=document"><svg class="icon"><use href="#i-download"/></svg>資料をダウンロード（社内で回して検討したい方に）</a>
         </div>
-        <button class="video-entry" type="button" data-open-video>
-          <span class="video-entry-thumb"><img src="assets/media/irohanavi-kaisetsu-poster.jpg" alt=""><span class="play"></span></span>
-          <span><b>解説動画を見る（3分53秒）</b><small>この動画も、イロハナビで作りました</small></span>
-        </button>
+        <p class="hero-note">カード登録なし・14日間無料　｜　<a href="contact.html?source=document">資料をダウンロード</a></p>
       </div>
       <div class="hero-visual">
-        <span class="float-chip"><span class="dot"><svg class="icon"><use href="#i-check"/></svg></span>12人中12人が見ました</span>
-        <div class="mock" data-mock="portal"></div>
-        <div class="mock hero-quiz" data-mock="quiz" data-compact></div>
-        <p class="mock-note">開発中の画面です</p>
+        <div class="dev3d" data-poster="assets/media/irohanavi-kaisetsu-poster.jpg">
+          <canvas aria-hidden="true"></canvas>
+          <div class="dev-fallback" aria-hidden="true">
+            <div class="stage">
+              <div class="stg-win">
+                <div class="demo-bar"><i></i><i></i><i></i><span>イロハナビ</span></div>
+                <div class="stg-drop"><div class="stg-zone"><div class="stg-pdf pdf-card"><span class="pdf-tag">PDF</span><b>サービス紹介.pdf</b><i></i><i></i><i class="s"></i><i></i></div><p>PDFをここに入れる</p></div></div>
+                <div class="stg-proc"><div class="spinner"></div><p class="demo-msg">動画にしています…</p><div class="progress"><span></span></div><ul class="make-list"><li>要点をまとめる</li><li>音声をつける</li><li>確認テストを作る</li></ul></div>
+              </div>
+              <div class="stg-lap"><div class="stg-scr"></div><div class="stg-base"></div></div>
+              <div class="stg-phone">
+                <div class="ph-notch"></div>
+                <div class="ph-screen">
+                  <div class="ph-notif"><span class="dot"><svg class="icon"><use href="#i-bell"/></svg></span><b>動画が届きました</b><small>イロハナビ</small></div>
+                  <div class="ph-video"><img src="assets/media/irohanavi-kaisetsu-poster.jpg" alt=""></div>
+                  <div class="ph-quiz"><small>確認テスト 1/3</small><b>最初に相談するのは？</b><i class="ok">店長に相談する</i><i>後で同僚に話す</i></div>
+                </div>
+              </div>
+              <div class="stg-video"><img src="assets/media/irohanavi-kaisetsu-poster.jpg" alt=""><span class="stg-play"></span><span class="stg-done"><span class="ok"><svg class="icon"><use href="#i-check"/></svg></span>できました</span></div>
+            </div>
+          </div>
+        </div>
+        <p class="sr-only">PDFを入れると動画ができあがり、パソコンとスマホに届く様子</p>
+        <div class="dev-cap">
+          <button class="dev-play" type="button" data-open-video><span class="dev-play-ic" aria-hidden="true"></span>解説動画を再生する<small>3分53秒</small></button>
+          <p>パソコンの画面を押しても再生できます<small>開発中の画面をもとにした説明用の動きです。スマホでの視聴は準備中です</small></p>
+        </div>
+        <script>
+          // 立体が出せないとき（WebGL がない・6秒たっても準備できない）は、平面の見本に切りかえる
+          (function () {
+            var h = document.querySelector(".dev3d"), gl = null;
+            if (!h) return;
+            try { var c = document.createElement("canvas"); gl = c.getContext("webgl2") || c.getContext("webgl"); } catch (e) {}
+            window.dev3dFail = function () { if (!h.classList.contains("is-ready")) h.classList.add("is-failed"); };
+            if (!gl) window.dev3dFail(); else setTimeout(window.dev3dFail, 6000);
+            h.querySelector(".dev-fallback").addEventListener("click", function () { var b = document.querySelector(".dev-play"); if (b) b.click(); });
+          })();
+        </script>
       </div>
     </div>
   </section>
 
-  <!-- 課題の帯 -->
-  <section class="issues">
-    <div class="wrap">
-      <h2>イロハナビで<br><mark>解決できる</mark><br>こんな課題</h2>
-      <div class="issues-grid">
-        <a class="issue" href="#features">同じ説明を何度もする<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#features">誰が読んだか分からない<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#problems">資料の場所が分からない<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#problems">長くて読まれない<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#law">義務の周知が不安<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#features">作る時間も人もいない<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#features">新人教育に手が回らない<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-        <a class="issue" href="#features">改定のたびに配り直し<svg class="icon"><use href="#i-arrow-right"/></svg></a>
-      </div>
-    </div>
-  </section>
 
   <!-- 2. こんなお悩みはありませんか -->
   <section class="sec sec-alt" id="problems">
