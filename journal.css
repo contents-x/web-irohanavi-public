@@ -241,3 +241,6 @@ body:has(.reading) .crumb{width:min(89%,760px);gap:.3rem 1rem}
  body:has(.reading) .crumb a:last-of-type:after{display:none}
  .reading .direct-answer{margin-top:1.35rem}
 }
+
+.reading .doc-section p a.context-link{color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
+.reading .doc-section p a.context-link:is(:hover,:focus-visible){text-decoration-thickness:2px}

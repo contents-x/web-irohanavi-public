@@ -1,10 +1,32 @@
 // Public marketing pages use stills from the development build. No employee records are stored here.
 (()=>{
  const playAt=(v,t)=>{v.currentTime=t;v.play().catch(()=>v.focus())};
+ // Keep shareable timestamps independent of playback and quiz progress.
+ const wireTimes=(player,controls,fragment)=>{
+   const value=query.get('t');
+   let selected=false;
+   const initial=()=>{
+     if(!selected && value!==null && /^\d{1,3}$/.test(value) && Number(value)<player.duration) player.currentTime=Number(value);
+   };
+   if(player.readyState>=1)initial();
+   else player.addEventListener('loadedmetadata',initial,{once:true});
+   controls.forEach(el=>el.addEventListener('click',e=>{
+     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button>0)return;
+     e.preventDefault();
+     selected=true;
+     const t=Number(el.dataset.jump ?? el.dataset.chapter ?? el.dataset.lessonTime);
+     const url=new URL(location.href);
+     url.searchParams.set('t',String(t));
+     url.hash=fragment;
+     if(location.protocol==='https:'||location.protocol==='http:')history.replaceState(history.state,'',url);
+     playAt(player,t);
+     if(el.tagName==='A'||matchMedia('(max-width:800px)').matches)player.scrollIntoView({block:'center'});
+   }));
+ };
  const walk=$('#walkthrough');
  if(walk){
    const chapters=$$('[data-jump]');
-   chapters.forEach(b=>b.onclick=()=>{playAt(walk,Number(b.dataset.jump));if(matchMedia('(max-width:800px)').matches) walk.scrollIntoView({block:'center'})});
+   wireTimes(walk,[...chapters,...$$('[data-chapter]')],'tour');
    walk.ontimeupdate=()=>{
       const index=chapters.filter(b=>Number(b.dataset.jump)<=walk.currentTime).length-1;
       chapters.forEach((b,i)=>{if(index===i)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
@@ -13,7 +35,7 @@
  $$('[data-tour]').forEach(b=>b.addEventListener('click',e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey)return;
     e.preventDefault();
-    openModal('movie-dialog','社内ポータルの操作動画',`<video playsinline controls muted src="assets/screens/tour.mp4" poster="assets/screens/home.jpg" aria-label="社員が資料を探して研修を見直す操作例"></video><div class="player-meta"><p>開発デモの操作例です。社員名・規程・記録は架空です。音声はありません。</p></div><a href="portal.html#tour" class="more-movies">場面ごとの説明を見る</a>`);
+    openModal('movie-dialog','社内ポータルの操作動画',`<video playsinline controls muted preload="metadata" src="assets/screens/tour.mp4" poster="assets/screens/home.jpg" aria-label="社員が資料を探して研修を見直す操作例"></video><div class="player-meta"><p>開発デモの操作例です。社員名・規程・記録は架空です。音声はありません。</p></div><a href="portal.html#tour" class="more-movies">場面ごとの説明を見る</a>`);
     $('video',body).play().catch(()=>{});
  }));
  $$('[data-enlarge]').forEach(b=>b.addEventListener('click',()=>{
@@ -26,7 +48,9 @@
  $('#lesson-title').textContent=m.title;
  $('#lesson-caption').textContent=m.subtitle+'（'+m.length.split(':')[0]+'分'+Number(m.length.split(':')[1])+'秒）。'+(topic==='03'?'この教材は申請期限を30日以内とした規程の例です。ポータルの変更点紹介とは異なる設定です。':'見終えたら確認テストへお進みください。');
  video.poster='assets/'+topic+'.jpg';
- video.src='assets/'+topic+'.mp4';
+ const source='assets/'+topic+'.mp4';
+ if(video.getAttribute('src')!==source)video.src=source;
+ wireTimes(video,$$('[data-lesson-time]').filter(a=>a.dataset.lessonId===topic),'learning');
  video.setAttribute('aria-label',m.title);
  function progress(){
    if(!Number.isFinite(video.duration)||!video.duration)return;

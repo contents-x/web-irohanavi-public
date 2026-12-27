@@ -484,3 +484,37 @@ dl,dd,dt{margin:0}
  .price-cards small{font-size:.75rem}
 }
 
+
+/* Comparing options and estimating a six-month budget */
+.overview-lead a,.guide-links a {color:var(--blueDeep);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.23em}
+.decision-guide{padding-block:var(--pagepad);color:var(--copy)}
+.decision-guide .wrap{max-width:960px}
+.decision-guide h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.55;letter-spacing:.01em;color:var(--navy);text-wrap:balance}
+.decision-guide p{line-height:2;margin-top:1.25rem}
+.decision-guide table{font-size:1rem;line-height:1.75;table-layout:fixed;border-spacing:0;text-align:left;width:100%;margin:1.75rem auto;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:white}
+.decision-guide caption{text-align:left;padding:0 0 .75rem;color:var(--sub);font-size:.94rem}
+.decision-guide th,.decision-guide td{padding:1rem 1.15rem;vertical-align:top}
+.decision-guide thead{background:var(--navy);color:white}
+.decision-guide thead th:first-child{width:28%}
+.decision-guide thead th:nth-child(2){width:24%}
+.decision-guide tbody th{color:var(--navy);background:#f4f8ff}
+.decision-guide tbody :is(th,td){border-top:1px solid var(--rule)}
+.decision-guide .cost-table :is(th,td){width:33.333%;text-align:right;font-variant-numeric:tabular-nums}
+.decision-guide .cost-table th:first-child{text-align:left}
+.decision-guide strong{color:var(--blueDeep)}
+#cost-example{border-bottom:1px solid var(--rule)}
+.guide-links{display:flex;flex-wrap:wrap;gap:.6rem 1.8rem;margin-top:1.5rem;font-size:.96rem;font-weight:700}
+.guide-links a:hover{color:var(--navy)}
+#faq-groups details:target{scroll-margin-top:1rem;outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:700px){
+ .decision-guide table{font-size:clamp(.78rem,3.52vw,.95rem);letter-spacing:0;line-height:1.65;border-radius:10px}
+ .decision-guide th,.decision-guide td{padding:.85rem .42rem}
+ .decision-guide thead th:nth-child(2){width:27%}
+ .decision-guide .cost-table th:nth-child(2){width:31%}
+ .decision-guide .cost-table th:last-child{width:37%}
+ .guide-links{flex-direction:column;align-items:flex-start}
+ .overview-lead{text-align:left}
+}
+@media print{.decision-guide,.guide-links{display:none}}
+
+.timeline article .text-link,.full-videos .entry>div>.text-link{margin-top:.7rem}

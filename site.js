@@ -7,13 +7,13 @@ const replaceQuery=(key,val)=>{
 $$('[data-print]').forEach(btn=>btn.addEventListener('click',()=>window.print()));
 if($('.scenario')){
   const buttons=$$('[data-scene]');
-  const activate=btn=>{
+  const activate=(btn,update=true)=>{
     press(buttons,btn);
     $$('.scenario').forEach(s=>s.hidden=s.id!=='scene-'+btn.dataset.scene);
-    replaceQuery('scene',btn.dataset.scene);
+    if(update)replaceQuery('scene',btn.dataset.scene);
   };
   buttons.forEach(b=>b.addEventListener('click',()=>activate(b)));
-  activate(buttons.find(btn=>btn.dataset.scene===query.get('scene'))||buttons[0]);
+  activate(buttons.find(btn=>btn.dataset.scene===query.get('scene'))||buttons[0],false);
 }
 if($('#people')){
   const people=$('#people'),range=$('#slider'),months=$('#months'),qty=$('#exports'),target=$('#breakdown'),go=$('.estimate-link');
@@ -24,7 +24,7 @@ if($('#people')){
     const value=query.get(key);
     if(value!==null && /^\d+$/.test(value) && +value>=+el.min && +value<=+el.max)el.value=value;
   }
-  const refresh=()=>{
+  const refresh=(update=true)=>{
     const users=Number(people.value),duration=Number(months.value),files=Number(qty.value);
     const invalid=[people,months,qty].find(el=>!el.validity.valid);
     go.href='contact.html?source=estimate';
@@ -37,7 +37,7 @@ if($('#people')){
     path.searchParams.set('people',users);
     path.searchParams.set('months',duration);
     path.searchParams.set('files',files);
-    history.replaceState(null,'',path);
+    if(update)history.replaceState(null,'',path);
     const tier=prices.find(plan=>plan.seats>=users);
     $$('.price-cards>div').forEach((el,i)=>el.classList.toggle('selected',prices[i]===tier));
     go.href+=`&people=${users}&months=${duration}&files=${files}`;
@@ -53,9 +53,9 @@ if($('#people')){
   };
   range.addEventListener('input',()=>{people.value=range.value;refresh()});
   [people,months,qty].forEach(el=>el.addEventListener('input',refresh));
-  refresh();
+  refresh(false);
 }
-if($('#prepare')){
+if($('#prepare .checklist')){
   const checks=$$('.checklist input');
   const show=()=>{
     const n=checks.filter(c=>c.checked).length;
@@ -93,6 +93,15 @@ if($('#faq-search')){
   $('#search-clear').addEventListener('click',()=>{search.value='';choose(categories[0]);search.focus()});
   search.addEventListener('input',filterFaq);
   choose(categories.find(b=>b.dataset.category===query.get('category'))||categories[0]);
+  const showAnswer=()=>{
+    const answer=document.getElementById(location.hash.slice(1));
+    if(!answer?.matches('#faq-groups details'))return;
+    if(answer.hidden){search.value='';choose(categories[0])}
+    answer.open=true;
+    requestAnimationFrame(()=>answer.scrollIntoView({block:'start'}));
+  };
+  window.addEventListener('hashchange',showAnswer);
+  showAnswer();
 }
 
 if($('#contact-form')){

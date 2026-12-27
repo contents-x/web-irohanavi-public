@@ -11,11 +11,6 @@ const movies = [
   {id:'05', type:'talk',title:'対話で読み解く都税の仕組み',subtitle:'自民党様',length:'2:59'},
   {id:'06', type:'talk',title:'対話で伝える社長のメッセージ',subtitle:'金沢東工様',length:'2:45'}
 ];
-const movieCard = m => `<button data-video="${m.id}" class="movie" data-format="${m.type}" aria-label="${m.title}を再生">
-  <span class="thumbnail"><img src="assets/${m.id}.jpg" width="800" height="450" loading="lazy" alt="">${play}<span class="time">${m.length}</span></span>
-  <strong>${m.title}</strong><span class="kind">${m.subtitle}</span>
-</button>`;
-if($('#videos')&&!$('#videos').hasAttribute('data-full')) $('#videos').innerHTML = movies.map(movieCard).join('');
 function press(buttons, selected) {
   buttons.forEach(btn => btn.setAttribute('aria-pressed',String(btn === selected)));
 }
