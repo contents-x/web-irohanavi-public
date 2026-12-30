@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://irohanavi.jp/</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/home.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/compare.jpg</image:loc></image:image>
   </url>
@@ -89,7 +89,7 @@
     <loc>https://irohanavi.jp/company.html</loc><lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/column.html</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/column.html</loc><lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://irohanavi.jp/column-unopened.html</loc><lastmod>2026-12-27</lastmod>
@@ -104,7 +104,7 @@
     <image:image><image:loc>https://irohanavi.jp/assets/column/firstweek.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://irohanavi.jp/column-portal.html</loc><lastmod>2026-12-27</lastmod>
+    <loc>https://irohanavi.jp/column-portal.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/column/portal.webp</image:loc></image:image>
   </url>
   <url>
@@ -116,7 +116,7 @@
     <image:image><image:loc>https://irohanavi.jp/assets/column/questions.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://irohanavi.jp/column-manual.html</loc><lastmod>2026-12-27</lastmod>
+    <loc>https://irohanavi.jp/column-manual.html</loc><lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/column/manual.webp</image:loc></image:image>
   </url>
   <url>
@@ -130,5 +130,13 @@
   <url>
     <loc>https://irohanavi.jp/column-ignored.html</loc><lastmod>2026-12-27</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/column/ignored.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://irohanavi.jp/column-training-captions.html</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://irohanavi.jp/assets/column/training-captions.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://irohanavi.jp/column-portal-editors.html</loc><lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://irohanavi.jp/assets/column/portal-editors.webp</image:loc></image:image>
   </url>
 </urlset>
