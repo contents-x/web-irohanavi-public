@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <title>イロハナビ｜お役立ちコラム</title>
+  <id>https://irohanavi.jp/feed.xml</id>
+  <link rel="self" type="application/atom+xml" href="https://irohanavi.jp/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://irohanavi.jp/column.html" />
+  <author>
+    <name>Contents X株式会社</name>
+  </author>
+  <updated>2027-01-01T00:00:00+09:00</updated>
+  <entry>
+    <title type="text">社内ポータルの編集権限は誰に渡す？ 異動時の点検表と引き継ぎ文例</title>
+    <id>https://irohanavi.jp/column-portal-editors.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-portal-editors.html" />
+    <published>2026-12-30T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">社内ポータルの編集担当と公開担当をどう決めるか。総務の担当者が異動する日に社内便の締め切りが変わる例で、後任が試す操作、前任の権限を見直す場所、引き継ぎの文例を紹介します。</summary>
+  </entry>
+  <entry>
+    <title type="text">研修動画の字幕の作り方｜自動字幕の修正例と音を消して確かめる手順</title>
+    <id>https://irohanavi.jp/column-training-captions.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-training-captions.html" />
+    <published>2026-12-30T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">「もう一度読み取らないでください」が逆の意味になったら？ 備品の貸し出しを教える研修動画を例に、自動字幕の修正前後、操作音の書き方、音を消して試すときの質問例を紹介します。</summary>
+  </entry>
+  <entry>
+    <title type="text">社内ポータルが見られない理由と改善方法｜店舗のシフト交代申請を例に</title>
+    <id>https://irohanavi.jp/column-ignored.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-ignored.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">店舗でシフト交代を申請する場面から、端末や権限の問題、検索で見つからない原因、店長に直接聞く理由を調べます。閲覧人数が変わらなくても改善を確かめられる集計例つきです。</summary>
+  </entry>
+  <entry>
+    <title type="text">社内のお知らせの未閲覧者を確認する方法｜再案内の文例つき</title>
+    <id>https://irohanavi.jp/column-unopened.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-unopened.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">お知らせを配った8人のうち、開いたのは5人。残り3人が同じ部署にいたら、何を確かめるべきでしょうか。集計の手順、再案内の文例、翌日の報告まで解説します。</summary>
+  </entry>
+  <entry>
+    <title type="text">研修動画の視聴完了と理解度はどう違う？ 受講率とテスト結果の読み方</title>
+    <id>https://irohanavi.jp/column-watched.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-watched.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">研修対象10人のうち、視聴完了7人、受験5人、全問正解3人。この結果から何が言えるでしょうか。未受験者への連絡と、誤答した社員への教え方を分けて解説します。</summary>
+  </entry>
+  <entry>
+    <title type="text">新人研修で電話応対をどう教える？ 最初の1週間の計画と会話例</title>
+    <id>https://irohanavi.jp/column-firstweek.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-firstweek.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">新人に電話応対を教える5日間の計画例です。相手役がわざと番号を言わない練習や、伝言メモを使って翌週に任せる範囲を決める方法を紹介します。</summary>
+  </entry>
+  <entry>
+    <title type="text">社内ポータルに何を載せる？ 総務への問い合わせから選ぶ掲載例</title>
+    <id>https://irohanavi.jp/column-portal.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-portal.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">社内ポータルに最初に載せる内容を、問い合わせの記録から選ぶ方法。交通費・打刻忘れ・会議室の例で、見出し、記入例、相談先の置き方を解説します。</summary>
+  </entry>
+  <entry>
+    <title type="text">新人への教え方が先輩によって違うときの引き継ぎ方｜見積もりの判断表</title>
+    <id>https://irohanavi.jp/column-handover.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-handover.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">見積もり依頼を題材に、先輩の指示が食い違う理由を探り、誰がどこまで判断するかを整理します。値引きと新商品が重なるときの対応例も紹介します。</summary>
+  </entry>
+  <entry>
+    <title type="text">研修の確認テストの作り方｜経費精算の設問例と正解・解説</title>
+    <id>https://irohanavi.jp/column-questions.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-questions.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">経費精算を例に、研修の確認テストを作る手順を紹介します。1万円ちょうどの会食と領収書の紛失について、設問・選択肢・正解・解説を掲載しています。</summary>
+  </entry>
+  <entry>
+    <title type="text">紙と動画のマニュアルはどう使い分ける？ 接客の手順書で比較</title>
+    <id>https://irohanavi.jp/column-manual.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-manual.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">予約変更の電話を例に、紙と動画のマニュアルの使い分けを比較。受付の手元に置く項目、収録する会話、営業時間や料金の変更時に直す場所がわかります。</summary>
+  </entry>
+  <entry>
+    <title type="text">ベテランの暗黙知を引き出す質問の仕方｜検品の聞き取り例</title>
+    <id>https://irohanavi.jp/column-knowhow.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-knowhow.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">ベテランが検品中、一箱だけ脇に置いた理由とは。「何となく」を具体的な作業手順に変える質問と、3個と3箱を見分ける聞き取り例を紹介します。</summary>
+  </entry>
+  <entry>
+    <title type="text">共有フォルダと社内ポータルの違いは？ 申請書を二重管理しない方法</title>
+    <id>https://irohanavi.jp/column-folder.html</id>
+    <link rel="alternate" type="text/html" href="https://irohanavi.jp/column-folder.html" />
+    <published>2026-12-27T00:00:00+09:00</published>
+    <updated>2027-01-01T00:00:00+09:00</updated>
+    <summary type="text">共有フォルダの整理だけで済む場合と、社内ポータルの併用が役立つ場合を比較。申請書の原本を二重に持たず、変更日に正しい版が開くかを確認します。</summary>
+  </entry>
+</feed>

@@ -104,3 +104,8 @@ body .paper-cover:after{display:none}
 .tour-transcript ol{list-style:none;padding:0 0 .6rem;max-width:53rem}
 .tour-transcript li{margin:0 0 1.3em;color:var(--copy);line-height:1.9}
 .tour-transcript b{display:block;color:var(--navy);margin:0 0 .25em}
+
+@media (scripting:none){
+ .lesson-top [data-topic],.lesson-grid .watch-line,.lesson-grid #quiz,.lesson-links [href="#quiz"],.tour-layout .chapters,.practice-rewind{display:none!important}
+ .lesson-grid,.tour-layout{display:block;max-width:50rem;margin-inline:auto}
+}

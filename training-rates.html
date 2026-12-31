@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<title>研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ</title>
+<meta name="description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<link rel="icon" href="assets/logo.svg">
+<link rel="preload" as="font" href="assets/jp-bold.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="main.css">
+<script src="main.js" defer></script>
+<link rel="stylesheet" href="site.css?v=20270101-info">
+<link rel="stylesheet" href="product.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="journal.css">
+<link rel="canonical" href="https://irohanavi.jp/training-rates.html">
+<meta property="og:site_name" content="イロハナビ">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://irohanavi.jp/training-rates.html">
+<meta property="og:title" content="研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ">
+<meta property="og:description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<meta property="og:image" content="https://irohanavi.jp/assets/screens/history.jpg">
+<meta property="og:image:alt" content="研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧">
+<meta property="og:image:width" content="1363">
+<meta property="og:image:height" content="936">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ">
+<meta name="twitter:description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<meta name="twitter:image" content="https://irohanavi.jp/assets/screens/history.jpg">
+<meta name="twitter:image:alt" content="研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://irohanavi.jp/#company","name":"Contents X株式会社","url":"https://irohanavi.jp/company.html","sameAs":["https://contentsx.jp/"],"telephone":"+81-3-6261-0764","email":"office@contentsx.jp","foundingDate":"2026-03-03","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"目黒区","streetAddress":"中目黒1-8-8 目黒F2ビル1F"},"legalName":"Contents X株式会社"},{"@type":"WebSite","@id":"https://irohanavi.jp/#site","name":"イロハナビ","url":"https://irohanavi.jp/","inLanguage":"ja-JP","publisher":{"@id":"https://irohanavi.jp/#company"},"alternateName":"irohanavi.jp"},{"@type":"BreadcrumbList","@id":"https://irohanavi.jp/training-rates.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://irohanavi.jp/"},{"@type":"ListItem","position":2,"name":"機能紹介","item":"https://irohanavi.jp/features.html"},{"@type":"ListItem","position":3,"name":"研修の視聴完了率と合格率の計算","item":"https://irohanavi.jp/training-rates.html"}]},{"@type":"WebPage","@id":"https://irohanavi.jp/training-rates.html#page","url":"https://irohanavi.jp/training-rates.html","name":"研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ","description":"研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。","inLanguage":"ja-JP","isPartOf":{"@id":"https://irohanavi.jp/#site"},"breadcrumb":{"@id":"https://irohanavi.jp/training-rates.html#crumbs"},"dateModified":"2027-01-01","datePublished":"2027-01-01","publisher":{"@id":"https://irohanavi.jp/#company"},"citation":"https://manabi-naoshi.mhlw.go.jp/guideline/","primaryImageOfPage":{"@type":"ImageObject","url":"https://irohanavi.jp/assets/screens/history.jpg","caption":"研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧","width":1363,"height":936}}]}</script>
+<link rel="stylesheet" href="insights.css">
+<script src="training-rates.js" defer></script>
+</head>
+<body class="subpage p-training-rates">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+<defs>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="talk" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.4"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.75a1 1 0 0 1 1.5-.85l11.4 7.25a1 1 0 0 1 0 1.7L8.5 20.1a1 1 0 0 1-1.5-.85Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7" stroke-width="3.4"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5M7.5 10.5h6m-3-3v6"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 2.5 2.5L16 13"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4.5 12h15M12 4.5v15"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5.8 3H9l1.5 5-2.3 2.2c1.6 3.2 2.8 4.4 6 6l2.2-2.3 4.6 1.6V19c0 1.4-1 2.3-2.5 2.1C10 20 4 14 2.9 5.5 2.7 4 3.6 3 5.8 3Z"/></symbol>
+  <symbol id="quiz-icon" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1.7" fill="white"/><path d="m8 14 3 3 5-6"/></symbol>
+  <symbol id="lines" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V2h12v6M6 17H3V8h18v9h-3M6 14h12v8H6zM6 11h1"/></symbol>
+  <symbol id="layers" viewBox="0 0 24 24"><path d="M12 3 1.5 8.5 12 14l10.5-5.5L12 3Zm-10 10L12 18l10-5M2 17l10 5 10-5"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="header">
+  <div class="topbar">
+    <a href="./" class="brand" aria-label="イロハナビ トップ"><img src="assets/logo.svg" width="49" height="49" alt="">イロハナビ</a>
+    <nav class="nav" id="nav" aria-label="メイン">
+      <a href="portal.html">社内ポータル</a>
+      <a href="features.html">機能紹介</a>
+      <a href="scenes.html">活用シーン</a>
+      <a href="pricing.html">料金プラン</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">よくある質問</a>
+      <a class="mobile-link" href="movies.html">動画サンプル</a><a class="mobile-link" href="flow.html">導入の流れ</a>
+      <a class="mobile-link" href="lesson.html">動画と確認テストを体験</a>
+      <a class="mobile-link" href="contact.html?source=meeting">オンラインで相談する</a>
+      <a class="mobile-link" href="contact.html?source=video">動画を1本無料で作る</a>
+    </nav>
+    <div class="head-btns">
+      <a class="btn outline" href="contact.html?source=document"><svg class="ic"><use href="#download"/></svg>資料を請求する</a>
+      <a class="btn solid" href="contact.html?source=video"><svg class="ic"><use href="#play"/></svg>動画1本無料</a>
+    </div>
+    <button class="menu" type="button" aria-label="メニューを開く" aria-controls="nav" aria-expanded="false"><svg class="ic"><use href="#lines"/></svg></button>
+  </div>
+</header>
+<main id="main">
+ <nav class="crumb wrap" aria-label="パンくず"><a href="./">トップ</a><a href="features.html">機能紹介</a><span aria-current="page">研修の視聴完了率と合格率の計算</span></nav>
+<div class="ins-wrap">
+<header class="ins-intro">
+ <p class="ins-label">研修担当者のための計算ツール</p>
+ <h1>研修の視聴完了率と<br><em>テスト合格率を計算</em></h1>
+ <p>視聴完了率は「最後まで見た人数 ÷ 研修の対象人数」、テスト合格率は「合格した人数 ÷ 受験した人数」です。対象者全体のうち何人が合格したかも、分けて確認できます。</p>
+</header>
+<section class="ins-lab" id="calculate" aria-labelledby="lab-title">
+ <div class="ins-entry">
+  <h2 id="lab-title">研修の人数を入力</h2>
+  <p id="lab-hint">視聴完了後に受験する研修が対象です。再受験した人は1人として数えます。</p>
+  <div class="ins-fields" role="group" aria-label="集計した人数" aria-describedby="lab-hint">
+   <label>対象者<input type="number" inputmode="numeric" min="1" max="999999" value="30" id="assigned" required><span>名</span></label>
+   <label>うち視聴を開始<input type="number" inputmode="numeric" min="0" max="999999" value="28" id="started" required><span>名</span></label>
+   <label>うち視聴を完了<input type="number" inputmode="numeric" min="0" max="999999" value="18" id="finished" required><span>名</span></label>
+   <label>うちテストを受験<input type="number" inputmode="numeric" min="0" max="999999" value="15" id="tested" required><span>名</span></label>
+   <label>うち合格<input type="number" inputmode="numeric" min="0" max="999999" value="12" id="passed" required><span>名</span></label>
+  </div>
+  <p class="ins-small">初期値は架空の研修例です。入力した人数はこの画面内で計算し、外部に送信しません。</p>
+  <button type="button" class="text-link" id="lab-reset" hidden>30名の例に戻す</button>
+ </div>
+ <div class="ins-results" aria-live="polite" aria-atomic="true">
+  <h2>集計結果</h2>
+  <p id="lab-error" hidden></p>
+  <div id="lab-out">
+   <dl>
+    <div><dt>視聴完了率</dt><dd><small>18 / 30名</small><b>60%</b></dd></div>
+    <div><dt>テスト合格率</dt><dd><small>12 / 15名</small><b>80%</b></dd></div>
+    <div><dt>対象者全体の合格割合</dt><dd><small>12 / 30名</small><b>40%</b></dd></div>
+   </dl>
+   <h3>次に確認する人の内訳</h3>
+   <div class="ins-strip" aria-hidden="true"><i style="flex-grow:2"></i><i style="flex-grow:10"></i><i style="flex-grow:3"></i><i style="flex-grow:3"></i><i style="flex-grow:12"></i></div>
+   <ul class="ins-legend"><li>未視聴 <b>2名</b></li><li>視聴途中 <b>10名</b></li><li>未受験 <b>3名</b></li><li>受験済み・未合格 <b>3名</b></li><li>合格 <b>12名</b></li></ul>
+   <p id="lab-summary">対象30名中、視聴完了18名、受験15名、合格12名です。視聴途中の10名には、再生を止めた場面や受講時間を確認します。</p>
+   <button type="button" class="text-link" id="lab-print" hidden>結果を印刷する</button>
+  </div>
+  <noscript>上の結果は30名の計算例です。人数を変更するにはJavaScriptを有効にしてください。</noscript>
+ </div>
+</section>
+<div class="ins-read">
+ <section id="formula">
+  <h2>受講率と修了率は、どう違う？</h2>
+  <p>社内で「受講」と呼ぶのは、動画を開いた段階でしょうか。最後まで見た段階でしょうか。30名のうち28名が視聴を始め、18名が最後まで見た場合、受講率は定義によって93.3％にも60％にもなります。報告には、何を数えたかを添えます。</p>
+  <table><caption>30名の研修で15名が受験し、12名が合格した例</caption><thead><tr><th scope="col">指標</th><th scope="col">計算式</th><th scope="col">割合</th></tr></thead>
+   <tbody>
+    <tr><th scope="row">視聴開始率</th><td>開始28名 ÷ 対象30名</td><td>93.3％</td></tr>
+    <tr><th scope="row">視聴完了率</th><td>完了18名 ÷ 対象30名</td><td>60％</td></tr>
+    <tr><th scope="row">完了者の受験率</th><td>受験15名 ÷ 完了18名</td><td>83.3％</td></tr>
+    <tr><th scope="row">テスト合格率</th><td>合格12名 ÷ 受験15名</td><td>80％</td></tr>
+    <tr><th scope="row">研修修了率<span>合格を修了条件とした場合</span></th><td>合格12名 ÷ 対象30名</td><td>40％</td></tr>
+   </tbody>
+  </table>
+  <p class="ins-small">比率は百分率で小数第2位を四捨五入。分母が0名のときは「算出不可」と表示します。</p>
+  <p>受験者の8割が合格しても、全員に対する合格割合は4割です。「80％が理解した」と報告すると、未受験者の状況が伝わりません。対象者、集計日、修了条件を決めて、<strong>何人中の何人か</strong>を記録しましょう。</p>
+ </section>
+ <section id="follow">
+  <h2>同じ12名の合格でも、次の対応は変わります</h2>
+  <p>30名全員が受験して12名しか合格していなければ、まず18名の誤答を設問ごとに比べます。一方、受験した12名が全員合格しているなら、残る18名がテストまで進めない理由を探ります。</p>
+  <dl class="ins-def">
+   <div><dt>未視聴</dt><dd>案内が届いた日時と、対象者の権限で動画が開けるかを確認。研修ページへの直接のリンクを添えて案内します。</dd></div>
+   <div><dt>視聴途中</dt><dd>中断した時刻を確認。同じ場面で複数人が止まっていたら、その場面の説明や再生環境を確かめます。</dd></div>
+   <div><dt>視聴完了・未受験</dt><dd>確認テストの入口と締め切りを伝えます。回答を送信できたかも確認します。</dd></div>
+   <div><dt>受験済み・未合格</dt><dd>誤った設問に関係する場面を見直し、条件を一つ変えた例でも判断できるかを確認します。</dd></div>
+  </dl>
+ </section>
+ <section><h2>集計で迷いやすいこと</h2>
+  <h3>再受験で合格した社員をどう数えますか？</h3>
+  <p>この計算では集計日までに一度でも合格した社員を合格者として1名だけ数えます。1回目で間違えた人数を把握したいときは、初回の回答だけを別に集計します。</p>
+  <h3>合格したら、仕事でもできると言えますか？</h3>
+  <p>テストで確認できるのは、その設問に答えられたことです。経費精算なら、実際の申請で書類の不足に気づけたか、差し戻しの理由がどう変わったかを確認しましょう。</p>
+  <p>イロハナビでは、動画の視聴状況と確認テストの結果を社員ごとに確認できます。この計算ツールでは、すでに集計した人数を使って内訳を確かめられます。</p>
+  <nav class="ins-links" aria-label="学習管理の関連ページ"><a href="features.html#learning">学習管理の画面を見る</a><a href="column-watched.html">上司への報告例を読む</a><a href="column-questions.html">確認テストを作る手順</a><a href="lesson.html">研修動画とテストを体験</a></nav>
+  <p class="ins-source">実務での確認については、厚生労働省「<a href="https://manabi-naoshi.mhlw.go.jp/guideline/">職場における学び・学び直し促進ガイドライン</a>」のステップ5を参照。人数と計算はこのページ独自の例です。</p>
+ </section>
+</div>
+</div>
+
+ <section class="contact">
+    <div class="wrap">
+      <h2>御社の資料から、<wbr><span>動画を1本無料で制作。</span></h2>
+      <p>入社時の説明や経費精算の手順など、社員に伝えたいテーマをお聞かせください。</p>
+      <div class="cta-row">
+        <a class="btn yellow" href="contact.html?source=video">動画を1本無料で作る</a>
+        <a class="btn light" href="contact.html?source=document"><svg class="ic"><use href="#download"/></svg>資料を請求する</a>
+      </div>
+      <a class="booking" href="contact.html?source=meeting"><svg class="ic"><use href="#calendar"/></svg>オンライン相談を申し込む（30分）</a>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div><a href="./" class="brand"><img src="assets/logo.svg" width="44" height="44" alt="">イロハナビ</a><p>運営会社　<a href="https://contentsx.jp/">Contents X株式会社</a></p></div>
+      <div><a href="features.html">機能紹介</a><a href="portal.html">社内ポータル</a><a href="scenes.html">活用シーン</a><a href="movies.html">動画サンプル</a><a href="lesson.html">確認テスト体験</a></div>
+      <div><a href="column.html">コラム一覧</a><a href="column-ignored.html">ポータルの改善</a><a href="column-unopened.html">社内のお知らせ</a><a href="column-watched.html">視聴記録の読み方</a><a href="training-rates.html">研修結果の計算</a></div>
+      <div><a href="portal.html#catalogue">掲載例を探す</a><a href="flow.html">導入の流れ</a><a href="pricing.html">料金プラン</a><a href="faq.html">よくある質問</a><a href="contact.html">お問い合わせ</a></div>
+      <div><a href="company.html">会社概要</a><a href="tel:0362610764" class="tel"><svg class="ic"><use href="#phone"/></svg>03-6261-0764</a><a href="mailto:office@contentsx.jp">office@contentsx.jp</a></div>
+    </div>
+    <div class="legal"><small>© Contents X Inc.</small><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a></div>
+  </div>
+</footer>
+<dialog class="modal" aria-labelledby="dialog-title">
+  <div class="modal-inner">
+    <div class="modal-head"><h2 id="dialog-title"></h2><button class="dismiss" aria-label="閉じる" autofocus><svg class="ic"><use href="#close"/></svg></button></div>
+    <div id="modal-body"></div>
+  </div>
+</dialog>
+</body>
+</html>

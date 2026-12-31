@@ -4,6 +4,8 @@
  // Keep shareable timestamps independent of playback and quiz progress.
  const wireTimes=(player,controls,fragment)=>{
    const value=query.get('t');
+   // A direct link to a chapter still needs metadata immediately.
+   if(value!==null && /^\d{1,3}$/.test(value) && player.preload==='none')player.preload='metadata';
    let selected=false;
    const initial=()=>{
      if(!selected && value!==null && /^\d{1,3}$/.test(value) && Number(value)<player.duration) player.currentTime=Number(value);

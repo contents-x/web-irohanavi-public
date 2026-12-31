@@ -139,3 +139,13 @@
  .ih-heading h2{font-size:clamp(1.31rem,6.3vw,1.6rem)}
  .ih-heading>p{font-size:.965rem;text-wrap:pretty}
 }
+
+/* All panels stay readable on browsers without JavaScript. */
+@media (scripting:none){
+ .ih-switch{display:block;max-width:46rem;margin-inline:auto}
+ .ih-switch .ih-tabs,.ih-check div[role=group],.ih-switch [data-frame] span,.sel-listen,.rr-branches i,.rr-qa span:first-of-type,.library .filter{display:none!important}
+ .ih-switch .ih-panels,.ih-switch .ih-panels>article[hidden],.ih-switch .ih-result>div[hidden],.ih-switch .ih-byline,.sel-cast .sel-script[hidden],.rr-branches .rr-qa span[hidden]{display:block!important}
+ .ih-switch .ih-panels>article+article{border-top:1px solid var(--rule)}
+ .ih-switch .ih-byline{color:var(--blueDeep);font-weight:700;margin-bottom:.65em}
+ .ih-switch [data-frame],.rr-branches button{pointer-events:none;cursor:default}
+}

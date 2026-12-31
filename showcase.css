@@ -221,3 +221,5 @@
  .iv-questions a>svg{align-self:center}
  .iv-card h3{font-size:3.67vw}
 }
+
+.iv-overview{position:relative;isolation:isolate;background:#fff}.iv-overview:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:clamp(15.5rem,24vw,22rem);background:#0c49c9}@media(max-width:760px){.iv-overview:before{height:clamp(14rem,56vw,19rem)}}
