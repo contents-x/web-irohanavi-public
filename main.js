@@ -23,6 +23,7 @@ filterButtons.forEach(btn=>btn.addEventListener('click',()=>{
 
 const modal = $('.modal'), body = $('#modal-body');
 function openModal(type, title, html) {
+  $('#practice-video')?.pause();
   const oldPlayer = $('video',modal);
   if(oldPlayer) oldPlayer.pause();
   modal.className='modal '+type;
@@ -91,7 +92,7 @@ const quizzes={
  ],
  '03':[
   {q:'経費は、使った日からいつまでに申請しますか？',a:['7日以内','30日以内','60日以内'],key:1,why:'動画の規程第3条では、使った日から30日以内です。ため込まず、その週のうちに申請すると安心です。',at:13},
-  {q:'領収書をなくした場合は、どうしますか？',a:['金額だけを口頭で伝える','何も添付せず申請する','支払証明書を書き、上司の確認を受ける'],key:2,why:'第5条では、支払証明書に日付や金額、支払先などを書き、上司に確認してもらいます。',at:31},
+  {q:'領収書をなくしたら、どうしますか？',a:['金額だけを口頭で伝える','何も添付せず申請する','支払証明書を書き、上司の確認を受ける'],key:2,why:'第5条では、支払証明書に日付や金額、支払先などを書き、上司に確認してもらいます。',at:31},
   {q:'支払証明書に残す内容として、最も適切なのはどれですか？',a:['会計をした日付、金額、支払先','会計をした曜日だけ','領収書をなくした理由だけ'],key:0,why:'あとから取引の内容を確認できるよう、日付や金額、支払先などを記録します。',at:31},
   {q:'取引先との会食で2万円かかりそうです。必要な手続きは？',a:['事前に上司の承認を得る','会食後に上司へ連絡する','領収書をもらえば承認は不要'],key:0,why:'第7条では、1万円以上の支出は事前の承認が必要です。金額がわかった時点で上司に相談しましょう。',at:55}
 ]};
@@ -102,7 +103,7 @@ const quizTopics={
 };
 const questions=quizzes[topic];
 const quiz=$('#quiz');
-if(quiz){
+if(quiz && !$('#practice-video')){
 let answers=[];
 function renderQuiz(){
   const i=answers.length;
@@ -182,20 +183,6 @@ if(previewSection==='quiz'){
 }
 
 }
-const prices=[
-  {seats:15,monthly:'29,600',unit:'1,970'},
-  {seats:30,monthly:'44,600',unit:'1,480'},
-  {seats:50,monthly:'64,600',unit:'1,290'},
-  {seats:100,monthly:'99,600',unit:'990'}
-];
-const tiers = $$('[data-tier]');
-tiers.forEach(btn=>btn.addEventListener('click',()=>{
-  press(tiers,btn);
-  const p=prices[btn.dataset.tier];
-  $('#price-link').href='pricing.html?people='+p.seats+'#estimate';
-  $('#unit-label').textContent=p.seats+'名でご利用の場合';
-  $('#amount').textContent=p.monthly;$('#per').textContent=p.unit;
-}));
 const menu=$('.menu'),nav=$('#nav');
 function toggleMenu(open){
   menu.setAttribute('aria-expanded',String(open));

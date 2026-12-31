@@ -20,36 +20,36 @@ if($('#people')){
   const jpy=x=>x.toLocaleString('ja-JP')+'円';
   const p=Number(query.get('people'));
   if(Number.isInteger(p)&&p>=1&&p<=999999)people.value=p;
-  for(const [el,key] of [[months,'months'],[qty,'files']]){
-    const value=query.get(key);
-    if(value!==null && /^\d+$/.test(value) && +value>=+el.min && +value<=+el.max)el.value=value;
-  }
+  if(query.get('months')==='6')months.value='6';
+  const rates=$$('[data-max][data-cost]');
+  const fileCount=query.get('files');
+  if(fileCount!==null && /^\d+$/.test(fileCount) && +fileCount>=+qty.min && +fileCount<=+qty.max)qty.value=fileCount;
   const refresh=(update=true)=>{
     const users=Number(people.value),duration=Number(months.value),files=Number(qty.value);
     const invalid=[people,months,qty].find(el=>!el.validity.valid);
     go.href='contact.html?source=estimate';
-    $('.print-link').hidden=!!invalid||users>100;
+    $('.print-link').hidden=!!invalid||users>500;
     if(invalid){
-      target.innerHTML=`<h3>入力をご確認ください</h3><p>${invalid===people?'ご利用人数は1名以上、999,999名以下':invalid===months?'ご利用期間は1〜120か月':'動画の本数は0〜9,999本'}の整数で入力してください。</p>`;return;
+      target.innerHTML=`<h3>入力をご確認ください</h3><p>${invalid===people?'ご利用人数は1名以上、999,999名以下':'動画の本数は0〜9,999本'}の整数で入力してください。</p>`;return;
     }
-    range.value=Math.min(users,100);
+    range.value=Math.min(users,500);
     const path=new URL(location.href);
     path.searchParams.set('people',users);
     path.searchParams.set('months',duration);
     path.searchParams.set('files',files);
     if(update)history.replaceState(null,'',path);
-    const tier=prices.find(plan=>plan.seats>=users);
-    $$('.price-cards>div').forEach((el,i)=>el.classList.toggle('selected',prices[i]===tier));
+    const tier=rates.find(el=>Number(el.dataset.max)>=users);
+    rates.forEach(el=>el.classList.toggle('selected',el===tier));
     go.href+=`&people=${users}&months=${duration}&files=${files}`;
     if(!tier){
-      target.innerHTML=`<h3>${users.toLocaleString('ja-JP')}名でご利用の場合</h3><p>101名以上は個別にお見積もりします。人数や使い方をお聞かせください。</p>`;return;
+      target.innerHTML=`<h3>${users.toLocaleString('ja-JP')}名でご利用の場合</h3><p>501名以上は個別にお見積もりします。人数や使い方をお聞かせください。</p>`;return;
     }
-    const monthly=Number(tier.monthly.replace(',','')),total=98000+monthly*duration+files*3000;
+    const monthly=Math.round(Number(tier.dataset.cost)*(duration===6?1.15:1)),total=98000+monthly*duration+files*4800;
     target.innerHTML=`<h3>${users}名で${duration}か月ご利用の場合</h3>
      <p class="calc-total"><strong>${total.toLocaleString('ja-JP')}</strong>円<span>（税抜）</span></p>
-     <dl><div><dt>初期費用</dt><dd>98,000円</dd></div>
+     <p class="ih-each">1人あたり月額 約${jpy(Math.round(monthly/users/10)*10)}${duration===6?'（月額15％増）':''}</p>\n     <dl><div><dt>初期費用</dt><dd>98,000円</dd></div>
      <div><dt>月額${jpy(monthly)} × ${duration}か月</dt><dd>${jpy(monthly*duration)}</dd></div>
-     <div><dt>動画の持ち出し ${files}本</dt><dd>${jpy(files*3000)}</dd></div></dl>`;
+     <div><dt>動画の持ち出し ${files}本</dt><dd>${jpy(files*4800)}</dd></div></dl>`;
   };
   range.addEventListener('input',()=>{people.value=range.value;refresh()});
   [people,months,qty].forEach(el=>el.addEventListener('input',refresh));
@@ -187,7 +187,7 @@ const form=$('#contact-form'),confirmation=$('#confirm-form'),real=['irohanavi.j
  form.addEventListener('change',e=>{if(e.target.name==='topic')apply()});
  apply();
  const users=Number(query.get('people')),months=Number(query.get('months')),files=Number(query.get('files'));
- if(source==='estimate'&&Number.isInteger(users)&&users>0&&users<=999999&&Number.isInteger(months)&&months>0&&months<=120&&Number.isInteger(files)&&files>=0&&files<=9999){
+ if(source==='estimate'&&Number.isInteger(users)&&users>0&&users<=999999&&Number.isInteger(months)&&[6,12].includes(months)&&Number.isInteger(files)&&files>=0&&files<=9999){
    form.elements.message.value=`以下の条件で見積もりを希望します。\nご利用人数　${users.toLocaleString('ja-JP')}名\nご利用期間　${months}か月\n動画の持ち出し　${files}本`;
  }
  const showForm=()=>{confirmation.hidden=true;form.hidden=false;form.scrollIntoView({block:'start'});$('input:checked',form).focus({preventScroll:true})};

@@ -1,0 +1,223 @@
+/* 機能紹介 */
+.iv-overview{background:linear-gradient(#0c49c9 0 48%,#fff 48%);text-align:center;padding-bottom:clamp(36px,3.65vw,58px)}
+.iv-overview h2{color:white;margin-bottom:clamp(26px,3.4vw,48px)}
+.iv-overview h2 span{border-bottom:.085em solid #ffdc35;padding-bottom:.03em}
+.iv-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
+.iv-card{background:white;border-radius:16px;padding:10px 10px clamp(18px,1.8vw,26px);box-shadow:0 12px 32px #15376a17,0 1px 4px #15376a12;border:1px solid #dbe6f4;line-height:1.55}
+.iv-card:hover,.iv-card:focus-visible{transform:translateY(-5px);box-shadow:0 14px 38px #16357527}
+.iv-thumb{aspect-ratio:1.69;position:relative;overflow:hidden;border-radius:8px;background:#f5f8ff;border:1px solid #e4eaf5}
+.iv-thumb img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.iv-thumb i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:18%;aspect-ratio:1;background:white;border-radius:50%;box-shadow:0 3px 12px #122f7525;display:grid;place-items:center;color:var(--blue)}
+.iv-thumb .ic{width:64%;height:64%}
+.iv-card h3{font-size:clamp(1rem,1.49vw,1.28rem);letter-spacing:0;color:var(--blueDeep);margin:.94em 0 .38em}
+.iv-card p{font-size:clamp(.84rem,1.1vw,.96rem);letter-spacing:0;color:var(--copy);text-wrap:balance}
+.iv-caption{font-size:.875rem;line-height:1.8;color:#516581}
+.iv-overview .iv-caption{margin-top:1.9em}
+
+/* 仕事の場面ごとに問いと行き先を一対一に */
+.iv-work>.wrap,.iv-cycle>.wrap,.iv-courses>.wrap{display:grid;grid-template-columns:41.5% 52.5%;align-items:center;justify-content:space-between;position:relative}
+.iv-copy .iv-eyeline{display:flex;align-items:center;gap:.75em;color:var(--blueDeep);font-weight:700;font-size:1rem;letter-spacing:.07em;margin:0 0 1.13em}
+.iv-eyeline:before{content:"";background:var(--lemon);width:1.9em;height:.25em}
+.iv-copy h2{line-height:1.45;letter-spacing:-.012em}
+.iv-copy p{color:var(--copy);font-size:clamp(1rem,1.19vw,1.08rem);line-height:2;margin-top:1.3em;text-wrap:pretty}
+.iv-copy p+p{margin-top:.5em}
+.iv-copy .front-jump{margin-top:1.55em;border-bottom:1px solid #98b7f9;gap:1.6em}
+.iv-copy .front-jump:hover{text-decoration:none;border-color:var(--blue)}
+.iv-work{padding-top:clamp(28px,2.7vw,46px)}
+.iv-work>.wrap{border-top:1px solid var(--rule);padding-top:clamp(46px,5.3vw,80px)}
+.iv-work .iv-copy{align-self:center;padding-bottom:1rem}
+.iv-work .iv-eyeline{gap:.6em}
+.iv-work .iv-eyeline:before{width:2em;height:2em;background:transparent url("assets/logo.svg") center/contain no-repeat}
+.iv-questions{list-style:none;padding:0;display:grid}
+.iv-questions a{display:grid;grid-template-columns:auto 1fr auto;gap:1.25rem;align-items:center;text-align:left;padding:1.18rem .28rem}
+.iv-questions li+li{border-top:1px solid var(--rule)}
+.iv-pen{background:#edf5ff;color:var(--blue);border-radius:50%;width:3.65rem;height:3.65rem;display:grid;place-items:center}
+.iv-pen .func-mark{width:60%;height:auto}
+.iv-questions h3{display:flex;align-items:center;gap:.92em;line-height:1.45;font-size:clamp(1.13rem,1.53vw,1.36rem);color:var(--blueDeep)}
+.iv-questions h3 small{color:var(--navy);font-size:.84rem;font-weight:700;display:flex;align-items:center;gap:1.1em;letter-spacing:.02em}
+.iv-questions h3 small:before{content:"";height:1em;border-left:1px solid #b5c7df}
+.iv-questions p{font-size:.98rem;letter-spacing:.008em;margin-top:.32em;line-height:1.7;color:var(--copy);text-wrap:pretty}
+.iv-questions a>svg{color:var(--blue);transition:transform .2s;width:1.18rem}
+.iv-questions a:hover>svg{transform:translateX(.35em)}
+.iv-questions a:hover .iv-pen{background:#fff1a3}
+.iv-questions a:hover h3{color:var(--blue)}
+
+/* ホームと動画学習 */
+.iv-views{position:relative;isolation:isolate;text-align:center;background:linear-gradient(175deg,white 0 51%,#eaf2ff 51.12%);padding-top:clamp(26px,2.8vw,46px);padding-bottom:clamp(45px,4.35vw,68px)}
+.iv-views .front-title h2{display:flex;justify-content:center;flex-wrap:wrap}
+.iv-views .front-title h2 span{white-space:nowrap}
+.iv-views .front-title p span,.iv-views-foot p span{display:inline-block}
+.iv-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4.7%;margin-inline:1%}
+.iv-pair h3{display:flex;align-items:center;justify-content:center;gap:.85em;margin:0 0 .85em;font-size:clamp(1.08rem,1.45vw,1.3rem);line-height:1.45}
+.iv-pair h3 span{font-size:.8em;padding:.35em .95em;background:var(--blueDeep);border-radius:5px;color:white;letter-spacing:.05em}
+.iv-window{display:block;position:relative;border:1px solid #cbdbef;border-radius:14px;overflow:hidden;aspect-ratio:1.63;background:white;box-shadow:0 15px 35px #143e7218,0 1px 4px #143e720b;cursor:zoom-in}
+.iv-window img{width:100%}
+.iv-bar{height:6.7%;width:100%;background:#e5edfa;display:flex;align-items:center;padding-inline:2.7%}
+.iv-bar i{display:block;width:1.35%;aspect-ratio:1;border-radius:50%;background:#98b2d6;box-shadow:clamp(6px,.73vw,10px) 0 #98b2d6,clamp(12px,1.46vw,20px) 0 #98b2d6}
+.iv-zoom{position:absolute;right:3%;bottom:5%;display:grid;place-items:center;background:white;border:1px solid #d6e4fa;border-radius:50%;width:2.65em;height:2.65em;color:var(--blueDeep);box-shadow:0 3px 13px #28396933}
+.iv-window:hover{box-shadow:0 20px 41px #143e7224;border-color:#91b3eb;transform:translateY(-3px)}
+.iv-window:hover .iv-zoom,.iv-window:focus-visible .iv-zoom{color:white;background:var(--blue)}
+.iv-views-foot{display:flex;flex-direction:column;align-items:center;gap:1.25rem;margin-top:1.45rem}
+.iv-film-link{display:inline-flex;font-weight:700;align-items:center;gap:.6rem;color:var(--blueDeep);background:white;border-radius:2em;line-height:1.5;border:1px solid var(--blue);padding:.83em 1.75em}
+.iv-film-link:hover{background:var(--blue);color:white}
+.iv-dialog{width:min(96vw,75rem)}
+.iv-dialog .modal-inner{padding-bottom:1rem}
+.iv-image-area{max-height:calc(89dvh - 9rem);overflow:auto;overscroll-behavior:contain;background:#f4f8ff;border:1px solid #d7e3f1;display:block;text-align:center;border-radius:8px}
+.iv-image-area img{margin:auto;max-height:calc(89dvh - 9rem);height:auto;width:auto}
+.iv-image-area.is-large img{max-width:none;max-height:none;min-width:100%;min-height:0}
+.iv-actions{display:flex;gap:.4em;align-items:center;justify-content:center;margin-top:.8rem}
+.iv-actions button{border-radius:8px;line-height:1.5;min-height:42px;padding:.55em 1.1em;color:var(--blueDeep);font-weight:bold}
+.iv-actions button:hover{background:#eff5ff}
+.iv-actions button[aria-pressed="true"]{background:var(--blue);color:white}
+.iv-actions button[data-size]{margin-left:auto;border:1px solid #c2d6f3}
+
+
+/* 配信、視聴、確認テスト、結果確認、復習 */
+.iv-cycle{position:relative;isolation:isolate;overflow:hidden;padding-block:clamp(52px,5.2vw,82px)}
+.iv-cycle:before,.iv-cycle:after{content:"";position:absolute;border-radius:50%;aspect-ratio:1;z-index:-1}
+.iv-cycle:before{width:clamp(185px,20vw,364px);right:0;top:0;transform:translate(38%,-43%);background:#0a4ade}
+.iv-cycle:after{width:clamp(150px,14vw,240px);bottom:0;left:0;transform:translate(-44%,64%);background:var(--lemon)}
+.iv-cycle .wrap:before{content:"";position:absolute;top:calc(16px - clamp(52px,5.2vw,82px));right:calc(50% - 50vw + 32px);width:7.7vw;height:5.6vw;background:radial-gradient(#ffffff53 1.65px,transparent 2px) right top/14px 14px;z-index:-1}
+.iv-cycle>.wrap{grid-template-columns:43% 51%}
+.iv-orbit{position:relative;aspect-ratio:1;width:min(93%,500px);margin:auto;container-type:inline-size;color:var(--blue)}
+.iv-orbit>svg{width:100%;height:100%}
+.iv-hub,.iv-orbit li{position:absolute;transform:translate(-50%,-50%)}
+.iv-hub{top:50%;left:50%;display:grid;justify-items:center;color:var(--navy);line-height:1.4;font-size:5.3cqw;font-weight:bold;white-space:nowrap}
+.iv-hub img{width:10.8cqw;height:auto;margin-bottom:2.2cqw}
+.iv-orbit ol{padding:0;list-style:none}
+.iv-orbit li{width:26.4%;aspect-ratio:1}
+.iv-orbit a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2cqw;width:100%;height:100%;border-radius:50%;border:clamp(1.3px,.43cqw,2.25px) solid var(--blue);box-shadow:0 6px 13px #0e3b8210;background:white;color:var(--navy);line-height:1.3;font-size:3.8cqw;font-weight:700;letter-spacing:0}
+.iv-orbit svg{color:var(--blue)}
+.iv-orbit a svg{width:8.6cqw;height:8.6cqw}
+.iv-orbit li:nth-child(3) a{background:#fff1ac}
+.iv-orbit a:hover,.iv-orbit a:focus-visible{transform:scale(1.055);box-shadow:0 9px 18px #16357525}
+
+/* 最新トレンド講座 */
+.iv-courses{position:relative;isolation:isolate;background:linear-gradient(105deg,#f1f7ff,#f7fbff 54%,#e9f2ff)}
+.iv-courses:before{content:"";position:absolute;left:0;top:0;height:100%;width:min(.9vw,14px);background:var(--blue)}
+.iv-courses>.wrap{grid-template-columns:41% 50.5%}
+.iv-course-art{position:relative;display:block;cursor:zoom-in;margin-top:1.9rem;border-radius:14px;box-shadow:0 10px 25px #153a8521}
+.iv-course-art:hover{transform:translateY(-3px)}
+.iv-course-art small{display:flex;align-items:center;gap:.32em;position:absolute;bottom:6%;right:2.5%;border-radius:2em;line-height:1.5;padding:.37em .95em;color:var(--blueDeep);font-weight:700;box-shadow:0 1px 10px #0a22441c;background:#ffffffed;font-size:clamp(.75rem,.92vw,.84rem)}
+/* 動画学習画面の講座バナーだけを切り出して表示 */
+.iv-course-art span{position:relative;display:block;aspect-ratio:685/244;overflow:hidden;border-radius:inherit}
+.iv-course-art img{position:absolute;width:159.854%;max-width:none;left:-3.796%;top:-54.918%}
+.iv-lessons{background:white;border-radius:22px;padding:clamp(24px,2.4vw,38px) clamp(24px,2.9vw,42px) .9rem;box-shadow:0 12px 35px #194b8912}
+.iv-lessons h3{display:flex;align-items:center;justify-content:space-between;gap:.4em;line-height:1.45;font-size:clamp(1.08rem,1.6vw,1.4rem);border-bottom:2px solid var(--navy);padding-bottom:.88em}
+.iv-lessons h3 small{font-size:.85rem;color:#485d7c;font-weight:400}
+.iv-lessons summary{padding:1rem 0;line-height:1.5;letter-spacing:.015em;font-size:clamp(1rem,1.37vw,1.19rem)}
+.iv-lessons summary:before{display:none}
+.iv-lessons summary:after{width:16px;height:16px;flex-shrink:0}
+.iv-topic{display:grid;place-items:center;width:2.8rem;height:2.8rem;border-radius:50%;background:#ecf4ff;color:var(--blue);flex-shrink:0}
+.iv-topic .ic{width:1.52rem;height:1.52rem;stroke-width:1.8}
+.iv-lessons details:nth-of-type(3n + 2) .iv-topic{background:#e2f8f3;color:#007869}
+.iv-lessons details:nth-of-type(3n) .iv-topic{background:#fff4d2;color:#985505}
+.iv-lessons summary small{display:block;font-weight:400;color:#485d7c;letter-spacing:.02em;font-size:.82rem;margin-bottom:.23em}
+.iv-lessons details>p{padding:0 2em 1.15rem 3.8rem;margin-top:-.25rem;font-size:.96rem;line-height:1.85}
+.iv-lessons details:last-child{border-bottom:0}
+
+@media(max-width:1080px){
+ .iv-work>.wrap,.iv-courses>.wrap{grid-template-columns:41% 54%}
+ .front-section .iv-copy h2{font-size:3.04vw}
+ .iv-questions a{gap:.84rem;padding:1.05rem 0}
+ .iv-questions p{font-size:.92rem}
+ .iv-pen{width:3.05rem;height:3.05rem}
+ .iv-card{padding:7px 7px 1.15rem}
+ .iv-card p{font-size:1.28vw}
+ .iv-card h3{font-size:1.69vw}
+ .iv-lessons{padding-inline:1.5rem}
+ .iv-lessons summary{gap:.8rem}
+ .iv-lessons details>p{padding-left:3.6rem}
+}
+@media(max-width:850px){
+ .iv-overview{background:linear-gradient(#0c49c9 0 52%,#fff 52%)}
+ .iv-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+ .iv-card{border-radius:13px;padding:8px 8px 1.1rem}
+ .iv-card h3{font-size:1.15rem}
+ .iv-card p{font-size:.9rem}
+ .iv-work>.wrap,.iv-cycle>.wrap,.iv-courses>.wrap{grid-template-columns:minmax(0,1fr);row-gap:2rem;max-width:640px}
+ .iv-work .iv-copy{padding-bottom:0}
+ .iv-copy p{max-width:35em}
+ .iv-copy .front-jump{margin-top:1.1em}
+ .front-section .iv-copy h2{font-size:clamp(1.5rem,5.2vw,2.12rem)}
+ .iv-questions li:first-child{border-top:1px solid var(--rule)}
+ .iv-questions a{gap:1rem}
+ .iv-orbit{max-width:430px;width:95%}
+ .iv-cycle .wrap:before{display:none}
+ .iv-cycle:before{width:19vw;background:#0a4ade}
+ .iv-course-art{max-width:475px}
+ .iv-lessons{padding-inline:1.75rem}
+ .iv-lessons summary{font-size:1.14rem;gap:1rem}
+ .iv-lessons details>p{padding-left:3.8rem}
+ .iv-pair h3{font-size:1.02rem}
+ .iv-pair{gap:3.8%;margin-inline:0}
+ .iv-zoom{font-size:.88rem}
+}
+@media(max-width:680px){
+ .iv-overview{padding-top:2.9rem}
+ .iv-cards{gap:12px}
+ .iv-card{padding:6px 6px 1rem}
+ .iv-card h3{font-size:clamp(.84rem,3.64vw,1.13rem);letter-spacing:-.02em;margin:.9em 0 .25em}
+ .iv-card p{font-size:clamp(.78rem,3.2vw,.95rem);line-height:1.55;padding:0 .25em;word-break:keep-all;overflow-wrap:normal;max-width:10.5em;margin-inline:auto}
+ .iv-questions h3{font-size:1.12rem;gap:.76em;flex-wrap:wrap;row-gap:.15em}
+ .iv-questions h3 small{gap:.75em;font-size:.77rem}
+ .iv-questions a{grid-template-columns:auto minmax(0,1fr) auto;gap:.73rem}
+ .iv-questions p{font-size:.9rem;line-height:1.7}
+ .iv-pen{width:2.54rem;height:2.54rem}
+ .iv-questions a>svg{width:1rem}
+ .iv-copy p{font-size:.96rem;line-height:1.9;margin-top:1.05em}
+ .front-section .iv-copy h2{font-size:clamp(1.5rem,6.6vw,2rem)}
+ .iv-copy .iv-eyeline{font-size:.94rem;margin-bottom:.85em}
+ .iv-copy .front-jump{font-size:.95rem}
+ .iv-work{padding-top:0;padding-bottom:2.7rem}
+ .iv-work>.wrap{padding-top:2.75rem;row-gap:1.55rem}
+ .iv-views{background:linear-gradient(171deg,white 0 45%,#eaf2ff 45.14%);padding-top:.85rem}
+ .iv-views .front-title h2{flex-direction:column}
+ .iv-views .front-title p{text-align:center;text-wrap:balance}
+ .iv-pair{grid-template-columns:minmax(0,1fr);gap:1.8rem;max-width:480px;margin:auto}
+ .iv-pair h3{font-size:1.04rem;margin-bottom:.7rem}
+ .iv-window{border-radius:11px}
+ .iv-caption{font-size:.79rem}
+ .iv-views-foot{margin-top:1rem}
+ .iv-views-foot p{text-wrap:balance}
+ .iv-actions{gap:.2rem}
+ .iv-actions button{font-size:.88rem;padding-inline:.7em}
+ .iv-hub{font-size:5.5cqw}
+ .iv-orbit{width:100%}
+ .iv-orbit a{font-size:4.1cqw}
+ .iv-cycle:before{width:24vw}
+ .iv-cycle:after{width:8rem}
+ .iv-course-art{margin-top:1.4rem}
+ .iv-lessons{padding:1.35rem 1.14rem .5rem;border-radius:16px}
+ .iv-lessons h3{font-size:1.05rem;gap:.26em;flex-wrap:wrap;letter-spacing:0}
+ .iv-lessons h3 small{font-size:.74rem}
+ .iv-lessons summary{font-size:.97rem;gap:.65rem;letter-spacing:0;padding:.88em 0}
+ .iv-lessons summary small{font-size:.78rem}
+ .iv-lessons summary:after{width:13px;height:13px}
+ .iv-topic{width:2.25rem;height:2.25rem}
+ .iv-topic .ic{width:1.27rem;height:1.27rem}
+ .iv-lessons details>p{padding:.12rem .1rem 1.1rem 2.9rem;font-size:.89rem}
+}
+@media(max-width:390px){
+ .iv-overview .wrap,.iv-courses .wrap{width:92%}
+ .iv-cards{gap:8px}
+ .iv-questions a{column-gap:.5rem}
+ .iv-questions h3{gap:.6em;font-size:1.02rem;letter-spacing:0;row-gap:.15em}
+ .iv-questions h3 small{font-size:.71rem}
+ .iv-lessons{padding-inline:.83rem}
+ .iv-lessons summary{font-size:.92rem}
+ .iv-actions button{font-size:.81rem;padding:.4em}
+ .iv-actions button[data-size]{padding:.4em .6em}
+}
+@media(prefers-reduced-motion:reduce){
+ .iv-card,.iv-questions a>svg,.iv-course-art,.iv-window,.iv-orbit a{transition:none!important;transform:none!important}
+}
+
+@media(max-width:366px){
+ .iv-questions h3{display:block}
+ .iv-questions h3 small{display:block;font-size:.77rem;margin-top:.26rem}
+ .iv-questions h3 small:before{display:none}
+ .iv-questions a{align-items:start}
+ .iv-questions a>svg{align-self:center}
+ .iv-card h3{font-size:3.67vw}
+}

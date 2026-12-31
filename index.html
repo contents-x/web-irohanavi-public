@@ -11,12 +11,22 @@
 <link rel="preload" as="image" href="assets/screens/home.jpg" fetchpriority="high">
 <link rel="preload" as="font" href="assets/jp-bold.woff" type="font/woff" crossorigin>
 <link rel="stylesheet" href="main.css">
-<script src="main.js" defer></script>
+<script src="main.js?v=20270101" defer></script>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="product.css">
 <link rel="stylesheet" href="portal.css">
 <script src="learning.js" defer></script>
 <link rel="stylesheet" href="journal.css">
+<link rel="stylesheet" href="front.css">
+<link rel="stylesheet" href="showcase.css">
+<link rel="stylesheet" href="selected.css">
+<script defer src="selected.js"></script>
+<script defer src="practice.js"></script>
+<script defer src="showcase.js"></script>
+<link rel="stylesheet" href="topics.css">
+<script defer src="topics.js"></script>
+<link rel="stylesheet" href="roles.css">
+<script defer src="roles.js"></script>
 <link rel="canonical" href="https://irohanavi.jp/">
 <meta property="og:site_name" content="イロハナビ">
 <meta property="og:type" content="website">
@@ -33,7 +43,7 @@
 <meta name="twitter:description" content="イロハナビは、Contents X株式会社が提供する社内ポータルです。規程や申請書の共有、社内資料からの研修動画制作、視聴履歴と確認テストの管理を一か所で行えます。">
 <meta name="twitter:image" content="https://irohanavi.jp/assets/screens/home.jpg">
 <meta name="twitter:image:alt" content="イロハナビの社内ポータル画面">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://irohanavi.jp/#company","name":"Contents X株式会社","url":"https://irohanavi.jp/company.html","sameAs":["https://contentsx.jp/"],"telephone":"+81-3-6261-0764","email":"office@contentsx.jp","foundingDate":"2026-03-03","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"目黒区","streetAddress":"中目黒1-8-8 目黒F2ビル1F"}},{"@type":"WebSite","@id":"https://irohanavi.jp/#site","name":"イロハナビ","url":"https://irohanavi.jp/","inLanguage":"ja-JP","publisher":{"@id":"https://irohanavi.jp/#company"}},{"@type":"WebPage","@id":"https://irohanavi.jp/#page","url":"https://irohanavi.jp/","name":"イロハナビ｜社内ポータルで情報共有・研修動画制作・学習管理","description":"イロハナビは、Contents X株式会社が提供する社内ポータルです。規程や申請書の共有、社内資料からの研修動画制作、視聴履歴と確認テストの管理を一か所で行えます。","inLanguage":"ja-JP","isPartOf":{"@id":"https://irohanavi.jp/#site"},"about":{"@id":"https://irohanavi.jp/#service"},"dateModified":"2026-12-30","mainEntity":{"@id":"https://irohanavi.jp/#service"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://irohanavi.jp/assets/screens/home.jpg","caption":"イロハナビの社内ポータル画面"}},{"@type":"Service","name":"イロハナビ","url":"https://irohanavi.jp/","serviceType":"社内ポータル・研修動画制作・学習管理","description":"イロハナビは、Contents X株式会社が提供する社内ポータルです。規程や申請書の共有、社内資料からの研修動画制作、視聴履歴と確認テストの管理を一か所で行えます。","provider":{"@id":"https://irohanavi.jp/#company"},"@id":"https://irohanavi.jp/#service","logo":"https://irohanavi.jp/assets/logo.svg","mainEntityOfPage":{"@id":"https://irohanavi.jp/#page"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://irohanavi.jp/#company","name":"Contents X株式会社","url":"https://irohanavi.jp/company.html","sameAs":["https://contentsx.jp/"],"telephone":"+81-3-6261-0764","email":"office@contentsx.jp","foundingDate":"2026-03-03","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"目黒区","streetAddress":"中目黒1-8-8 目黒F2ビル1F"}},{"@type":"WebSite","@id":"https://irohanavi.jp/#site","name":"イロハナビ","url":"https://irohanavi.jp/","inLanguage":"ja-JP","publisher":{"@id":"https://irohanavi.jp/#company"}},{"@type":"WebPage","@id":"https://irohanavi.jp/#page","url":"https://irohanavi.jp/","name":"イロハナビ｜社内ポータルで情報共有・研修動画制作・学習管理","description":"イロハナビは、Contents X株式会社が提供する社内ポータルです。規程や申請書の共有、社内資料からの研修動画制作、視聴履歴と確認テストの管理を一か所で行えます。","inLanguage":"ja-JP","isPartOf":{"@id":"https://irohanavi.jp/#site"},"about":{"@id":"https://irohanavi.jp/#service"},"dateModified":"2027-01-01","mainEntity":{"@id":"https://irohanavi.jp/#service"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://irohanavi.jp/assets/screens/home.jpg","caption":"イロハナビの社内ポータル画面"}},{"@type":"Service","name":"イロハナビ","url":"https://irohanavi.jp/","serviceType":"社内ポータル・研修動画制作・学習管理","description":"イロハナビは、Contents X株式会社が提供する社内ポータルです。規程や申請書の共有、社内資料からの研修動画制作、視聴履歴と確認テストの管理を一か所で行えます。","provider":{"@id":"https://irohanavi.jp/#company"},"@id":"https://irohanavi.jp/#service","logo":"https://irohanavi.jp/assets/logo.svg","mainEntityOfPage":{"@id":"https://irohanavi.jp/#page"}}]}</script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
@@ -99,115 +109,529 @@
       </div>
     </div>
   </section>
-  <section class="features pad" id="features">
-    <svg class="wave" viewBox="0 0 1440 78" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 C350 92 680 12 915 6 Q1190 -7 1440 41 V78 H0Z"/></svg>
-    <div class="wrap">
-      <div class="sec-title">
-
-        <h2>イロハナビの<em>4つの機能</em></h2>
-        <p class="overview-lead">イロハナビは、<a href="company.html">Contents X株式会社</a>が提供する社内ポータルです。<br class="wide">規程や申請書を共有し、研修動画の視聴状況と確認テストの結果を社員ごとに確認できます。</p>
-      </div>
-      <div class="feature-grid">
-        <a href="features.html#portal" class="feature"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10h44v32H6zM6 19h44M20 19v23M11 14.5h1m4 0h1m10 12h16m-16 7h11"/><path stroke="#efb20b" d="M11 26h4m-4 6h4"/></svg><span class="feature-title">社内ポータル</span><span class="feature-desc">規程や申請書を検索でき、まだ開いていない社員もわかります。</span><span class="detail">詳しく見る</span></a>
-        <a href="features.html#production" class="feature"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="9" width="46" height="34" rx="5"/><path fill="#ffd128" d="m23 18 13 8-13 8z"/></svg><span class="feature-title">オリジナル動画制作</span><span class="feature-desc">PDFやWordを、申請や接客で迷う場面を解説する動画にします。</span><span class="detail">詳しく見る</span></a>
-        <a href="features.html#learning" class="feature"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 8v35h44M15 36V25m10 11V13m10 23v-6"/><circle cx="41" cy="16" r="10" fill="#ffd128"/><path d="m37 16 3 3 5-6"/></svg><span class="feature-title">学習管理</span><span class="feature-desc">誰がどこまで見たか、テストでどこにつまずいたかを確認できます。</span><span class="detail">詳しく見る</span></a>
-        <a href="features.html#courses" class="feature"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M28 16q-9-7-22-5v29q14-2 22 4 10-6 22-4V11q-13-2-22 5v28M13 20l8 1m-8 6 8 1"/><path d="M35 20h8m-8 7h8" stroke="#efb20b"/></svg><span class="feature-title">最新トレンド講座</span><span class="feature-desc">生成AIや情報セキュリティ、法改正などの講座を自動更新します。</span><span class="detail">詳しく見る</span></a>
-      </div>
-      <div class="portal-links"><a class="text-link" href="portal.html#catalogue"><svg class="ic" aria-hidden="true"><use href="#search"/></svg>5分野・25の掲載例を探す</a><a class="text-link" href="portal.html#manual"><svg class="ic" aria-hidden="true"><use href="#layers"/></svg>営業マニュアルを研修にする例</a><a class="text-link" href="features.html#compare">社内ポータルとLMSの違い</a></div>
+  <section class="pulse" id="survey"><svg class="wave" viewBox="0 0 1440 78" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 C350 92 680 12 915 6 Q1190 -7 1440 41 V78 H0Z"/></svg>
+ <div class="wrap">
+  <div class="pulse-text">
+   <p class="front-label">社員が困る2つの理由</p>
+   <h2>知りたい。でも、<br><span>もう一度は聞きづらい。</span></h2>
+   <p>「あの申請書、どこだっけ？」<br>イロハナビなら、手続きの名前で申請書を探せます。<br class="wide">書き方に迷ったら、動画で何度でも確認できます。</p>
+  </div>
+  <div class="pulse-charts">
+   <figure><div class="ratio-ring" style="--share:85.6%"><div><strong>85.6</strong>％</div></div><figcaption>必要な情報が見つからず<br>仕事が止まった経験がある</figcaption></figure><figure><div class="ratio-ring" style="--share:80.2%"><div><strong>80.2</strong>％</div></div><figcaption>先輩や上司に<br>質問するのをためらう</figcaption></figure>
+  </div>
+  <p class="pulse-source">出典　<a href="https://www.toyokumo.co.jp/2026/04/24/information-search-onboarding" target="_blank" rel="noopener">トヨクモ株式会社「新入社員の『社内情報アクセス』に関する実態調査」</a><span>2026年3月調査　入社3年以内の会社員111人が回答</span></p>
+ </div>
+</section>
+<section class="front-section iv-overview" id="features" aria-labelledby="iv-features-title">
+ <div class="wrap">
+  <h2 id="iv-features-title">画面で見る、<span>4つの機能</span>。</h2>
+  <div class="iv-cards"><a href="#portal-views" class="iv-card">
+   <div class="iv-thumb"><img src="assets/screens/portal-home.webp" width="1089" height="859" alt="" loading="lazy" decoding="async"></div>
+   <h3>社内ポータル</h3><p>規程やお知らせを<wbr>1か所に。</p>
+  </a><a href="lesson.html?video=02" class="iv-card" data-iv-film="02" aria-haspopup="dialog" aria-label="オリジナル動画制作　不審メール対策の動画を再生">
+   <div class="iv-thumb"><img src="assets/02.jpg" width="800" height="450" loading="lazy" alt=""><i><svg class="ic" aria-hidden="true"><use href="#play"/></svg></i></div>
+   <h3>オリジナル動画制作</h3><p>不審メールの<wbr>対策を動画で。</p>
+  </a><a href="#progress" class="iv-card">
+   <div class="iv-thumb"><img src="assets/screens/portal-history.webp" width="591" height="400" alt="" loading="lazy" decoding="async"></div>
+   <h3>学習管理</h3><p>視聴状況と<wbr>テスト結果を確認。</p>
+  </a><a href="#courses" class="iv-card">
+   <div class="iv-thumb"><img src="assets/screens/portal-learn.webp" width="1095" height="783" alt="" loading="lazy" decoding="async"></div>
+   <h3>最新トレンド講座</h3><p>最新の知識を<wbr>仕事に生かす。</p>
+  </a></div>
+  <p class="iv-caption">ポータルの画面と研修動画はサンプルです。</p>
+ </div>
+</section>
+<section class="front-section iv-work" id="work" aria-labelledby="iv-work-title">
+ <div class="wrap">
+  <div class="iv-copy">
+   <p class="iv-eyeline">仕事の生産性を上げるには</p>
+   <h2 id="iv-work-title">探す時間と、<br><em>教える手間を減らす。</em></h2>
+   <p>社員は必要なときに、自分で調べて学べます。<br class="wide">教える人は、つまずいた箇所に絞って説明できます。</p>
+   <a class="front-jump" href="features.html">4つの機能を詳しく見る<svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <ol class="iv-questions"><li><a href="portal.html#find-file">
+    <span class="iv-pen"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10h44v32H6zM6 19h44M20 19v23M11 14.5h1m4 0h1m10 12h16m-16 7h11"/><path stroke="#efb20b" d="M11 26h4m-4 6h4"/></svg></span>
+    <div><h3>どこで探す？<small>社内ポータル</small></h3><p>「経費」で検索して、申請書と記入例を一度に見つける。</p></div><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg>
+   </a></li><li><a href="#learning">
+    <span class="iv-pen"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="9" width="46" height="34" rx="5"/><path fill="#ffd128" d="m23 18 13 8-13 8z"/></svg></span>
+    <div><h3>どう伝える？<small>オリジナル動画制作</small></h3><p>何度も聞かれる申請の手順は、動画にして共有する。</p></div><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg>
+   </a></li><li><a href="#progress">
+    <span class="iv-pen"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 8v35h44M15 36V25m10 11V13m10 23v-6"/><circle cx="41" cy="16" r="10" fill="#ffd128"/><path d="m37 16 3 3 5-6"/></svg></span>
+    <div><h3>伝わった？<small>学習管理</small></h3><p>視聴履歴とテスト結果を見て、説明が必要な人に声をかける。</p></div><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg>
+   </a></li><li><a href="#courses">
+    <span class="iv-pen"><svg class="func-mark" aria-hidden="true" viewBox="0 0 56 52" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><path d="M28 16q-9-7-22-5v29q14-2 22 4 10-6 22-4V11q-13-2-22 5v28M13 20l8 1m-8 6 8 1"/><path d="M35 20h8m-8 7h8" stroke="#efb20b"/></svg></span>
+    <div><h3>どう学ぶ？<small>最新トレンド講座</small></h3><p>生成AIで会議メモを議事録にまとめる方法を、短い講座で学ぶ。</p></div><svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg>
+   </a></li></ol>
+ </div>
+</section>
+<section class="front-section iv-views" id="portal-views" aria-labelledby="iv-views-title">
+ <div class="wrap">
+  <header class="front-title">
+   <h2 id="iv-views-title"><span><em>手続きをする日</em>も、</span><span><em>研修を受ける日</em>も。</span></h2>
+   <p><span>いつもの社内ポータルから、</span><span>そのまま動画学習に移れます。</span></p>
+  </header>
+  <div class="iv-pair"><div>
+   <h3><span>ホーム</span>規程や書式を探す</h3>
+   <a class="iv-window" href="assets/screens/portal-home.webp" data-view="home" aria-label="ホームの画面例を拡大" aria-haspopup="dialog">
+    <span class="iv-bar" aria-hidden="true"><i></i></span><img src="assets/screens/portal-home.webp" width="1089" height="859" alt="ポータルのホーム。就業規則、休暇申請や経費精算と、お知らせや新着の解説動画が並ぶ画面例" loading="lazy" decoding="async"><span class="iv-zoom"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></span>
+   </a>
+  </div><div>
+   <h3><span>動画学習</span>講座を選んで学ぶ</h3>
+   <a class="iv-window" href="assets/screens/portal-learn.webp" data-view="learn" aria-label="動画学習の画面例を拡大" aria-haspopup="dialog">
+    <span class="iv-bar" aria-hidden="true"><i></i></span><img src="assets/screens/portal-learn.webp" width="1095" height="783" alt="動画学習。生成AIなどの講座や、必須研修の進み具合を確認できる画面例" loading="lazy" decoding="async"><span class="iv-zoom"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></span>
+   </a>
+  </div></div>
+  <div class="iv-views-foot"><p class="iv-caption"><span>画面を選ぶと拡大できます。</span><span>画面内の氏名や記録は架空です。</span></p>
+   <a href="portal.html#tour" data-tour class="iv-film-link"><svg class="ic" aria-hidden="true"><use href="#play"/></svg>操作動画を見る</a>
+  </div>
+ </div>
+</section>
+<section class="front-section iv-cycle" id="reach" aria-labelledby="iv-cycle-title">
+ <div class="wrap">
+  <div class="iv-copy">
+   <p class="iv-eyeline">4つの機能の使い方</p>
+   <h2 id="iv-cycle-title">社内に知らせたあと、<br><em>理解を確かめるまで。</em></h2>
+   <p>新しいルールを社内ポータルで知らせ、動画で手順を説明します。<br>誰がどこまで見たか、どの設問で迷ったかを確認できます。</p>
+   <p>間違えたら、動画の該当箇所に戻って復習できます。</p>
+   <a class="front-jump" href="features.html#learning">学習管理の仕組みを見る<svg width="22" height="18" viewBox="0 0 22 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M2 9h17m-7-7 7 7-7 7"/></svg></a>
+  </div>
+  <div class="iv-orbit">
+   <svg viewBox="0 0 500 500" fill="none" stroke="currentColor" stroke-width="3.2" aria-hidden="true">
+    <defs><marker id="iv-pointer" markerWidth="5" markerHeight="5" refX="3.8" refY="2.5" orient="auto"><path d="M0 0L5 2.5 0 5Z" fill="currentColor" stroke="none"/></marker></defs>
+    <g transform="rotate(0 250 250)"><path d="M318.18,81.25 A182 182 0 0 1 385.25,128.22" marker-end="url(#iv-pointer)"/></g><g transform="rotate(72 250 250)"><path d="M318.18,81.25 A182 182 0 0 1 385.25,128.22" marker-end="url(#iv-pointer)"/></g><g transform="rotate(144 250 250)"><path d="M318.18,81.25 A182 182 0 0 1 385.25,128.22" marker-end="url(#iv-pointer)"/></g><g transform="rotate(216 250 250)"><path d="M318.18,81.25 A182 182 0 0 1 385.25,128.22" marker-end="url(#iv-pointer)"/></g><g transform="rotate(288 250 250)"><path d="M318.18,81.25 A182 182 0 0 1 385.25,128.22" marker-end="url(#iv-pointer)"/></g>
+   </svg>
+   <div class="iv-hub"><img src="assets/logo.svg" width="54" height="54" alt="">イロハナビ</div>
+   <ol><li style="left:50%;top:13.6%"><a href="portal.html#update" aria-label="配信　社内ポータルで変更点を知らせる">
+     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 8L22 6"/></svg>配信
+    </a></li><li style="left:84.618%;top:38.751999999999995%"><a href="#learning" aria-label="視聴　研修動画を見る">
+     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h16q2 0 2 2v12q0 2-2 2H4q-2 0-2-2V6q0-2 2-2zm6 4 6 4-6 4z"/></svg>視聴
+    </a></li><li style="left:71.396%;top:79.44800000000001%"><a href="#quiz" aria-label="確認テスト　問題を解いて理解度を確かめる">
+     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M8 4H4v18h16V4h-4M8 2h8v4H8zM8 14l3 3 6-7"/></svg>確認テスト
+    </a></li><li style="left:28.604000000000003%;top:79.44800000000001%"><a href="#progress" aria-label="結果確認　視聴履歴とテスト結果を見る">
+     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 3v18h19M7 17v-5m5 5V9m5 8V6M5 8l5-4 4 1 6-4"/></svg>結果確認
+    </a></li><li style="left:15.382%;top:38.751999999999995%"><a href="portal.html#review-answer" aria-label="復習　間違えた箇所を見直す">
+     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 6Q8 2 2 4v15q6-2 10 2 4-4 10-2V4q-6-2-10 2v15M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1"/></svg>復習
+    </a></li></ol>
+  </div>
+ </div>
+</section>
+<section class="front-section practice" id="learning">
+ <div class="wrap">
+  <header class="front-title"><h2>動画を見たら、<wbr><em>その場で確認テスト。</em></h2>
+  <p>領収書をなくしたときの対応を、社員の立場で体験してみましょう。</p></header>
+  <div class="practice-box">
+   <div class="practice-film">
+    <h3><span>研修サンプル</span>経費精算のルール</h3>
+    <div class="film-inplace">
+     <video playsinline controls preload="none" poster="assets/03.jpg" width="800" height="450" id="practice-video" src="assets/03.mp4" aria-label="経費精算のルール　1分46秒"></video>
+     <button hidden type="button" data-film-start aria-label="経費精算の研修動画を再生"><svg class="ic" aria-hidden="true"><use href="#play"/></svg><small>1:46</small></button>
     </div>
-  </section>
-  <section class="wrap proof chapter" id="reach">
- <div><p class="eyebrow">社内ポータルの操作例</p>
- <h2>「経費の申請、<wbr>いつまで？」<br><em>変更前と後を見比べる。</em></h2>
- <p>申請期限が5日以内から3日以内に。お知らせを開くと、どこが変わったかを見比べられます。詳しく知りたい社員は、動画の説明が始まる8秒目から見直せます。</p>
- <a href="portal.html#tour" class="btn outline">社員の操作を動画で見る</a></div>
- <figure class="change-detail"><img src="assets/screens/compare.jpg" width="1363" height="936" loading="lazy" decoding="async" alt="開発デモで申請期限の変更前と変更後が並ぶ様子"><figcaption>経費精算の規程を改定した例。日数は架空の設定です。</figcaption></figure>
-</section><section class="home-journal chapter"><div class="wrap"><div class="section-spread"><h2>お役立ち<em>コラム</em></h2><a class="text-link" href="column.html">コラム一覧を見る</a></div><div class="read-grid"><article data-section="情報共有" data-key="社内ポータル 編集権限 公開担当 部署異動 引き継ぎ 担当交代 権限管理 点検表"><a href="column-portal-editors.html">
-  <div class="paper-cover"><img src="assets/column/portal-editors.webp" width="1600" height="900" alt="社内ポータルの担当交代で行うこと。役割を決め、後任が編集を試し、前任の権限を見直す" loading="lazy" decoding="async"></div><div class="paper-meta"><span>情報共有</span><time datetime="2026-12-30">2026.12.30</time><small>約4分</small></div><h3>社内ポータルの編集権限は誰に渡す？ 異動時の点検表と引き継ぎ文例</h3></a></article><article data-section="マニュアル" data-key="研修動画 字幕 自動字幕 文字起こし 操作音 消音 アクセシビリティ 動画マニュアル"><a href="column-training-captions.html">
-  <div class="paper-cover"><img src="assets/column/training-captions.webp" width="1600" height="900" alt="研修動画の字幕を作る手順。音声と照合し、合図の音を字幕にして、消音で確認する" loading="lazy" decoding="async"></div><div class="paper-meta"><span>マニュアル</span><time datetime="2026-12-30">2026.12.30</time><small>約4分</small></div><h3>研修動画の字幕の作り方｜自動字幕の修正例と音を消して確かめる手順</h3></a></article><article data-section="情報共有" data-key="「見られない」と言った社員に、最初に何を聞くか 現場の端末で、最初に止まる場所を見つける 開く理由がない人には、普段のやり方を見せてもらう 「シフト交代」で検索した人に何が出るか 閲覧は8人のまま。ポータル経由の申請完了は4人から7人に 次に人事が直すのは、検索欄の外にある"><a href="column-ignored.html">
-  <div class="paper-cover"><img src="assets/column/ignored.webp" width="1600" height="900" alt="シフト交代の例。閲覧者は8人のまま、ポータルから自力で申請できた人は4人から7人に" loading="lazy" decoding="async">
-</div><div class="paper-meta"><span>情報共有</span><time datetime="2026-12-27">2026.12.27</time><small>約6分</small></div><h3>社内ポータルが見られない理由と改善方法｜店舗のシフト交代申請を例に</h3></a></article></div></div></section>
-  <section class="movies pad" id="movies">
-    <div class="wrap">
-      <div class="sec-title"><h2>こんな<em>研修動画</em>が作れます</h2>
-        <p>昔話の登場人物と学ぶ新人研修から、社員が登場する会社紹介まで。<br class="wide">伝えたい内容に合わせて、動画の見せ方を選べます。</p>
-      </div>
-      <div class="watch-intro"><button class="text-link" data-tour><span class="playdot"><svg class="ic"><use href="#play"/></svg></span>社内ポータルの操作動画を見る</button></div>
-      <div class="filter" role="group" aria-label="動画の絞り込み">
-        <button data-filter="all" aria-pressed="true">すべて</button><button data-filter="story" aria-pressed="false">物語形式</button><button data-filter="board" aria-pressed="false">ホワイトボード</button><button data-filter="talk" aria-pressed="false">対話形式</button>
-      </div>
-      <div id="videos" class="videos">
-<button data-video="01" class="movie" data-format="story" aria-label="桃太郎と学ぶ新人研修の基本を再生">
-  <span class="thumbnail"><img src="assets/01.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">2:06</span></span>
-  <strong>桃太郎と学ぶ新人研修の基本</strong><span class="kind">仕事の分担と報告・連絡・相談</span>
-</button>
-<button data-video="02" class="movie" data-format="story" aria-label="赤ずきんと学ぶ不審メール対策を再生">
-  <span class="thumbnail"><img src="assets/02.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">2:26</span></span>
-  <strong>赤ずきんと学ぶ不審メール対策</strong><span class="kind">差出人を確かめる習慣</span>
-</button>
-<button data-video="03" class="movie" data-format="story" aria-label="ホームズと学ぶ経費精算の決まりを再生">
-  <span class="thumbnail"><img src="assets/03.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">1:46</span></span>
-  <strong>ホームズと学ぶ経費精算の決まり</strong><span class="kind">経費の申請期限と領収書の扱い方</span>
-</button>
-<button data-video="04" class="movie" data-format="board" aria-label="ホワイトボードで解説する会社紹介を再生">
-  <span class="thumbnail"><img src="assets/04.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">1:46</span></span>
-  <strong>ホワイトボードで解説する会社紹介</strong><span class="kind">Contents X株式会社</span>
-</button>
-<button data-video="05" class="movie" data-format="talk" aria-label="対話で読み解く都税の仕組みを再生">
-  <span class="thumbnail"><img src="assets/05.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">2:59</span></span>
-  <strong>対話で読み解く都税の仕組み</strong><span class="kind">自民党様</span>
-</button>
-<button data-video="06" class="movie" data-format="talk" aria-label="対話で伝える社長のメッセージを再生">
-  <span class="thumbnail"><img src="assets/06.jpg" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="playdot"><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><span class="time">2:45</span></span>
-  <strong>対話で伝える社長のメッセージ</strong><span class="kind">金沢東工様</span>
-</button>
-</div><noscript><a class="text-link" href="movies.html">動画一覧から各動画を直接開く</a></noscript>
-      <p class="movie-note">動画の内容や登場人物は制作例です。似顔キャラクターの制作は別途お見積もりとなります。</p><div class="more-row"><a class="btn outline" href="movies.html">サンプルを詳しく見る</a></div>
-    </div>
-  </section>
-  <section class="learn pad" id="learning">
-    <div class="wrap learn-layout">
-      <div class="learn-text">
-        <h2>動画を見たあと、<br><em>テストで理解度を確認。</em></h2>
-        <p>領収書をなくしたら、どうする？ 動画で学んだルールを、仕事でよくある場面に当てはめてみましょう。回答すると、その場で解説を読めます。</p>
-        <p class="case">体験サンプル　経費精算のルール</p>
-        <button class="quiz-movie" data-video="03"><span class="playdot"><svg class="ic"><use href="#play"/></svg></span>先に動画を見る（1分46秒）</button><a class="text-link lesson-link" href="lesson.html?video=01">ほかの研修も体験する</a>
-      </div>
-      <div class="quiz-card" id="quiz" aria-live="polite"></div>
-    </div>
-  </section>
-  <section class="price pad" id="pricing">
-    <div class="wrap">
-      <div class="sec-title"><h2>料金プラン</h2>
-        <p>4つの機能をすべて含んだ、ご利用人数別の月額料金です。</p></div>
-      <div class="price-panel">
-        <div class="selector">
-          <h3>ご利用人数を選択</h3>
-          <div class="tiers" role="group" aria-label="ご利用人数">
-            <button data-tier="0" aria-pressed="true">1〜15名</button><button data-tier="1" aria-pressed="false">16〜30名</button>
-            <button data-tier="2" aria-pressed="false">31〜50名</button><button data-tier="3" aria-pressed="false">51〜100名</button>
-          </div>
-          <div class="setup-fee"><span>初期費用</span><strong>98,000<span>円</span></strong></div>
-          <p>初期設定、声の録音、最初の動画10回分を含みます。</p>
-        </div>
-        <div class="output">
-          <div aria-live="polite">
-            <span id="unit-label">15名でご利用の場合</span>
-            <p class="total">月額<strong id="amount">29,600</strong>円<span>（税抜）</span></p>
-            <p class="per">1人あたり 月額 約<span id="per">1,970</span>円</p>
-          </div>
-          <a class="btn solid" id="price-link" href="pricing.html?people=15#estimate">この人数で費用を試算する</a>
-        </div>
-      </div>
-      <ul class="notes"><li>表示金額は税抜です。1人あたりの金額は各プランの上限人数で利用した場合の目安です。</li><li>動画ファイルの持ち出しは、社内利用に限り1本3,000円です。似顔キャラクターの制作費は別途お見積もりです。</li><li>101名以上のご利用は、個別にご相談ください。</li></ul><div class="more-row"><a class="btn outline" href="pricing.html">料金表と費用の試算を見る</a></div>
-    </div>
-  </section>
-  <section class="faq pad" id="faq">
+    <div class="practice-rewind"><strong>領収書をなくしたときの手順</strong><button type="button" data-cue="31"><svg class="ic" aria-hidden="true"><use href="#play"/></svg><span>0:31から見直す</span></button></div>
+   </div>
+   <div id="quiz" class="practice-quiz" aria-live="polite" aria-atomic="true"><a class="text-link" href="lesson.html?video=03">経費精算の確認テストへ</a></div>
+  </div>
+  <div class="front-links"><a class="front-jump" href="lesson.html?video=01">ほかの研修を体験する<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a><a class="front-jump" href="movies.html">動画サンプルをすべて見る<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a></div>
+ </div>
+</section>
+<section id="progress" class="front-section sel-progress" aria-labelledby="sel-progress-title">
+ <div class="wrap">
+  <header><h2 id="sel-progress-title">研修ごとに、<wbr><em>進み具合を見比べる。</em></h2><a class="front-jump sel-link" href="features.html#learning">視聴履歴とテスト結果の見方<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a></header>
+  <p>「初回商談」と「情報セキュリティ」は、どちらも30名中12名が合格。<wbr>最後まで見た人数には、5名の差があります。</p>
+  <div class="sel-table">
+   <table aria-label="講座別の視聴完了とテスト合格の人数" aria-describedby="sel-caption">
+    <thead><tr><th scope="col">研修名</th><th scope="col"><span class="sel-swatch">視聴完了</span><span class="sel-swatch">うちテスト合格</span></th><th scope="col">視聴完了</th><th scope="col">テスト合格</th></tr></thead>
+    <tbody><tr><th scope="row"><span><img src="assets/examples/course0.webp" width="96" height="54" decoding="async" alt="">情報セキュリティの基本</span></th>
+     <td aria-hidden="true"><div class="sel-meter" style="--watched:60%;--passed:40%"></div></td>
+     <td data-label="視聴完了"><span class="sel-reader">視聴完了 30名中18名</span><span aria-hidden="true"><b>18</b><span class="sel-base">/30名</span></span></td><td data-label="テスト合格"><span class="sel-reader">テスト合格 30名中12名</span><span aria-hidden="true"><b>12</b><span class="sel-base">/30名</span></span></td>
+    </tr><tr><th scope="row"><span><img src="assets/examples/course1.webp" width="96" height="54" decoding="async" alt="">私たちが大切にする価値観</span></th>
+     <td aria-hidden="true"><div class="sel-meter" style="--watched:70%;--passed:46.666666666666664%"></div></td>
+     <td data-label="視聴完了"><span class="sel-reader">視聴完了 30名中21名</span><span aria-hidden="true"><b>21</b><span class="sel-base">/30名</span></span></td><td data-label="テスト合格"><span class="sel-reader">テスト合格 30名中14名</span><span aria-hidden="true"><b>14</b><span class="sel-base">/30名</span></span></td>
+    </tr><tr><th scope="row"><span><img src="assets/examples/course2.webp" width="96" height="54" decoding="async" alt="">契約書チェックの基本</span></th>
+     <td aria-hidden="true"><div class="sel-meter" style="--watched:46.666666666666664%;--passed:36.666666666666664%"></div></td>
+     <td data-label="視聴完了"><span class="sel-reader">視聴完了 30名中14名</span><span aria-hidden="true"><b>14</b><span class="sel-base">/30名</span></span></td><td data-label="テスト合格"><span class="sel-reader">テスト合格 30名中11名</span><span aria-hidden="true"><b>11</b><span class="sel-base">/30名</span></span></td>
+    </tr><tr><th scope="row"><span><img src="assets/examples/course3.webp" width="96" height="54" decoding="async" alt="">初回商談のヒアリング術</span></th>
+     <td aria-hidden="true"><div class="sel-meter" style="--watched:43.333333333333336%;--passed:40%"></div></td>
+     <td data-label="視聴完了"><span class="sel-reader">視聴完了 30名中13名</span><span aria-hidden="true"><b>13</b><span class="sel-base">/30名</span></span></td><td data-label="テスト合格"><span class="sel-reader">テスト合格 30名中12名</span><span aria-hidden="true"><b>12</b><span class="sel-base">/30名</span></span></td>
+    </tr></tbody>
+   </table>
+  </div>
+  <p class="sel-fine" id="sel-caption">各研修の対象者は30名です。視聴完了とテスト合格は、どちらも対象者全員に対する人数で表示しています。数値は画面例です。</p>
+ </div>
+</section>
+<section class="rr rr-school" id="audience" aria-labelledby="rr-school-title">
+ <div class="wrap">
+  <header class="rr-center"><h2 id="rr-school-title">同じ会社でも、<wbr><em>届く研修は人それぞれ。</em></h2>
+   <p>部署と役割を選んで、<wbr>必要な動画をまとめて配信できます。</p></header>
+  <div class="rr-three"><article class="rr-student">
+   <img src="assets/roles/sales-new.webp" alt="" width="158" height="158" decoding="async" loading="lazy"><h3>営業部の新人</h3><p>初めてのお客様訪問に備える</p>
+   <ul><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="商品紹介の基本の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>商品紹介の基本</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>お客様が「毎月の集計に時間がかかる」と話しています。</p></section><section hidden><span>まずすること</span><p>最初に、時間がかかる作業を聞きます。</p></section><section hidden><span>実践例</span><p>集計が課題なら、表を自動でまとめる機能を実演します。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>最初に何を聞きますか？</h3>
+        <div><button type="button" data-good="true">集計のどこで時間がかかるか</button><button type="button" data-good="false">ほかの機能も見たいか</button></div>
+        <p role="status" hidden><b></b>困っている作業がわかると、その場面に合う機能を紹介できます。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>営業部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="提案資料の作り方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>提案資料の作り方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>初めての提案。最初のページには何を書きますか？</p></section><section hidden><span>まずすること</span><p>前回伺った課題を、お客様の言葉で書きます。</p></section><section hidden><span>実践例</span><p>次に改善案と、導入後の仕事の流れを図で示します。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>提案の冒頭に置くのは？</h3>
+        <div><button type="button" data-good="false">自社の沿革</button><button type="button" data-good="true">お客様が解決したい課題</button></div>
+        <p role="status" hidden><b></b>相手の課題を最初に置くと、何のための提案かが伝わります。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>営業部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="初回商談の進め方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>初回商談の進め方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>残り5分。お客様から「社内で検討します」と言われました。</p></section><section hidden><span>まずすること</span><p>検討するときに必要な資料を確認します。</p></section><section hidden><span>実践例</span><p>担当者と期日を決め、次に話す日もその場で相談します。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>商談を終える前に、どう伝えますか？</h3>
+        <div><button type="button" data-good="true">見積書を金曜までにお送りします</button><button type="button" data-good="false">後ほどご連絡します</button></div>
+        <p role="status" hidden><b></b>届けるものと期日を明確にすれば、お互いが次の準備を進められます。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>営業部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li></ul></article><article class="rr-student">
+   <img src="assets/roles/admin-new.webp" alt="" width="158" height="158" decoding="async" loading="lazy"><h3>管理部の新人</h3><p>初日から使う手順を覚える</p>
+   <ul><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="社内システムの使い方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>社内システムの使い方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>初めての出張。精算の手順と書式が必要です。</p></section><section hidden><span>まずすること</span><p>ポータルで「経費精算」を検索します。</p></section><section hidden><span>実践例</span><p>担当部署と更新日を確認して、最新の書式を開きます。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>昨年の書式と最新版、どちらを使いますか？</h3>
+        <div><button type="button" data-good="false">先輩の記入例をそのまま使う</button><button type="button" data-good="true">ポータルで更新日を確認する</button></div>
+        <p role="status" hidden><b></b>書式や申請先が変わっていることがあるため、最新版で確認します。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>管理部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="情報管理の基本の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>情報管理の基本</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>取引先からのお問い合わせに、見積書を添付して返信します。</p></section><section hidden><span>まずすること</span><p>まず宛先の会社名とメールアドレスを照合します。</p></section><section hidden><span>実践例</span><p>送信前に添付ファイルを開き、宛名と金額を確認します。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>似た社名のファイルが並んでいたら？</h3>
+        <div><button type="button" data-good="true">中身を開いて宛名まで確かめる</button><button type="button" data-good="false">更新日が新しいものを選ぶ</button></div>
+        <p role="status" hidden><b></b>新しいファイルがその取引先向けとは限りません。宛先と内容の両方を確認します。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>管理部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="申請と承認の流れの教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>申請と承認の流れ</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>備品の購入申請が「用途の記載不足」で差し戻されました。</p></section><section hidden><span>まずすること</span><p>差し戻しの理由を読み、使う部署と目的を書き足します。</p></section><section hidden><span>実践例</span><p>修正した申請を再提出して、承認状況を確認します。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>差し戻された申請で最初に確認するのは？</h3>
+        <div><button type="button" data-good="false">発注予定日</button><button type="button" data-good="true">承認者が記した理由</button></div>
+        <p role="status" hidden><b></b>何を直すべきか確認してから再提出しましょう。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>管理部の新人向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li></ul></article><article class="rr-student">
+   <img src="assets/roles/mentor.webp" alt="" width="158" height="158" decoding="async" loading="lazy"><h3>後輩を持つ中堅</h3><p>部下の成長を支える</p>
+   <ul><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="仕事の任せ方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>仕事の任せ方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>後輩に「この資料、早めに直して」と頼んだものの、進んでいません。</p></section><section hidden><span>まずすること</span><p>どのページを、何のために直すのか伝えます。</p></section><section hidden><span>実践例</span><p>「明日15時までに、3ページ目の売上表を今月分に更新してね」と頼みます。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>後輩が動きやすい頼み方は？</h3>
+        <div><button type="button" data-good="true">対象のページと期限を指定する</button><button type="button" data-good="false">できるだけ早めにと念を押す</button></div>
+        <p role="status" hidden><b></b>作業の範囲と期限がわかれば、後輩がほかの仕事との優先順位を決められます。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>後輩を持つ中堅向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="改善点の伝え方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>改善点の伝え方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>後輩の見積書から、有効期限の記載が抜けていました。</p></section><section hidden><span>まずすること</span><p>どこに何が抜けていたか、書類を一緒に見て伝えます。</p></section><section hidden><span>実践例</span><p>次から送信前に、金額の下の期限欄を確認するようにします。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>次の行動がわかる伝え方は？</h3>
+        <div><button type="button" data-good="false">次は気をつけてね</button><button type="button" data-good="true">送る前に期限欄を見よう</button></div>
+        <p role="status" hidden><b></b>確認のタイミングと場所を具体的に伝えると、次から一人で確認できます。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>後輩を持つ中堅向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li><li>
+     <button type="button" data-study aria-haspopup="dialog" aria-label="面談の進め方の教材例を見る"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><span>面談の進め方</span></button>
+     <template><div class="rr-brief">
+      <div class="rr-steps"><section ><span>仕事の場面</span><p>初めての面談で、後輩が「特に悩みはありません」と答えました。</p></section><section hidden><span>まずすること</span><p>「今週いちばん時間がかかった作業は？」と具体的に聞きます。</p></section><section hidden><span>実践例</span><p>困った場面を一緒に整理し、次の面談までに試すことを一つ決めます。</p></section>
+       <section class="rr-task" hidden><span>確認テスト</span><h3>話を引き出すための次の質問は？</h3>
+        <div><button type="button" data-good="true">今週、どこで手が止まった？</button><button type="button" data-good="false">本当に困っていない？</button></div>
+        <p role="status" hidden><b></b>具体的な期間や場面を挙げると、後輩が経験を思い出して話しやすくなります。</p>
+       </section></div>
+       <div class="rr-player"><button type="button" data-back>戻る</button><button type="button" data-pause>一時停止</button><button type="button" data-forward>次へ</button></div>
+       <div class="rr-track" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+       <p>後輩を持つ中堅向けの教材例です。社内の手順は架空のものです。</p>
+     </div></template></li></ul></article></div>
+  <div class="rr-bottom"><span>各項目で、短いスライドと確認テストを試せます。</span><a href="scenes.html#paths">社員別の研修例をもっと見る</a></div>
+ </div></section>
+<section id="ranking" class="front-section sel-side" aria-labelledby="sel-ranking-title">
+ <div class="wrap">
+  <div class="sel-intro"><p class="front-label">学習を続けるきっかけ</p>
+   <h2 id="sel-ranking-title">みんな、今週は<br><em>どれくらい学んだ？</em></h2>
+   <p>社員の学習ポイントを、週ごとにランキングで表示。自分と仲間の取り組みが見えると、次の一本を選ぶきっかけになります。</p>
+   <a class="front-jump sel-link" href="movies.html">研修動画の例を見る<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a>
+  </div>
+  <div class="sel-panel sel-ranking">
+   <h3>今週の学習ランキング<span>表示例</span></h3>
+   <ol class="sel-podium"><li><img src="assets/examples/rank1.webp" width="94" height="94" decoding="async" alt=""><strong>佐藤 美咲</strong>
+     <div><span><svg aria-hidden="true" viewBox="0 0 46 40" fill="currentColor"><path d="M4 10l10 9L23 5l9 14 10-9-5 21H9zM9 34h28v3H9z"/><circle cx="23" cy="5" r="3.5"/><circle cx="4" cy="10" r="3.5"/><circle cx="42" cy="10" r="3.5"/></svg>1位</span><b>3,240</b>ポイント</div></li><li><img src="assets/examples/rank2.webp" width="94" height="94" decoding="async" alt=""><strong>田中 健一</strong>
+     <div><span><svg aria-hidden="true" viewBox="0 0 46 40" fill="currentColor"><path d="M4 10l10 9L23 5l9 14 10-9-5 21H9zM9 34h28v3H9z"/><circle cx="23" cy="5" r="3.5"/><circle cx="4" cy="10" r="3.5"/><circle cx="42" cy="10" r="3.5"/></svg>2位</span><b>2,480</b>ポイント</div></li><li><img src="assets/examples/rank3.webp" width="94" height="94" decoding="async" alt=""><strong>鈴木 花子</strong>
+     <div><span><svg aria-hidden="true" viewBox="0 0 46 40" fill="currentColor"><path d="M4 10l10 9L23 5l9 14 10-9-5 21H9zM9 34h28v3H9z"/><circle cx="23" cy="5" r="3.5"/><circle cx="4" cy="10" r="3.5"/><circle cx="42" cy="10" r="3.5"/></svg>3位</span><b>2,120</b>ポイント</div></li></ol>
+   <p>あなたは<strong>8位</strong><span><b>1,230</b>ポイント</span></p>
+  </div>
+ </div>
+</section>
+<section class="front-section ih-topics" id="courses" aria-labelledby="ih-ctitle">
+ <div class="wrap"><header class="ih-heading">
+ <div><p class="ih-kicker">最新トレンド講座</p><h2 id="ih-ctitle">仕事の変化に合わせて、<br><em>研修も新しく。</em></h2></div>
+ <p>生成AIの活用から法改正まで、講座を随時更新。<br class="wide">社内研修と同じポータルで学べて、誰がどこまで見たか、テストで何を間違えたかもわかります。</p>
+ </header>
+ <div class="ih-switch ih-lesson" data-choose>
+  <div class="ih-tabs" role="group" aria-label="講座の内容を選ぶ"><button type="button" aria-pressed="true" aria-controls="topic-0"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h4"/></svg><span><small>生成AIの使い方</small>メモを議事録にする</span></button><button type="button" aria-pressed="false" aria-controls="topic-1"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM9 12l2 2 4-5"/></svg><span><small>情報セキュリティ</small>上司を装うメール</span></button><button type="button" aria-pressed="false" aria-controls="topic-2"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M3 5h18v12H9l-5 4v-4H3zM7 9h10m-10 4h6"/></svg><span><small>コンプライアンス</small>後輩に改善点を伝える</span></button><button type="button" aria-pressed="false" aria-controls="topic-3"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M12 2v19M7 21h10M3 6h18M5 6 1 15q4 4 8 0zM19 6l-4 9q4 4 8 0z"/></svg><span><small>法改正と制度変更</small>手続きの新旧を比べる</span></button><button type="button" aria-pressed="false" aria-controls="topic-4"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M2 20h20M4 15l5-6 5 3 7-9M14 3h7v7"/></svg><span><small>業界・市場の動き</small>市場の変化を読む</span></button><button type="button" aria-pressed="false" aria-controls="topic-5"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM9 21h6M12 17v4M7 11l3 2 6-6"/></svg><span><small>新技術・新サービス</small>引き継ぎ漏れを防ぐ</span></button></div>
+  <div class="ih-panels"><article id="topic-0" aria-label="生成AIの使い方の例題" >
+   <div class="ih-visual"><div class="ih-vhead"><span>生成AIの使い方</span>講座の内容例</div><div class="ih-paper"><b>企画会議のメモ</b><p>提案書は<mark>営業部の佐藤さん</mark>が修正。<br>初稿は<mark>金曜まで</mark>。提出日は次回決める。</p></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>提出日はどう記録しますか？</h3>
+    <div role="group" aria-label="提出日はどう記録しますか？" data-answer="1"><button type="button">金曜を提出日にする</button><button type="button">未定と明記する</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>金曜は初稿の期限です。メモにない日付は補わず、「提出日は未定」と出力するように指示します。</div></div>
+   </div>
+  </article><article id="topic-1" aria-label="情報セキュリティの例題" hidden>
+   <div class="ih-visual"><div class="ih-vhead"><span>情報セキュリティ</span>講座の内容例</div><div class="ih-paper ih-mail"><b>営業部長　山田</b><small>yamada@<mark>example.net</mark></small><p>至急、添付の請求書を確認してください。</p></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>いつもの送信元は example.jp です。まず何をしますか？</h3>
+    <div role="group" aria-label="いつもの送信元は example.jp です。まず何をしますか？" data-answer="0"><button type="button">別の連絡手段で確認</button><button type="button">添付を開いて確認</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>表示名が同じでも、送信元が異なります。添付は開かず、社内の連絡先を使って本人に確かめます。</div></div>
+   </div>
+  </article><article id="topic-2" aria-label="コンプライアンスの例題" hidden>
+   <div class="ih-visual"><div class="ih-vhead"><span>コンプライアンス</span>講座の内容例</div><div class="ih-conversation"><img src="assets/examples/senior.webp" alt="" width="80" height="80"><p>見積書に有効期限を<br>書き忘れてしまいました。</p></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>先輩として、次の行動につながる伝え方はどちら？</h3>
+    <div role="group" aria-label="先輩として、次の行動につながる伝え方はどちら？" data-answer="1"><button type="button">もっと気をつけて</button><button type="button">送る前に期限欄を見よう</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>確認する場所とタイミングを伝えると、後輩は次の見積書から同じ手順でチェックできます。</div></div>
+   </div>
+  </article><article id="topic-3" aria-label="法改正と制度変更の例題" hidden>
+   <div class="ih-visual"><div class="ih-vhead"><span>法改正と制度変更</span>講座の内容例</div><div class="ih-paper"><b>社内の申請ルール変更例</b><div class="ih-changes"><span>3月まで<strong>紙で提出</strong></span><span>4月から<strong>ポータルで申請</strong></span></div></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>4月入社の社員に、どちらの手順を案内しますか？</h3>
+    <div role="group" aria-label="4月入社の社員に、どちらの手順を案内しますか？" data-answer="0"><button type="button">ポータルからの申請</button><button type="button">紙の申請書の書き方</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>新しい手順の適用日は4月です。入社案内の記載も見直し、申請画面へのリンクを添えましょう。</div></div>
+   </div>
+  </article><article id="topic-4" aria-label="業界・市場の動きの例題" hidden>
+   <div class="ih-visual"><div class="ih-vhead"><span>業界・市場の動き</span>講座の内容例</div><div class="ih-paper ih-data"><b>国内の出荷数の例</b><div><span>前年4月</span><i style="width:60%"></i><b>600台</b></div><div><span>今年4月</span><i style="width:80%"></i><b>800台</b></div></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>この数字から確かに言えるのはどちらですか？</h3>
+    <div role="group" aria-label="この数字から確かに言えるのはどちらですか？" data-answer="1"><button type="button">値下げで出荷が増えた</button><button type="button">前年同月より200台増えた</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>出荷数の差は200台です。理由は数字だけでは決められません。商談では、注文の内訳に変化があったかを聞いてみましょう。</div></div>
+   </div>
+  </article><article id="topic-5" aria-label="新技術・新サービスの例題" hidden>
+   <div class="ih-visual"><div class="ih-vhead"><span>新技術・新サービス</span>講座の内容例</div><div class="ih-paper"><b>自動作成した引き継ぎメモ</b><p>山田さんが<mark>見積もりを確認</mark>して、<br>営業部に共有する。</p></div></div>
+   <div class="ih-check"><p>理解度チェック</p><h3>このまま引き継ぐ前に、何を確かめますか？</h3>
+    <div role="group" aria-label="このまま引き継ぐ前に、何を確かめますか？" data-answer="0"><button type="button">いつまでに確認するか</button><button type="button">誰が見積もりを確認するか</button></div>
+    <div role="status" class="ih-result"><div hidden><b></b>担当者と作業は書かれていますが、期限が抜けています。元の会話に戻り、期限が決まっていなければ依頼者に確認しましょう。</div></div>
+   </div>
+  </article></div>
+ </div>
+ <div class="ih-more"><a class="text-link" href="features.html#themes">6つのテーマと学習の進め方</a><a class="text-link" href="assets/screens/portal-learn.webp" data-iv-learn aria-haspopup="dialog"><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>実際の動画学習画面を見る</a></div>
+ </div>
+</section>
+<section id="voices" class="front-section sel-messages" aria-labelledby="sel-voices-title">
+ <div class="wrap"><header><h2 id="sel-voices-title">代表から。人事から。<wbr><em>現場の先輩から。</em></h2>
+  <p>実際に働く人をモデルにしたキャラクターが、本人の声で仕事の話を届けます。</p></header>
+  <div class="sel-cast"><article>
+   <h3>代表<svg class="ic" viewBox="0 0 30 24" aria-hidden="true"><rect x="1" y="1" width="28" height="22" rx="2"/><path d="m12 7 8 5-8 5z"/></svg></h3><img src="assets/examples/chief.webp" width="150" height="150" decoding="async" alt="">
+   <p>会社をつくった理由を、<br>入社初日のみなさんへ。</p>
+   <button class="sel-listen" type="button" aria-label="代表のメッセージ例を開く" data-speaker="chief" aria-controls="msg-chief" aria-expanded="false">
+    <span><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><svg class="sel-wave" aria-hidden="true" viewBox="0 0 224 56" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 25v6"/><path d="M7 22v12"/><path d="M12 24v8"/><path d="M17 19v18"/><path d="M22 21v14"/><path d="M27 15v26"/><path d="M32 20v16"/><path d="M37 25v6"/><path d="M42 19v18"/><path d="M47 13v30"/><path d="M52 3v50"/><path d="M57 14v28"/><path d="M62 9v38"/><path d="M67 18v20"/><path d="M72 24v8"/><path d="M77 26v4"/><path d="M82 21v14"/><path d="M87 16v24"/><path d="M92 19v18"/><path d="M97 23v10"/><path d="M102 20v16"/><path d="M107 25v6"/><path d="M112 23v10"/><path d="M117 26v4"/><path d="M122 24v8"/><path d="M127 20v16"/><path d="M132 24v8"/><path d="M137 21v14"/><path d="M142 17v22"/><path d="M147 12v32"/><path d="M152 19v18"/><path d="M157 23v10"/><path d="M162 18v20"/><path d="M167 12v32"/><path d="M172 3v50"/><path d="M177 14v28"/><path d="M182 9v38"/><path d="M187 20v16"/><path d="M192 23v10"/><path d="M197 25v6"/><path d="M202 18v20"/><path d="M207 14v28"/><path d="M212 20v16"/><path d="M217 23v10"/><path d="M222 25v6"/></svg><b>例を読む</b>
+   </button>
+   <div hidden id="msg-chief" class="sel-script"><p>ご入社おめでとうございます。私がこの会社をつくったきっかけは、お客様の「誰に聞いたらいいかわからない」という一言でした。迷っている人に気づいたら、自分から声をかけてみてください。</p><button type="button" hidden class="sel-speak">端末の音声で読み上げる</button><small role="status"></small></div>
+  </article><article>
+   <h3>人事担当<svg class="ic" viewBox="0 0 30 24" aria-hidden="true"><rect x="1" y="1" width="28" height="22" rx="2"/><path d="m12 7 8 5-8 5z"/></svg></h3><img src="assets/examples/personnel.webp" width="150" height="150" decoding="async" alt="">
+   <p>育休を申請するときは、<br>まず私に相談してください。</p>
+   <button class="sel-listen" type="button" aria-label="人事担当のメッセージ例を開く" data-speaker="personnel" aria-controls="msg-personnel" aria-expanded="false">
+    <span><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><svg class="sel-wave" aria-hidden="true" viewBox="0 0 224 56" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 25v6"/><path d="M7 22v12"/><path d="M12 24v8"/><path d="M17 19v18"/><path d="M22 21v14"/><path d="M27 15v26"/><path d="M32 20v16"/><path d="M37 25v6"/><path d="M42 19v18"/><path d="M47 13v30"/><path d="M52 3v50"/><path d="M57 14v28"/><path d="M62 9v38"/><path d="M67 18v20"/><path d="M72 24v8"/><path d="M77 26v4"/><path d="M82 21v14"/><path d="M87 16v24"/><path d="M92 19v18"/><path d="M97 23v10"/><path d="M102 20v16"/><path d="M107 25v6"/><path d="M112 23v10"/><path d="M117 26v4"/><path d="M122 24v8"/><path d="M127 20v16"/><path d="M132 24v8"/><path d="M137 21v14"/><path d="M142 17v22"/><path d="M147 12v32"/><path d="M152 19v18"/><path d="M157 23v10"/><path d="M162 18v20"/><path d="M167 12v32"/><path d="M172 3v50"/><path d="M177 14v28"/><path d="M182 9v38"/><path d="M187 20v16"/><path d="M192 23v10"/><path d="M197 25v6"/><path d="M202 18v20"/><path d="M207 14v28"/><path d="M212 20v16"/><path d="M217 23v10"/><path d="M222 25v6"/></svg><b>例を読む</b>
+   </button>
+   <div hidden id="msg-personnel" class="sel-script"><p>育休を考え始めたら、まずは人事にご相談ください。時期がまだ決まっていなくても大丈夫です。必要な書類と、申請までの予定を一緒に確認します。</p><button type="button" hidden class="sel-speak">端末の音声で読み上げる</button><small role="status"></small></div>
+  </article><article>
+   <h3>現場の先輩<svg class="ic" viewBox="0 0 30 24" aria-hidden="true"><rect x="1" y="1" width="28" height="22" rx="2"/><path d="m12 7 8 5-8 5z"/></svg></h3><img src="assets/examples/senior.webp" width="150" height="150" decoding="async" alt="">
+   <p>梱包する前に、ここだけは<br>必ず一緒に確認しましょう。</p>
+   <button class="sel-listen" type="button" aria-label="現場の先輩のメッセージ例を開く" data-speaker="senior" aria-controls="msg-senior" aria-expanded="false">
+    <span><svg class="ic" aria-hidden="true"><use href="#play"/></svg></span><svg class="sel-wave" aria-hidden="true" viewBox="0 0 224 56" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M2 25v6"/><path d="M7 22v12"/><path d="M12 24v8"/><path d="M17 19v18"/><path d="M22 21v14"/><path d="M27 15v26"/><path d="M32 20v16"/><path d="M37 25v6"/><path d="M42 19v18"/><path d="M47 13v30"/><path d="M52 3v50"/><path d="M57 14v28"/><path d="M62 9v38"/><path d="M67 18v20"/><path d="M72 24v8"/><path d="M77 26v4"/><path d="M82 21v14"/><path d="M87 16v24"/><path d="M92 19v18"/><path d="M97 23v10"/><path d="M102 20v16"/><path d="M107 25v6"/><path d="M112 23v10"/><path d="M117 26v4"/><path d="M122 24v8"/><path d="M127 20v16"/><path d="M132 24v8"/><path d="M137 21v14"/><path d="M142 17v22"/><path d="M147 12v32"/><path d="M152 19v18"/><path d="M157 23v10"/><path d="M162 18v20"/><path d="M167 12v32"/><path d="M172 3v50"/><path d="M177 14v28"/><path d="M182 9v38"/><path d="M187 20v16"/><path d="M192 23v10"/><path d="M197 25v6"/><path d="M202 18v20"/><path d="M207 14v28"/><path d="M212 20v16"/><path d="M217 23v10"/><path d="M222 25v6"/></svg><b>例を読む</b>
+   </button>
+   <div hidden id="msg-senior" class="sel-script"><p>箱を閉じる前に、納品書の品番と数量を、目の前の商品と見比べましょう。似た品番の商品があるので、最後の一文字まで一緒に読み上げます。</p><button type="button" hidden class="sel-speak">端末の音声で読み上げる</button><small role="status"></small></div>
+  </article></div>
+  <p class="sel-fine">登場人物とメッセージは一例です。キャラクターと声の作成は2人分まで初期費用に含まれます。</p>
+ </div>
+</section>
+<section id="cast" class="rr rr-cast" aria-labelledby="rr-cast-title">
+ <div class="wrap">
+  <header><div><p class="ih-kicker">動画の登場人物</p><h2 id="rr-cast-title">聞き手と<em>答える人を選ぶ。</em></h2></div>
+  <p>一人で説明するなら、答える人は「なし」に。<br>二人を選べば、質問に答える対談になります。</p></header>
+  <div class="rr-band rr-first">
+   <div><h3 id="rr-ask"><span>1</span>聞き手<small>質問する人</small></h3>
+    <div role="group" class="rr-portraits" aria-labelledby="rr-ask" data-host><button type="button" data-face="ai" aria-pressed="true">
+ <span><img src="assets/roles/ai.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>アイ</strong></button><button type="button" data-face="sora" aria-pressed="false">
+ <span><img src="assets/roles/sora.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>ソラ</strong></button><button type="button" data-face="president" aria-pressed="false">
+ <span><img src="assets/roles/president.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>代表</strong></button><button type="button" data-face="hr" aria-pressed="false" disabled>
+ <span><img src="assets/roles/hr.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>人事担当</strong></button><button type="button" data-face="sales" aria-pressed="false">
+ <span><img src="assets/roles/sales.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>営業担当</strong></button><button type="button" data-face="senior" aria-pressed="false">
+ <span><img src="assets/roles/senior.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>先輩社員</strong></button><button type="button" data-face="mecha" aria-pressed="false">
+ <span><img src="assets/roles/mecha.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>メカスーツ</strong></button><button type="button" data-face="mini" aria-pressed="false">
+ <span><img src="assets/roles/mini.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>ミニキャラ</strong></button></div>
+    <div class="rr-fixed" hidden><img width="190" height="107" alt=""><div><strong></strong><p>物語に合わせて聞き手が決まります。</p></div></div>
+   </div>
+   <div class="rr-choice"><b>選択中</b><span aria-live="polite" aria-atomic="true">アイ × 人事担当</span>
+    <button type="button" data-preview aria-haspopup="dialog">会話の例を見る</button></div>
+  </div>
+  <div class="rr-band rr-second"><h3 id="rr-reply"><span>2</span>答える人<small>資料に沿って説明する人</small></h3>
+   <div role="group" class="rr-portraits" data-guest aria-labelledby="rr-reply"><button type="button" data-face="none" aria-pressed="false">
+ <span><b aria-hidden="true">声</b></span><strong>なし</strong></button><button type="button" data-face="sora" aria-pressed="false">
+ <span><img src="assets/roles/sora.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>ソラ</strong></button><button type="button" data-face="president" aria-pressed="false">
+ <span><img src="assets/roles/president.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>代表</strong></button><button type="button" data-face="hr" aria-pressed="true">
+ <span><img src="assets/roles/hr.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>人事担当</strong></button><button type="button" data-face="sales" aria-pressed="false">
+ <span><img src="assets/roles/sales.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>営業担当</strong></button><button type="button" data-face="senior" aria-pressed="false">
+ <span><img src="assets/roles/senior.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>先輩社員</strong></button><button type="button" data-face="mecha" aria-pressed="false">
+ <span><img src="assets/roles/mecha.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>メカスーツ</strong></button><button type="button" data-face="mini" aria-pressed="false">
+ <span><img src="assets/roles/mini.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>ミニキャラ</strong></button><button type="button" data-face="momotaro" aria-pressed="false">
+ <span><img src="assets/roles/momotaro.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>桃太郎</strong></button><button type="button" data-face="red" aria-pressed="false">
+ <span><img src="assets/roles/red.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>赤ずきん</strong></button><button type="button" data-face="holmes" aria-pressed="false">
+ <span><img src="assets/roles/holmes.webp" alt="" width="74" height="74" decoding="async" loading="lazy"></span><strong>ホームズ</strong></button></div>
+  </div>
+  <div class="rr-bottom"><span>桃太郎、赤ずきん、ホームズを選ぶと、聞き手も物語に合わせて切り替わります。</span>
+   <a href="#templates">ほかのテンプレートを見る</a></div>
+ </div></section>
+<section id="series" class="rr rr-series" aria-labelledby="rr-series-title">
+ <div class="wrap">
+ <header class="rr-center"><h2 id="rr-series-title">聞き手は同じ。<wbr><em>答えるのは、それぞれの担当者。</em></h2>
+ <p>一人の案内役が、<wbr>入社したばかりの社員に代わって質問します。</p></header>
+ <div class="rr-grid"><div class="rr-guide"><span>聞き手</span><img src="assets/roles/ai.webp" alt="" width="74" height="74" decoding="async" loading="lazy"><strong>アイ</strong><p>新入社員の案内役</p></div>
+ <div class="rr-branches">
+  <button type="button" data-example="president" aria-expanded="false" aria-controls="reply-president">
+   <img src="assets/roles/president.webp" alt="" width="74" height="74" decoding="async" loading="lazy"><span class="rr-responder"><strong>代表</strong><b>会社の歩み</b></span>
+   <span class="rr-qa"><strong>「この会社をつくった理由は？」</strong><span>創業当時に出会ったお客様の話を紹介。</span><span id="reply-president" hidden>最初のお客様の「誰に相談したらいいかわからない」という言葉がきっかけです。困ったときに、真っ先に相談できる会社をつくりたいと思いました。</span></span><i aria-hidden="true"></i>
+  </button><button type="button" data-example="hr" aria-expanded="false" aria-controls="reply-hr">
+   <img src="assets/roles/hr.webp" alt="" width="74" height="74" decoding="async" loading="lazy"><span class="rr-responder"><strong>人事担当</strong><b>勤怠のルール</b></span>
+   <span class="rr-qa"><strong>「打刻を忘れたら、どうしますか？」</strong><span>修正を申請する手順を画面に沿って説明。</span><span id="reply-hr" hidden>勤怠画面で日付を選び、実際に働き始めた時刻と理由を入力してください。修正を申請したら、承認されたか確認しましょう。</span></span><i aria-hidden="true"></i>
+  </button><button type="button" data-example="senior" aria-expanded="false" aria-controls="reply-senior">
+   <img src="assets/roles/senior.webp" alt="" width="74" height="74" decoding="async" loading="lazy"><span class="rr-responder"><strong>先輩社員</strong><b>商談の準備</b></span>
+   <span class="rr-qa"><strong>「初めての訪問、何を準備しますか？」</strong><span>提案書を見ながら、準備する資料を確認。</span><span id="reply-senior" hidden>まず、事前に伺ったお客様の悩みを一つ書き出してみよう。それに近い導入例を提案書に入れて、当日聞きたいことを整理しておくといいよ。</span></span><i aria-hidden="true"></i>
+  </button>
+ </div></div>
+ <div class="rr-bottom"><span>新入社員向けの動画シリーズ例です。質問を選ぶと回答例が開きます。</span></div>
+ </div></section>
+<div id="movies"></div>
+<section id="templates" class="rr rr-library" aria-labelledby="rr-library-title">
+ <div class="wrap">
+  <header class="rr-center" id="videos"><h2 id="rr-library-title">おなじみの登場人物が、<wbr><em>仕事の疑問に答えます。</em></h2>
+   <p>物語ごとに、質問する役と答える役が決まっています。</p></header>
+  <div class="rr-three"><button class="rr-film" data-video="01" type="button" aria-haspopup="dialog" aria-label="新人研修「仕事を頼むとき、何を伝える？」を再生　2:06">
+  <span class="rr-trailer"><img src="assets/01.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>2:06</small></span>
+  <span class="rr-info"><b>新人研修</b><strong>仕事を頼むとき、何を伝える？</strong><span><span>聞き手 <b>犬・猿・雉</b></span><span>答える人 <b>桃太郎</b></span></span></span></button><button class="rr-film" data-video="02" type="button" aria-haspopup="dialog" aria-label="情報セキュリティ「上司からのメール、本物かな？」を再生　2:26">
+  <span class="rr-trailer"><img src="assets/02.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>2:26</small></span>
+  <span class="rr-info"><b>情報セキュリティ</b><strong>上司からのメール、本物かな？</strong><span><span>聞き手 <b>オオカミ</b></span><span>答える人 <b>赤ずきん</b></span></span></span></button><button class="rr-film" data-video="03" type="button" aria-haspopup="dialog" aria-label="経費精算「領収書をなくしたら？」を再生　1:46">
+  <span class="rr-trailer"><img src="assets/03.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>1:46</small></span>
+  <span class="rr-info"><b>経費精算</b><strong>領収書をなくしたら？</strong><span><span>聞き手 <b>ワトソン</b></span><span>答える人 <b>ホームズ</b></span></span></span></button></div>
+  <h3 id="more-templates">会社紹介や制度説明に使える<wbr><em>テンプレート</em></h3>
+  <div class="rr-three"><button class="rr-film" data-video="04" type="button" aria-haspopup="dialog" aria-label="会社紹介「どんな会社なんですか？」を再生　1:46">
+  <span class="rr-trailer"><img src="assets/04.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>1:46</small></span>
+  <span class="rr-info"><b>会社紹介</b><strong>どんな会社なんですか？</strong><span><span>形式 <b>ホワイトボード型</b></span><span>内容 <b>事業の紹介</b></span></span></span></button><button class="rr-film" data-video="05" type="button" aria-haspopup="dialog" aria-label="制度の説明「都税はどういう仕組み？」を再生　2:59">
+  <span class="rr-trailer"><img src="assets/05.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>2:59</small></span>
+  <span class="rr-info"><b>制度の説明</b><strong>都税はどういう仕組み？</strong><span><span>形式 <b>対話型</b></span><span>内容 <b>制度の解説</b></span></span></span></button><button class="rr-film" data-video="06" type="button" aria-haspopup="dialog" aria-label="経営方針「社長が大切にしていることは？」を再生　2:45">
+  <span class="rr-trailer"><img src="assets/06.jpg" alt="" width="800" height="450" loading="lazy"><span class="rr-play" aria-hidden="true"><svg class="ic"><use href="#play"/></svg></span><small>2:45</small></span>
+  <span class="rr-info"><b>経営方針</b><strong>社長が大切にしていることは？</strong><span><span>形式 <b>対話型</b></span><span>内容 <b>社長の言葉</b></span></span></span></button></div>
+  <div class="rr-more"><a href="movies.html#videos">動画6本と確認テストを見る</a><a href="#formats">5つの動画形式を比べる</a></div>
+ </div></section>
+<section class="front-section ih-studio" id="formats" aria-labelledby="ih-ftitle">
+ <div class="wrap">
+ <header class="ih-heading"><div><p class="ih-kicker">御社の資料でつくる研修動画</p>
+ <h2 id="ih-ftitle">伝えたい内容で選ぶ、<br><em>5つの動画形式。</em></h2></div>
+ <p>お手元の資料を入れて、動画の形式と長さを選びます。<br class="wide">会議室の使い方なら、予約の疑問には対話で答え、退室時の手順は板書で示せます。</p></header>
+ <div class="ih-switch ih-formats" data-choose>
+ <div class="ih-tabs" role="group" aria-label="動画の形式を選ぶ"><button type="button" aria-controls="style-intro" aria-pressed="false"><img src="assets/formats/intro.webp" width="108" height="61" loading="lazy" alt=""><span>紹介動画<small>ひとりのナレーション</small></span></button><button type="button" aria-controls="style-talk" aria-pressed="true"><img src="assets/formats/talk.webp" width="108" height="61" loading="lazy" alt=""><span>対話型<small>質問役と説明役のふたり</small></span></button><button type="button" aria-controls="style-board" aria-pressed="false"><img src="assets/formats/board.webp" width="108" height="61" loading="lazy" alt=""><span><i>ホワイト</i><i>ボード型</i><small>ふたりの会話と板書</small></span></button><button type="button" aria-controls="style-draw" aria-pressed="false"><img src="assets/formats/draw.webp" width="108" height="61" loading="lazy" alt=""><span><i>手描き</i><i>ホワイトボード型</i><small>ひとりの声と手描きの図解</small></span></button><button type="button" aria-controls="style-book" aria-pressed="false"><img src="assets/formats/book.webp" width="108" height="61" loading="lazy" alt=""><span>本の解説型<small>大きな図解とふたりの解説</small></span></button></div>
+ <div class="ih-panels"><article id="style-intro" aria-label="紹介動画の制作例" hidden>
+  <button data-frame type="button" aria-label="紹介動画の制作画面を拡大" aria-haspopup="dialog"><img src="assets/formats/intro.webp" alt="会議室をみんなで気持ちよく使うために" width="576" height="324" loading="lazy"><span><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>拡大</span></button>
+  <div class="ih-explain"><div class="ih-byline">紹介動画　ひとりのナレーション</div><h3>会議室をみんなで気持ちよく使うために</h3><p>写真や文字にひとりの声を重ね、伝えたいことを簡潔にまとめます。</p><p><b>向いている資料</b>会社やサービスの紹介、短いお知らせ</p><template>利用案内の冒頭で、予約から退室までのルールを紹介します。</template></div>
+ </article><article id="style-talk" aria-label="対話型の制作例" >
+  <button data-frame type="button" aria-label="対話型の制作画面を拡大" aria-haspopup="dialog"><img src="assets/formats/talk.webp" alt="会議室はどう予約する？" width="576" height="324" loading="lazy"><span><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>拡大</span></button>
+  <div class="ih-explain"><div class="ih-byline">対話型　質問役と説明役のふたり</div><h3>会議室はどう予約する？</h3><p>聞き手が、社員の疑問を代わりに質問。担当者が答える形で、ルールの理由や例外まで伝えます。</p><p><b>向いている資料</b>社内規程、制度の説明、よくある質問</p><template>「何時間使えますか？」「一度に予約できるのは2時間までです」</template></div>
+ </article><article id="style-board" aria-label="ホワイトボード型の制作例" hidden>
+  <button data-frame type="button" aria-label="ホワイトボード型の制作画面を拡大" aria-haspopup="dialog"><img src="assets/formats/board.webp" alt="使い終わったら何をする？" width="576" height="324" loading="lazy"><span><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>拡大</span></button>
+  <div class="ih-explain"><div class="ih-byline">ホワイトボード型　ふたりの会話と板書</div><h3>使い終わったら何をする？</h3><p>会話に合わせて手順を板書します。復習用に板書をPDFでも受け取れます。</p><p><b>向いている資料</b>作業の流れや手順書、新人研修</p><template>机を拭く、エアコンを消す、照明を消す。退室前の手順を順番に確認します。</template></div>
+ </article><article id="style-draw" aria-label="手描きホワイトボード型の制作例" hidden>
+  <button data-frame type="button" aria-label="手描きホワイトボード型の制作画面を拡大" aria-haspopup="dialog"><img src="assets/formats/draw.webp" alt="引き継ぎメモの書き方" width="576" height="324" loading="lazy"><span><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>拡大</span></button>
+  <div class="ih-explain"><div class="ih-byline">手描きホワイトボード型　ひとりの声と手描きの図解</div><h3>引き継ぎメモの書き方</h3><p>ペンで図を描きながら、間違えやすい判断をひとつに絞って解説。長さの目安は約1分〜1分半です。</p><p><b>向いている資料</b>注意喚起、よくあるミスの解説</p><template>「見積もりを確認」だけのメモに、担当者・期限・作業を書き足して比べます。</template></div>
+ </article><article id="style-book" aria-label="本の解説型の制作例" hidden>
+  <button data-frame type="button" aria-label="本の解説型の制作画面を拡大" aria-haspopup="dialog"><img src="assets/formats/book.webp" alt="健康診断はいつ、どこで？" width="576" height="324" loading="lazy"><span><svg aria-hidden="true" class="ic" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 0 14 7 7 0 1 0 0-14ZM15 15l6 6M7 10h6M10 7v6"/></svg>拡大</span></button>
+  <div class="ih-explain"><div class="ih-byline">本の解説型　大きな図解とふたりの解説</div><h3>健康診断はいつ、どこで？</h3><p>ページの多い資料を章ごとに整理し、大きな図解を見ながらふたりで要点を説明します。</p><p><b>向いている資料</b>社内の手引き、規程集、長い資料の要約</p><template>受診期間をカレンダーで示し、次に予約方法と当日の注意点を説明します。</template></div>
+ </article></div>
+ </div>
+ <div class="ih-more"><a class="text-link" href="movies.html#videos">音声付きの制作例を6本見る</a><a class="text-link" href="#cast">登場人物と声の選び方</a></div>
+ </div>
+</section>
+<section id="materials" class="front-section sel-side" aria-labelledby="sel-materials-title">
+ <div class="wrap">
+  <div class="sel-intro"><p class="front-label">オリジナル動画制作</p>
+   <h2 id="sel-materials-title">毎回説明している<br>その資料を、<em>1本の動画に。</em></h2>
+   <p>新人研修や社内手続きでお使いの資料から、研修動画を1本無料で制作します。</p>
+   <p>「領収書をなくしたら？」など、仕事で迷う場面を動画で解説。視聴後のテストで、誰がどこまで理解したかを確認できます。</p>
+   <a class="btn solid" href="contact.html?source=video">動画を1本無料で作る<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a>
+  </div>
+  <div class="sel-films"><h3>資料と動画の例</h3>
+   <div class="sel-panel"><button type="button" data-video="01" aria-label="新人向けの手引きの動画を再生　2:06">
+    <span class="sel-still"><img src="assets/01.jpg" width="800" height="450" decoding="async" alt=""><i><svg class="ic" aria-hidden="true"><use href="#play"/></svg></i><b>2:06</b></span>
+    <span><strong><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14M5 9l4 1m6 0 4-1M5 13l4 1m6 0 4-1"/></svg>新人向けの手引き</strong>担当と期限が伝わる仕事の頼み方。</span>
+   </button><button type="button" data-video="02" aria-label="情報管理の手引きの動画を再生　2:26">
+    <span class="sel-still"><img src="assets/02.jpg" width="800" height="450" decoding="async" alt=""><i><svg class="ic" aria-hidden="true"><use href="#play"/></svg></i><b>2:26</b></span>
+    <span><strong><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l9 4v5q0 7-9 11-9-4-9-11V6zM8 12l3 3 5-6"/></svg>情報管理の手引き</strong>上司の名前で届いたメールの見分け方。</span>
+   </button><button type="button" data-video="03" aria-label="経費精算規程の動画を再生　1:46">
+    <span class="sel-still"><img src="assets/03.jpg" width="800" height="450" decoding="async" alt=""><i><svg class="ic" aria-hidden="true"><use href="#play"/></svg></i><b>1:46</b></span>
+    <span><strong><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 11h8m-8 4h8m-8 4h4"/></svg>経費精算規程</strong>領収書をなくしたときの手順。</span>
+   </button></div>
+  </div>
+ </div>
+</section>
+<section class="rates front-section" id="pricing">
+  <div class="wrap">
+   <header class="front-title"><h2>人数で選べる<em>料金プラン</em></h2>
+    <ul><li><svg class="ic" aria-hidden="true"><use href="#check"/></svg><a href="features.html#portal">社内ポータル</a></li><li><svg class="ic" aria-hidden="true"><use href="#check"/></svg><a href="features.html#production">オリジナル動画制作</a></li><li><svg class="ic" aria-hidden="true"><use href="#check"/></svg><a href="features.html#learning">学習管理</a></li><li><svg class="ic" aria-hidden="true"><use href="#check"/></svg><a href="features.html#courses">最新トレンド講座</a></li></ul>
+   </header>
+   <div class="ih-fees">
+    <p>12か月契約の料金です。<wbr>1人あたりの金額は各プランの上限人数で利用した場合の目安です。<wbr>表示はすべて税抜です。</p>
+    <table class="ih-rate">
+ <thead><tr><th scope="col">利用人数</th><th scope="col">1人あたりの月額</th><th scope="col">月額総額</th></tr></thead>
+ <tbody><tr data-max="15" data-cost="29600"><th scope="row">1〜15名</th><td>約 <b>1,970</b> 円</td><td>29,600円</td></tr><tr data-max="30" data-cost="44600"><th scope="row">16〜30名</th><td>約 <b>1,490</b> 円</td><td>44,600円</td></tr><tr data-max="50" data-cost="64600"><th scope="row">31〜50名</th><td>約 <b>1,290</b> 円</td><td>64,600円</td></tr><tr data-max="75" data-cost="79600"><th scope="row">51〜75名</th><td>約 <b>1,060</b> 円</td><td>79,600円</td></tr><tr data-max="100" data-cost="99600"><th scope="row">76〜100名</th><td>約 <b>1,000</b> 円</td><td>99,600円</td></tr></tbody>
+ </table>
+    <details class="ih-higher"><summary>101〜500名の料金</summary><table class="ih-rate">
+ <thead><tr><th scope="col">利用人数</th><th scope="col">1人あたりの月額</th><th scope="col">月額総額</th></tr></thead>
+ <tbody><tr data-max="150" data-cost="129600"><th scope="row">101〜150名</th><td>約 <b>860</b> 円</td><td>129,600円</td></tr><tr data-max="200" data-cost="159600"><th scope="row">151〜200名</th><td>約 <b>800</b> 円</td><td>159,600円</td></tr><tr data-max="300" data-cost="209600"><th scope="row">201〜300名</th><td>約 <b>700</b> 円</td><td>209,600円</td></tr><tr data-max="500" data-cost="309600"><th scope="row">301〜500名</th><td>約 <b>620</b> 円</td><td>309,600円</td></tr></tbody>
+ </table></details>
+   </div>
+   <div class="setup-row"><div>初期費用 <strong>98,000</strong> 円</div><p>初期設定・使い方の説明・キャラクターと声の作成（2人分）・<wbr>最初の10万ポイントが含まれます。</p><a class="btn solid" href="pricing.html#estimate">人数を入れて試算する<svg class="next-mark" viewBox="0 0 21 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 8h17m-6-6 6 6-6 6"/></svg></a></div>
+   <div class="rate-terms"><p>毎月の料金には動画制作用の10万ポイントが含まれます。<wbr>6か月契約の場合は月額が15％増になります。</p>
+    <p>動画ファイルの持ち出しは社内利用に限り1本4,800円です。<wbr><a href="contact.html?source=estimate">501名以上のご利用はお問い合わせください。</a></p>
+    <p><a href="pricing.html#options">動画の制作回数と追加料金を見る</a></p>
+   </div>
+  </div>
+ </section>
+<section class="editorial-front front-section" id="column"><div class="wrap">
+  <div class="section-spread"><h2>お役立ち<em>コラム</em></h2><a class="front-jump" href="column.html">コラム一覧を見る<svg class="index-arrow" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></div>
+  <div class="journal-spread">
+   <article><a class="story-lead" href="column-portal.html">
+    <div class="story-window"><img src="assets/screens/search.jpg" alt="社内ポータルで経費と検索し、申請手順と書式を一緒に探せる開発デモの画面" width="1348" height="926" loading="lazy" decoding="async" fetchpriority="low"><small>開発デモ画面</small></div>
+    <div class="paper-meta"><span>情報共有</span><time datetime="2026-12-27">2026.12.27</time><small>約5分</small></div>
+    <h3>社内ポータルに何を載せる？<br>総務への問い合わせから選ぶ掲載例<svg class="index-arrow" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></h3>
+   </a></article>
+   <div class="story-list"><article data-section="情報共有" data-key="社内ポータル 編集権限 公開担当 部署異動 引き継ぎ 担当交代 権限管理 点検表"><a href="column-portal-editors.html">
+  <div class="paper-meta"><span>情報共有</span><time datetime="2026-12-30">2026.12.30</time><small>約4分</small></div><div><h3>社内ポータルの編集権限は誰に渡す？<span>異動時の点検表と引き継ぎ文例</span></h3></div><svg class="index-arrow" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></article><article data-section="マニュアル" data-key="研修動画 字幕 自動字幕 文字起こし 操作音 消音 アクセシビリティ 動画マニュアル"><a href="column-training-captions.html">
+  <div class="paper-meta"><span>マニュアル</span><time datetime="2026-12-30">2026.12.30</time><small>約4分</small></div><div><h3>研修動画の字幕の作り方<span>自動字幕の修正例と音を消して確かめる手順</span></h3></div><svg class="index-arrow" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></article><article data-section="情報共有" data-key="「見られない」と言った社員に、最初に何を聞くか 現場の端末で、最初に止まる場所を見つける 開く理由がない人には、普段のやり方を見せてもらう 「シフト交代」で検索した人に何が出るか 閲覧は8人のまま。ポータル経由の申請完了は4人から7人に 次に人事が直すのは、検索欄の外にある"><a href="column-ignored.html">
+  <div class="paper-meta"><span>情報共有</span><time datetime="2026-12-27">2026.12.27</time><small>約6分</small></div><div><h3>社内ポータルが見られない理由と改善方法<span>店舗のシフト交代申請を例に</span></h3></div><svg class="index-arrow" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></article></div>
+  </div></div></section>
+<section class="faq pad" id="faq">
     <div class="wrap faq-inner">
       <div class="sec-title"><h2>よくある質問</h2></div>
       <div class="questions">
-        <details><summary>どんな資料を動画にできますか？</summary><p>PDFやWordで作った就業規則、入社案内、経費精算の手順、営業資料などを使えます。動画と元の資料を同じポータルに載せられるので、細かい条件は原文で確認できます。</p></details>
-        <details><summary>撮影や動画編集の経験は必要ですか？</summary><p>必要ありません。資料をもとに、既存のキャラクターやAI音声を使って制作できます。自社の社員に似せたキャラクターの制作も、別途ご相談いただけます。</p></details>
+        <details><summary>どんな資料を動画にできますか？</summary><p>PDF、Word、PowerPoint、Excel、テキスト、画像を使えます。就業規則や入社案内、営業資料などが一例です。動画と元の資料を同じポータルに載せられるので、細かい条件は原文で確認できます。</p></details>
+        <details><summary>撮影や動画編集の経験は必要ですか？</summary><p>必要ありません。御社で資料を入れ、動画の形式と長さを選んで作れます。使い方の説明とキャラクター・声の作成（2人分）は初期費用に含まれます。</p></details>
         <details><summary>部署や役職によって研修を変えられますか？</summary><p>はい。全社員共通の情報に加えて、所属や入社年次に応じた教材と、一人ひとりに必要な復習を組み合わせられます。<a class="text-link" href="scenes.html#paths">社員別の研修例を見る</a></p></details>
         <details><summary>誰がどこまで動画を見たか、わかりますか？</summary><p>管理者は動画ごとに、まだ見ていない人、途中まで見た人、最後まで見た人を確認できます。視聴後の確認テストの結果も、社員ごとに見られます。<a class="text-link" href="column-watched.html">受講記録の読み方</a></p></details>
         <details><summary>社内規程を変更したときはどうなりますか？</summary><p>更新した資料を登録し、動画とテストの内容を確認してから再配信できます。ポータルには最新版の資料を掲載できます。</p></details>

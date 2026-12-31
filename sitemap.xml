@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://irohanavi.jp/</loc><lastmod>2026-12-30</lastmod>
+    <loc>https://irohanavi.jp/</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/home.jpg</image:loc></image:image>
-    <image:image><image:loc>https://irohanavi.jp/assets/screens/compare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://irohanavi.jp/assets/screens/portal-home.webp</image:loc></image:image>
+    <image:image><image:loc>https://irohanavi.jp/assets/screens/portal-learn.webp</image:loc></image:image>
+    <image:image><image:loc>https://irohanavi.jp/assets/screens/portal-history.webp</image:loc></image:image>
+    <image:image><image:loc>https://irohanavi.jp/assets/screens/search.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://irohanavi.jp/features.html</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/features.html</loc><lastmod>2027-01-01</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/home.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/history.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/learn.jpg</image:loc></image:image>
@@ -29,7 +32,7 @@
     <loc>https://irohanavi.jp/scenes.html</loc><lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/movies.html</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/movies.html</loc><lastmod>2027-01-01</lastmod>
     <video:video>
       <video:thumbnail_loc>https://irohanavi.jp/assets/01.jpg</video:thumbnail_loc>
       <video:title>桃太郎と学ぶ新人研修の基本</video:title>
@@ -77,19 +80,19 @@
     <loc>https://irohanavi.jp/lesson.html</loc><lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/pricing.html</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/pricing.html</loc><lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://irohanavi.jp/flow.html</loc><lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/faq.html</loc><lastmod>2026-12-28</lastmod>
+    <loc>https://irohanavi.jp/faq.html</loc><lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://irohanavi.jp/company.html</loc><lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/column.html</loc><lastmod>2026-12-30</lastmod>
+    <loc>https://irohanavi.jp/column.html</loc><lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://irohanavi.jp/column-unopened.html</loc><lastmod>2026-12-27</lastmod>
