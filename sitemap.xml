@@ -187,4 +187,8 @@
       <video:publication_date>2026-12-27T21:08:00+09:00</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://irohanavi.jp/video-study.html</loc><lastmod>2027-01-01</lastmod>
+    <image:image><image:loc>https://irohanavi.jp/assets/02.jpg</image:loc></image:image>
+  </url>
 </urlset>
