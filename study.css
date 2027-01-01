@@ -1,5 +1,8 @@
 .study-lead{display:grid;grid-template-columns:1fr minmax(0,43%);align-items:center;gap:clamp(1.6rem,4vw,4rem);margin:0 auto 2.5rem}
-.study-lead h1{font-size:clamp(2.1rem,3.8vw,3.05rem);line-height:1.45;margin:.36em 0 .5em;text-wrap:pretty}
+.study-lead>div{container-type:inline-size;min-width:0}
+.study-lead h1{font-size:clamp(1.52rem,2.7vw,2.35rem);font-size:clamp(1.65rem,6.6cqi,2.5rem);line-height:1.55;margin:.4em 0 .55em;letter-spacing:.015em}
+.study-lead h1 span{display:inline-block}
+@media(max-width:450px){.study-lead h1{font-size:clamp(1.6rem,7.6vw,2rem)}.study-lead h1 em{max-width:100%}}
 .study-lead p:not(.ins-label),.study-lead figure{color:var(--copy);margin:0}
 .study-lead .meta{font-size:.88rem;margin-top:1.25rem!important;color:var(--sub)!important}
 .study-lead figure a{display:block;color:white;background:var(--navy);border-radius:16px;overflow:hidden}
