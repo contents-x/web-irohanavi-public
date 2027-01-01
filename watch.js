@@ -1,4 +1,15 @@
 (() => {
+  const showTranscript=()=>{
+    if (location.hash!=='#transcript') return;
+    const text=document.getElementById('transcript');
+    const parent=text?.closest('details');
+    if(parent&&!parent.open){
+      parent.open=true;
+      parent.scrollIntoView({block:'start'});
+    }
+  };
+  showTranscript();
+  window.addEventListener('hashchange',showTranscript);
   const player = document.getElementById('wv-player');
   if (!player) return;
   const chapters = Array.from(document.querySelectorAll('.wv-scenes a[data-time]'));
@@ -31,7 +42,7 @@
     player.currentTime = offsets[i];
     player.play().catch(() => player.focus());
     if (location.protocol === 'https:' || location.protocol === 'http:') {
-      history.replaceState(history.state, '', a.href);
+      try{history.replaceState(history.state, '', a.href)}catch{}
     }
     const rect = player.getBoundingClientRect();
     const header = document.querySelector('.header').offsetHeight;

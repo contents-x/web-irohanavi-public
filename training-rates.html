@@ -6,12 +6,12 @@
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="theme-color" content="#ffffff">
 <title>研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ</title>
-<meta name="description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<meta name="description" content="研修の視聴開始率・完了率、受験率、合格率、修了率を人数から計算。目標修了率に届くまで、あと何名の合格が必要か分かります。30名の例で計算式と再案内の順序を解説します。">
 <link rel="icon" href="assets/logo.svg">
 <link rel="preload" as="font" href="assets/jp-bold.woff" type="font/woff" crossorigin>
 <link rel="stylesheet" href="main.css">
-<script src="main.js" defer></script>
-<link rel="stylesheet" href="site.css?v=20270101-info">
+<script src="main.js?v=20270101-calc" defer></script>
+<link rel="stylesheet" href="site.css?v=20270101-calc">
 <link rel="stylesheet" href="product.css">
 <link rel="stylesheet" href="portal.css">
 <link rel="stylesheet" href="journal.css">
@@ -21,19 +21,19 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://irohanavi.jp/training-rates.html">
 <meta property="og:title" content="研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ">
-<meta property="og:description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<meta property="og:description" content="研修の視聴開始率・完了率、受験率、合格率、修了率を人数から計算。目標修了率に届くまで、あと何名の合格が必要か分かります。30名の例で計算式と再案内の順序を解説します。">
 <meta property="og:image" content="https://irohanavi.jp/assets/screens/history.jpg">
 <meta property="og:image:alt" content="研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧">
 <meta property="og:image:width" content="1363">
 <meta property="og:image:height" content="936">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ">
-<meta name="twitter:description" content="研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。">
+<meta name="twitter:description" content="研修の視聴開始率・完了率、受験率、合格率、修了率を人数から計算。目標修了率に届くまで、あと何名の合格が必要か分かります。30名の例で計算式と再案内の順序を解説します。">
 <meta name="twitter:image" content="https://irohanavi.jp/assets/screens/history.jpg">
 <meta name="twitter:image:alt" content="研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://irohanavi.jp/#company","name":"Contents X株式会社","url":"https://irohanavi.jp/company.html","sameAs":["https://contentsx.jp/"],"telephone":"+81-3-6261-0764","email":"office@contentsx.jp","foundingDate":"2026-03-03","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"目黒区","streetAddress":"中目黒1-8-8 目黒F2ビル1F"},"legalName":"Contents X株式会社"},{"@type":"WebSite","@id":"https://irohanavi.jp/#site","name":"イロハナビ","url":"https://irohanavi.jp/","inLanguage":"ja-JP","publisher":{"@id":"https://irohanavi.jp/#company"},"alternateName":"irohanavi.jp"},{"@type":"BreadcrumbList","@id":"https://irohanavi.jp/training-rates.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://irohanavi.jp/"},{"@type":"ListItem","position":2,"name":"機能紹介","item":"https://irohanavi.jp/features.html"},{"@type":"ListItem","position":3,"name":"研修の視聴完了率と合格率の計算","item":"https://irohanavi.jp/training-rates.html"}]},{"@type":"WebPage","@id":"https://irohanavi.jp/training-rates.html#page","url":"https://irohanavi.jp/training-rates.html","name":"研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ","description":"研修の対象人数、視聴を始めた人数、完了人数、受験・合格人数から、視聴完了率とテスト合格率を計算。未視聴・視聴途中・未受験・未合格の内訳と、次のフォロー方法も分かります。","inLanguage":"ja-JP","isPartOf":{"@id":"https://irohanavi.jp/#site"},"breadcrumb":{"@id":"https://irohanavi.jp/training-rates.html#crumbs"},"dateModified":"2027-01-01","datePublished":"2027-01-01","publisher":{"@id":"https://irohanavi.jp/#company"},"citation":"https://manabi-naoshi.mhlw.go.jp/guideline/","primaryImageOfPage":{"@type":"ImageObject","url":"https://irohanavi.jp/assets/screens/history.jpg","caption":"研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧","width":1363,"height":936}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://irohanavi.jp/#company","name":"Contents X株式会社","url":"https://irohanavi.jp/company.html","sameAs":["https://contentsx.jp/"],"telephone":"+81-3-6261-0764","email":"office@contentsx.jp","foundingDate":"2026-03-03","address":{"@type":"PostalAddress","addressCountry":"JP","addressRegion":"東京都","addressLocality":"目黒区","streetAddress":"中目黒1-8-8 目黒F2ビル1F"},"legalName":"Contents X株式会社"},{"@type":"WebSite","@id":"https://irohanavi.jp/#site","name":"イロハナビ","url":"https://irohanavi.jp/","inLanguage":"ja-JP","publisher":{"@id":"https://irohanavi.jp/#company"},"alternateName":"irohanavi.jp"},{"@type":"BreadcrumbList","@id":"https://irohanavi.jp/training-rates.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://irohanavi.jp/"},{"@type":"ListItem","position":2,"name":"機能紹介","item":"https://irohanavi.jp/features.html"},{"@type":"ListItem","position":3,"name":"研修の視聴完了率と合格率の計算","item":"https://irohanavi.jp/training-rates.html"}]},{"@type":"WebPage","@id":"https://irohanavi.jp/training-rates.html#page","url":"https://irohanavi.jp/training-rates.html","name":"研修の視聴完了率・テスト合格率の計算ツール｜計算式と例｜イロハナビ","description":"研修の視聴開始率・完了率、受験率、合格率、修了率を人数から計算。目標修了率に届くまで、あと何名の合格が必要か分かります。30名の例で計算式と再案内の順序を解説します。","inLanguage":"ja-JP","isPartOf":{"@id":"https://irohanavi.jp/#site"},"breadcrumb":{"@id":"https://irohanavi.jp/training-rates.html#crumbs"},"dateModified":"2027-01-01","datePublished":"2027-01-01","publisher":{"@id":"https://irohanavi.jp/#company"},"citation":"https://manabi-naoshi.mhlw.go.jp/guideline/","primaryImageOfPage":{"@type":"ImageObject","url":"https://irohanavi.jp/assets/screens/history.jpg","caption":"研修ごとに対象者、視聴状況とテスト合格人数を分けて示した一覧","width":1363,"height":936}}]}</script>
 <link rel="stylesheet" href="insights.css">
-<script src="training-rates.js" defer></script>
+<script src="training-rates.js?v=20270101-goal" defer></script>
 </head>
 <body class="subpage p-training-rates">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
@@ -88,15 +88,16 @@
 <section class="ins-lab" id="calculate" aria-labelledby="lab-title">
  <div class="ins-entry">
   <h2 id="lab-title">研修の人数を入力</h2>
-  <p id="lab-hint">視聴完了後に受験する研修が対象です。再受験した人は1人として数えます。</p>
+  <p id="lab-hint">動画を最後まで見てから受験し、合格すると修了です。同じ研修を同じ集計日でそろえ、再受験しても1名と数えます。</p>
   <div class="ins-fields" role="group" aria-label="集計した人数" aria-describedby="lab-hint">
-   <label>対象者<input type="number" inputmode="numeric" min="1" max="999999" value="30" id="assigned" required><span>名</span></label>
-   <label>うち視聴を開始<input type="number" inputmode="numeric" min="0" max="999999" value="28" id="started" required><span>名</span></label>
-   <label>うち視聴を完了<input type="number" inputmode="numeric" min="0" max="999999" value="18" id="finished" required><span>名</span></label>
-   <label>うちテストを受験<input type="number" inputmode="numeric" min="0" max="999999" value="15" id="tested" required><span>名</span></label>
-   <label>うち合格<input type="number" inputmode="numeric" min="0" max="999999" value="12" id="passed" required><span>名</span></label>
+   <label>対象者<input type="number" disabled inputmode="numeric" min="1" max="999999" value="30" id="assigned" required><span>名</span></label>
+   <label>うち視聴を開始<input type="number" disabled inputmode="numeric" min="0" max="999999" value="28" id="started" required><span>名</span></label>
+   <label>うち視聴を完了<input type="number" disabled inputmode="numeric" min="0" max="999999" value="18" id="finished" required><span>名</span></label>
+   <label>うちテストを受験<input type="number" disabled inputmode="numeric" min="0" max="999999" value="15" id="tested" required><span>名</span></label>
+   <label>うち合格<input type="number" disabled inputmode="numeric" min="0" max="999999" value="12" id="passed" required><span>名</span></label>
+   <label>目標修了率<input type="number" disabled inputmode="numeric" min="1" max="100" value="90" id="goal-rate" required><span>％</span></label>
   </div>
-  <p class="ins-small">初期値は架空の研修例です。入力した人数はこの画面内で計算し、外部に送信しません。</p>
+  <p class="ins-small">初期値は架空の研修例です。入力した数値はこの画面内で計算し、外部に送信しません。</p>
   <button type="button" class="text-link" id="lab-reset" hidden>30名の例に戻す</button>
  </div>
  <div class="ins-results" aria-live="polite" aria-atomic="true">
@@ -106,12 +107,13 @@
    <dl>
     <div><dt>視聴完了率</dt><dd><small>18 / 30名</small><b>60%</b></dd></div>
     <div><dt>テスト合格率</dt><dd><small>12 / 15名</small><b>80%</b></dd></div>
-    <div><dt>対象者全体の合格割合</dt><dd><small>12 / 30名</small><b>40%</b></dd></div>
+    <div><dt>研修修了率（対象者全体）</dt><dd><small>12 / 30名</small><b>40%</b></dd></div>
    </dl>
-   <h3>次に確認する人の内訳</h3>
+   <h3>受講状況の内訳</h3>
    <div class="ins-strip" aria-hidden="true"><i style="flex-grow:2"></i><i style="flex-grow:10"></i><i style="flex-grow:3"></i><i style="flex-grow:3"></i><i style="flex-grow:12"></i></div>
-   <ul class="ins-legend"><li>未視聴 <b>2名</b></li><li>視聴途中 <b>10名</b></li><li>未受験 <b>3名</b></li><li>受験済み・未合格 <b>3名</b></li><li>合格 <b>12名</b></li></ul>
+   <ul class="ins-legend"><li>未視聴 <b>2名</b></li><li>視聴途中 <b>10名</b></li><li>視聴完了・未受験 <b>3名</b></li><li>受験済み・未合格 <b>3名</b></li><li>合格 <b>12名</b></li></ul>
    <p id="lab-summary">対象30名中、視聴完了18名、受験15名、合格12名です。視聴途中の10名には、再生を止めた場面や受講時間を確認します。</p>
+   <p id="lab-goal" class="ins-small"><strong id="goal-result">目標90％には27名の合格が必要です。あと15名です。</strong><br><span id="goal-next">視聴を終えた18名が全員合格しても、未視聴・視聴途中のうち少なくとも9名が最後まで見て合格する必要があります。</span></p>
    <button type="button" class="text-link" id="lab-print" hidden>結果を印刷する</button>
   </div>
   <noscript>上の結果は30名の計算例です。人数を変更するにはJavaScriptを有効にしてください。</noscript>
@@ -120,8 +122,9 @@
 <div class="ins-read">
  <section id="formula">
   <h2>受講率と修了率は、どう違う？</h2>
-  <p>社内で「受講」と呼ぶのは、動画を開いた段階でしょうか。最後まで見た段階でしょうか。30名のうち28名が視聴を始め、18名が最後まで見た場合、受講率は定義によって93.3％にも60％にもなります。報告には、何を数えたかを添えます。</p>
-  <table><caption>30名の研修で15名が受験し、12名が合格した例</caption><thead><tr><th scope="col">指標</th><th scope="col">計算式</th><th scope="col">割合</th></tr></thead>
+  <p>「受講」の基準を視聴開始とすれば、途中で止めた人も含みます。「修了」は、研修ごとに決めた条件を満たしたことです。ここでは、動画の視聴完了とテスト合格の両方を条件にしています。</p>
+  <p id="formula-error" hidden>人数を確認すると、ここに計算式と割合が表示されます。<a class="ihr-jump" href="#calculate">入力欄に戻る</a></p>
+  <table id="formula-table"><caption>研修の進み具合を表す5つの指標</caption><thead><tr><th scope="col">指標</th><th scope="col">計算式</th><th scope="col">割合</th></tr></thead>
    <tbody>
     <tr><th scope="row">視聴開始率</th><td>開始28名 ÷ 対象30名</td><td>93.3％</td></tr>
     <tr><th scope="row">視聴完了率</th><td>完了18名 ÷ 対象30名</td><td>60％</td></tr>
@@ -130,17 +133,25 @@
     <tr><th scope="row">研修修了率<span>合格を修了条件とした場合</span></th><td>合格12名 ÷ 対象30名</td><td>40％</td></tr>
    </tbody>
   </table>
-  <p class="ins-small">比率は百分率で小数第2位を四捨五入。分母が0名のときは「算出不可」と表示します。</p>
-  <p>受験者の8割が合格しても、全員に対する合格割合は4割です。「80％が理解した」と報告すると、未受験者の状況が伝わりません。対象者、集計日、修了条件を決めて、<strong>何人中の何人か</strong>を記録しましょう。</p>
+  <p class="ins-small">割合は小数第2位を四捨五入します。端数で0％や100％に見える場合は「0.1％未満」「99.9％超」とし、分母が0名のときは「算出不可」と表示します。</p>
+  <p>例えば、対象30名のうち15名が受験し、12名が合格した場合、<strong>受験者の合格率は80％、対象者全体の修了率は40％</strong>です。報告には「何人中の何人か」を添えます。</p>
+ </section>
+ <section id="target">
+  <h2 id="goal">目標の修了率まで、あと何名必要？</h2>
+  <p>対象人数に目標修了率を掛け、端数を切り上げると、目標に必要な合格人数が分かります。例えば31名の90％は27.9名なので、28名の合格が必要です。達成の判定には、表示用に丸める前の数値を使います。</p>
+  <h3>30名中12名が合格した研修で、修了率90％を目指す例</h3>
+  <p>必要な合格者は27名。あと15名です。視聴を終えた18名のうち、未受験の3名と再受験が必要な3名が全員合格しても、まだ9名足りません。</p>
+  <p>そこで、テストの案内と並行して、視聴途中の10名には続きを見る時間を確保できるかを聞き、未視聴の2名には案内が届いたかを確かめます。全員が必修の研修なら、目標を100％にして残りの人数を確認します。</p>
+  <div class="guide-links"><a href="#calculate">自社の人数と目標で計算する</a><a href="portal.html#notice-check">未読者と未修了者が重なったら？</a></div>
  </section>
  <section id="follow">
   <h2>同じ12名の合格でも、次の対応は変わります</h2>
-  <p>30名全員が受験して12名しか合格していなければ、まず18名の誤答を設問ごとに比べます。一方、受験した12名が全員合格しているなら、残る18名がテストまで進めない理由を探ります。</p>
+  <p>対象30名のうち12名が合格すると、修了率は40％です。30名全員が受験していれば、残る18名の誤答を設問ごとに比べます。受験したのが12名だけなら、まず残る18名がどこまで視聴したかを確認します。</p>
   <dl class="ins-def">
    <div><dt>未視聴</dt><dd>案内が届いた日時と、対象者の権限で動画が開けるかを確認。研修ページへの直接のリンクを添えて案内します。</dd></div>
    <div><dt>視聴途中</dt><dd>中断した時刻を確認。同じ場面で複数人が止まっていたら、その場面の説明や再生環境を確かめます。</dd></div>
    <div><dt>視聴完了・未受験</dt><dd>確認テストの入口と締め切りを伝えます。回答を送信できたかも確認します。</dd></div>
-   <div><dt>受験済み・未合格</dt><dd>誤った設問に関係する場面を見直し、条件を一つ変えた例でも判断できるかを確認します。</dd></div>
+   <div><dt>受験済み・未合格</dt><dd>誤答した設問に対応する場面を案内します。例えば架空の経費規程を扱う教材なら、<a class="ihr-jump" href="watch-03.html?t=31#wv-player">領収書をなくした場面（0分31秒）</a>を見直してから、<a class="ihr-jump" href="watch-03.html#question-3">支払証明書の記入内容</a>を確かめます。</dd></div>
   </dl>
  </section>
  <section><h2>集計で迷いやすいこと</h2>

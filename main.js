@@ -189,8 +189,12 @@ function toggleMenu(open){
   menu.setAttribute('aria-label',open?'メニューを閉じる':'メニューを開く');
   $('use',menu).setAttribute('href',open?'#close':'#lines');
   nav.classList.toggle('open',open);
+  if(open)nav.querySelector('a[href]')?.focus({preventScroll:true});
 }
 menu.addEventListener('click',()=>toggleMenu(!nav.classList.contains('open')));
+document.addEventListener('focusin',e=>{
+  if(nav.classList.contains('open')&&!nav.contains(e.target)&&!menu.contains(e.target))toggleMenu(false);
+});
 document.addEventListener('click',e=>{
   if(nav.classList.contains('open')&&!e.target.closest('.menu'))toggleMenu(false);
 });

@@ -20,7 +20,7 @@
      const url=new URL(location.href);
      url.searchParams.set('t',String(t));
      url.hash=fragment;
-     if(location.protocol==='https:'||location.protocol==='http:')history.replaceState(history.state,'',url);
+     try{if(/^https?:$/.test(location.protocol))history.replaceState(history.state,'',url)}catch{ /* 再生は続ける */ }
      playAt(player,t);
      if(el.tagName==='A'||matchMedia('(max-width:800px)').matches)player.scrollIntoView({block:'center'});
    }));
@@ -58,7 +58,10 @@
    if(!Number.isFinite(video.duration)||!video.duration)return;
    let seconds=0;
    for(let i=0;i<video.played.length;i++)seconds+=video.played.end(i)-video.played.start(i);
-   const n=Math.min(100,Math.round(seconds/video.duration*100));
+   // 途中を飛ばして最後まで移動した場合も、再生した範囲だけを数える。
+   const complete=video.ended && video.played.length===1 &&
+     video.played.start(0)<0.1 && video.duration-seconds<0.15;
+   const n=complete?100:Math.min(99,Math.floor(seconds/video.duration*100));
    $('#watch-progress').style.width=n+'%';
    $('#watch-value').textContent=n===100?'視聴完了':n+'％';
  }
