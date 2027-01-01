@@ -1,0 +1,128 @@
+/* 研修テーマ。既存ページでは研修へのリンクだけに適用する。 */
+.tr-label{display:flex;align-items:center;gap:.8em;color:var(--blueDeep);font-size:clamp(.83rem,1.18vw,1rem);font-weight:800;line-height:1.6;margin:0 0 1.15rem}
+.tr-label:before{content:"";width:1.8em;height:4px;background:var(--lemon);flex:none}
+.tr-area,.tr-more{padding-block:clamp(3.3rem,6.1vw,5.8rem)}
+.tr-area h2,.tr-more h2,.tr-plan h2{font-size:clamp(1.6rem,2.38vw,2.2rem);line-height:1.5;letter-spacing:.015em;text-wrap:pretty}
+.tr-area h2+p,.tr-detail h2+p,.tr-plan h2+p,.tr-copy h1+p,.tr-examples p,.tr-steps p,.tr-questions p{margin-top:1rem;color:var(--copy);line-height:2}
+.tr-heading,.tr-note,.tr-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.tr-links{display:grid;gap:0 2.5rem;grid-template-columns:1fr 1fr;margin-top:1.7rem}
+.tr-five{grid-template-columns:repeat(3,1fr)}
+.tr-links a{position:relative;display:block;padding:1.35rem 1.6rem 1.35rem 0;border-top:1px solid #c8d8eb}
+.tr-links a:after{content:"→";position:absolute;right:.1rem;top:1.24rem;font-size:1.16rem;color:var(--blue)}
+.tr-links strong{display:block;color:var(--blueDeep);font-size:clamp(1rem,1.36vw,1.18rem)}
+.tr-links span{display:block;color:var(--copy);font-size:.92rem;margin-top:.2rem}
+.tr-links a:hover strong,.tr-sources a:hover,.tr-clip div a:hover{text-decoration:underline;text-underline-offset:.2em}
+.tr-more.tr-detail{border-top:1px solid var(--rule)}
+.tr-note{padding:1.65rem 0;border-top:1px solid var(--rule);margin-block:1rem 3rem}
+.tr-note strong{display:block;font-size:1.12rem}
+.tr-intro{background:linear-gradient(180deg,#fff 0%,#f1f7ff 65%,#ecf6ff);padding-block:clamp(2.25rem,4.5vw,4.4rem) clamp(3.5rem,6vw,6rem)}
+.tr-split,.tr-columns,.tr-plan{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:center;gap:clamp(2rem,5.2vw,5rem)}
+.tr-columns{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);align-items:start;gap:clamp(2rem,6.8vw,6.4rem)}
+.tr-copy h1{font-size:clamp(1.78rem,3.19vw,3.02rem);letter-spacing:0;line-height:1.55}
+.tr-copy h1+p{max-width:30em;font-size:clamp(1rem,1.32vw,1.13rem);margin-block:1.45rem 1.9rem}
+.tr-actions{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+.tr-actions .btn,.tr-cost .btn{white-space:normal;text-align:center;padding-block:.75em}
+.tr-quiz{border-radius:var(--radius);background:#fff;padding:clamp(1.35rem,2.6vw,2.45rem);box-shadow:0 18px 54px #0c367610,0 3px 12px #0c367604;border:1px solid #e4edf9}
+.tr-bar{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;color:var(--blueDeep);font-weight:800;font-size:.93rem}
+.tr-bar span{color:#4d627e;margin-left:auto;font-size:.83rem}
+.tr-quiz h2{font-size:clamp(1.08rem,1.54vw,1.36rem);line-height:1.65;margin:1.1rem 0 1.25rem;letter-spacing:.01em;text-wrap:pretty}
+.tr-choice{border:1px solid #d5e2ef;border-radius:12px;margin-top:.65rem;overflow:visible}
+.tr-choice summary,.tr-questions summary{display:flex;align-items:center;gap:.85rem;list-style:none;line-height:1.65;font-weight:700}
+.tr-choice summary::-webkit-details-marker,.tr-questions summary::-webkit-details-marker{display:none}
+.tr-choice summary{padding:.85rem .95rem;font-size:clamp(.9rem,1.16vw,1rem);border-radius:11px;letter-spacing:.01em}
+.tr-choice summary span{display:grid;place-items:center;flex:none;border-radius:50%;background:#edf5ff;width:1.8rem;height:1.8rem;color:var(--blueDeep);font-weight:800}
+.tr-choice summary:before{content:none}
+.tr-choice summary:after,.tr-questions summary:after{width:1rem;height:1rem}
+.tr-choice summary:hover{background:#f4f9ff}
+.tr-choice[open]{border-color:#dfb134;background:#fffae7}
+.tr-choice.tr-right[open]{border-color:#4c81ef;background:#f0f7ff}
+.tr-choice p{padding:0 1.15rem 1.12rem;font-size:.94rem;color:var(--copy)}
+.tr-choice p strong{display:block;margin-bottom:.28rem;color:#754800}
+.tr-right p strong{color:var(--blueDeep)}
+.tr-quiz small,.tr-cost small,.tr-area figcaption,.tr-area .tr-caption,.tr-sources p{display:block;font-size:.83rem;color:var(--sub);line-height:1.8;margin-top:1rem}
+.tr-examples>div{padding:1.3rem 1.6rem;background:#f1f7ff;border-radius:0 16px 16px 16px;margin-bottom:1rem}
+.tr-examples>div:nth-child(2){background:#fff7d5}
+.tr-examples h3,.tr-steps h3,.tr-cost h3{line-height:1.6;font-size:clamp(1.04rem,1.35vw,1.2rem)}
+.tr-examples h3{color:var(--blueDeep);font-size:.92rem}
+.tr-examples>div:nth-child(2) h3{color:#765100}
+.tr-examples>div p{margin-top:.4rem;color:var(--navy);font-weight:600}
+.tr-examples>p{font-size:.91rem}
+.tr-clip{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(1rem,4vw,5rem);margin-top:2.5rem}
+.tr-poster{display:block;position:relative}
+.tr-poster img{width:100%;border-radius:14px}
+.tr-poster span,.tr-shot span{position:absolute;bottom:1rem;left:1rem;box-shadow:0 2px 15px #0c204829;background:#fff;color:var(--blueDeep);font-size:.92rem;border-radius:2rem;padding:.5rem 1.2rem;font-weight:800}
+.tr-clip div a{display:flex;gap:1.2rem;border-bottom:1px solid var(--rule);padding:.86rem 0;font-weight:700}
+.tr-clip b,.tr-clip div a:last-child{color:var(--blueDeep)}
+.tr-ice,.tr-plan{background:#f1f8ff}
+.tr-steps{padding:0;list-style:none}
+.tr-steps li{display:flex;gap:1.2rem;border-top:1px solid #cdddeb;padding:1.55rem 0}
+.tr-steps li:first-child{border-color:var(--blue)}
+.tr-steps li:last-child{padding-bottom:0}
+.tr-steps li>span{font:700 1.28rem/1.48 Arial,sans-serif;color:var(--blue)}
+.tr-steps li p{margin-top:.5rem}
+.tr-split>div>.text-link,.tr-columns>div>.text-link,.tr-cost a{margin-top:1.2rem}
+.tr-shot{position:relative;display:block;box-shadow:0 12px 42px #0e407413;border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.tr-shot span{left:auto;right:.9rem;font-size:.84rem}
+.tr-area figcaption{text-align:center}
+.tr-plan{grid-template-columns:1.18fr 1fr;gap:clamp(1.6rem,3.4vw,3.6rem);padding:clamp(1.6rem,4vw,3.8rem);border-radius:var(--radius)}
+.tr-checks{display:grid;gap:.85rem;margin:1.3rem 0}
+.tr-checks label{cursor:pointer;display:flex;align-items:baseline;gap:.8rem;line-height:1.6;font-weight:600}
+.tr-checks input{margin:0;width:1.16rem;height:1.16rem;flex-shrink:0;position:relative;top:.21rem}
+.tr-tools{font-size:.9rem;padding-top:1rem;border-top:1px solid #ccdbea}
+.tr-tools button{font-size:.9rem;font-weight:700;color:var(--blueDeep);text-decoration:underline;text-underline-offset:4px}
+.tr-cost{background:#fff;border-radius:18px;padding:clamp(1.3rem,2.7vw,2.5rem);display:flex;flex-direction:column;align-items:center;text-align:center}
+.tr-cost p{font-weight:700;font-size:.92rem}
+.tr-cost p strong{color:var(--blue);font:700 clamp(2rem,3vw,3rem)/1.65 Arial,sans-serif}
+.tr-cost small{text-align:left}
+.tr-questions details{border-bottom:1px solid var(--rule)}
+.tr-questions details:first-child{border-top:1px solid var(--rule)}
+.tr-questions summary{padding:1.3rem 0;font-size:1.06rem}
+.tr-questions p{margin:0 0 1.5rem;padding:0 1rem 0 2.45rem}
+.tr-sources{border-block:1px solid var(--rule);padding-block:2rem;color:var(--copy);font-size:.91rem}
+.tr-sources h2{font-size:1.18rem}
+.tr-sources p{margin-top:.25rem}
+.tr-sources ul{padding-left:1.25em;margin-top:.8rem}
+.tr-sources li+li{margin-top:.38rem}
+.tr-sources a{color:var(--blueDeep);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1050px){.tr-five{grid-template-columns:1fr 1fr}.tr-bar span{width:100%}.tr-quiz{padding:1.35rem}.tr-choice summary{gap:.6rem;padding:.85rem}.tr-plan{grid-template-columns:1fr 1fr}}
+@media(max-width:880px){
+ .tr-split,.tr-columns,.tr-plan,.tr-clip{grid-template-columns:minmax(0,1fr)}
+ .tr-intro>.wrap,.p-training .tr-area,.p-training .tr-plan{max-width:650px}
+ .tr-copy h1{font-size:clamp(1.48rem,6.7vw,2.6rem)}
+ .tr-copy h1+p{max-width:none;font-size:1rem;margin-block:1rem 1.4rem}
+ .tr-quiz{padding:1.65rem}
+ .tr-bar span{width:auto}
+ .tr-area h2 br{display:none}
+ .tr-split,.tr-plan,.tr-columns{gap:1.8rem}
+ .tr-steps li{gap:1rem}
+ .tr-area h2,.tr-more h2,.tr-plan h2{font-size:clamp(1.36rem,5.2vw,1.8rem)}
+ .tr-actions .btn{min-height:3.1rem}
+}
+@media(max-width:660px){
+ .tr-links{grid-template-columns:1fr}
+ .tr-bar span{width:100%}
+ .tr-copy h1 em{display:inline;background:linear-gradient(transparent 87%,#ffda3d 87%,#ffda3d 98%,transparent 98%)}
+ .tr-copy h1 em:before{display:none}
+ .tr-intro{padding-block:2rem 2.5rem}
+ .tr-intro>.wrap{width:91%}
+ .tr-copy{padding-inline:1.6%}
+ .tr-quiz,.tr-plan,.tr-cost,.tr-examples>div{padding:1.22rem}
+ .tr-actions{gap:.75rem 1rem}
+ .tr-choice summary{padding:.75rem .62rem;gap:.55rem}
+ .tr-choice summary span{width:1.45rem;height:1.45rem;font-size:.84rem}
+ .tr-label{margin-bottom:.8rem}
+ .tr-steps li{gap:.8rem}
+ .tr-steps li>span{font-size:1.05rem}
+ .tr-steps li p,.tr-questions p,.tr-plan p,.tr-checks label{font-size:.95rem}
+ .tr-cost .btn{font-size:.95rem;padding-inline:.95rem}
+ .tr-links a{padding-block:1rem}
+ .tr-more{padding-block:2.6rem}
+ .tr-plan .tr-cost small{text-align:center}
+}
+@media print{
+ .p-training main>:not(.tr-plan,.tr-intro),.p-training .tr-quiz,.p-training .tr-actions,.p-training .tr-tools button,.p-training .tr-cost,.p-training .header,.p-training footer{display:none!important}
+ .p-training main,.p-training .tr-split,.p-training .tr-plan{display:block;overflow:visible}
+ .p-training .tr-plan{border:1px solid #bbb;padding:1.8rem;width:100%;break-inside:avoid}
+ .p-training .tr-intro{padding:1.5rem 0}
+ .tr-plan:after{content:"イロハナビ　irohanavi.jp";display:block;font-size:10pt;margin-top:1rem}
+}
