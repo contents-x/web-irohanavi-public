@@ -50,7 +50,7 @@ function showVideo(id){
   const m = movies.find(item=>item.id===id);
   if(!m) return;
   const asset='assets/'+m.id;
-  openModal('movie-dialog',m.title,`<video controls playsinline preload="metadata" src="${asset}.mp4" poster="${asset}.jpg" aria-label="${m.title}"></video>
+  openModal('movie-dialog',m.title,`<video controls playsinline preload="metadata" src="${asset}.mp4" poster="${asset}.jpg" aria-label="${m.title}"><track kind="subtitles" srclang="ja" label="日本語" src="${asset}.vtt"></video>
     <div class="player-meta"><p>${m.subtitle}</p><span>${m.length}</span></div>
     ${id==='03' && $('#quiz') && !lessonPage?'<button class="btn solid next-quiz">この動画の確認テストを受ける</button>':['01','02','03'].includes(id)?'<a class="btn solid next-lesson" href="lesson.html?video='+id+'#quiz">この動画の確認テストを受ける</a>':''}`);
   const player=$('video',body);
