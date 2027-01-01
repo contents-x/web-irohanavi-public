@@ -10,13 +10,13 @@
 <link rel="icon" href="assets/logo.svg">
 <link rel="preload" as="font" href="assets/jp-bold.woff" type="font/woff" crossorigin>
 <link rel="stylesheet" href="main.css">
-<script src="main.js" defer></script>
+<script src="main.js?v=20270101-crm1" defer></script>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="product.css">
 <link rel="stylesheet" href="portal.css">
 <script src="portal.js" defer></script>
 <script src="learning.js" defer></script>
-<script src="site.js" defer></script>
+
 <link rel="stylesheet" href="journal.css">
 <script src="journal.js" defer></script>
 <link rel="canonical" href="https://irohanavi.jp/contact.html">
@@ -80,80 +80,13 @@
   </div>
 </header>
 <main id="main">
- <nav class="crumb wrap" aria-label="パンくず"><a href="./">トップ</a><span aria-current="page">お問い合わせ・お申し込み</span></nav>
- <section class="wrap contact-layout"><div class="contact-column">
- <h1 id="contact-title">お問い合わせ</h1><p id="contact-lead">ご質問やご相談を承ります。</p>
-
- <div class="side-card"><h2>受付後の流れ</h2><ol id="contact-next"></ol></div>
- <div class="reach"><a href="mailto:office@contentsx.jp"><svg class="ic" aria-hidden="true"><use href="#talk"/></svg>office@contentsx.jp</a><a href="tel:0362610764"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>03-6261-0764</a></div>
- </div><div class="form-frame"><p id="preview-notice" hidden>確認用サイトです。入力内容は送信されません。</p>
- <form id="contact-form" method="post">
-          <fieldset>
-            <legend>ご用件をお選びください</legend>
-            <div class="topic-list">
-              <label class="topic-opt"><input type="radio" name="topic" value="video"><span><b>動画1本無料</b><small>制作のお申し込み</small></span></label>
-              <label class="topic-opt"><input type="radio" name="topic" value="meeting"><span><b>オンライン相談</b><small>30分の無料相談・お見積もり</small></span></label>
-              <label class="topic-opt"><input type="radio" name="topic" value="document"><span><b>資料を請求する</b><small>メールでお送りします</small></span></label>
-              <label class="topic-opt"><input type="radio" name="topic" value="contact" checked><span><b>その他のご相談</b><small>ご質問・ご相談</small></span></label>
-            </div>
-          </fieldset>
-
-          <div class="form-grid">
-            <label class="form-field">
-              <span class="form-label">会社名<em>必須</em></span>
-              <input type="text" name="company" maxlength="200" required autocomplete="organization">
-            </label>
-            <label class="form-field">
-              <span class="form-label">部署<em>必須</em></span>
-              <input type="text" name="department" maxlength="100" required autocomplete="organization-title" placeholder="例：総務部">
-            </label>
-            <label class="form-field">
-              <span class="form-label">お名前<em>必須</em></span>
-              <input type="text" name="fullName" maxlength="100" required autocomplete="name">
-            </label>
-            <label class="form-field">
-              <span class="form-label">メールアドレス<em>必須</em></span>
-              <input type="email" name="email" maxlength="254" required autocomplete="email">
-            </label>
-            <label class="form-field">
-              <span class="form-label">電話番号<span class="opt-tag">任意</span></span>
-              <input type="tel" name="phone" maxlength="30" autocomplete="tel">
-            </label>
-            <label class="form-field">
-              <span class="form-label">従業員数<span class="opt-tag">任意</span></span>
-              <select name="size">
-                <option value="">選んでください</option>
-                <option>15人まで</option><option>16〜30人</option>
-                <option>31〜50人</option>
-                <option>51〜100人</option>
-                <option>101〜300人</option>
-                <option>301〜1,000人</option>
-                <option>1,001人以上</option>
-              </select>
-            </label>
-            <label class="form-field is-wide">
-              <span class="form-label">お問い合わせ内容<span class="opt-tag">任意</span></span>
-              <textarea name="message" maxlength="4000" rows="4" placeholder="お問い合わせの内容をご記入ください。"></textarea>
-            </label>
-          </div>
-
-          <div class="hp-field" aria-hidden="true">
-            <label>このフィールドは空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-          </div>
-
-          <label class="consent">
-            <input type="checkbox" name="consent" value="yes" required>
-            <span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します<em class="req">必須</em></span>
-          </label>
-
-          <button class="btn solid form-submit" type="submit" disabled>送信する</button>
-          <p class="form-note">ご入力いただいた内容は、ご連絡と資料のお届けのために使います。</p>
-        </form>
-
- <section id="confirm-form" hidden tabindex="-1"><h2>入力内容の確認</h2><dl id="confirm-list"></dl>
- <p class="note" id="confirm-note" role="status"></p><div class="confirm-buttons"><button class="btn outline" id="edit-form">修正する</button><button class="btn solid" id="send-form" hidden>この内容で送信する</button></div></section>
- <section id="sent" tabindex="-1" hidden><h2>お問い合わせを受け付けました</h2><p>担当者から3営業日以内にメールでご連絡します。</p><a class="btn outline" href="./">トップページに戻る</a></section>
- </div></section>
+ <section class="wrap compact chapter" style="max-width:780px;padding-block:clamp(32px,8vw,96px)">
+  <h1 style="font-size:clamp(24px,4vw,38px)">お問い合わせ・お申し込み</h1>
+  <p style="margin:1.5rem 0">運営会社のContents X株式会社が、イロハナビ専用フォームで受け付けます。画面が切り替わらない場合は、次のボタンからお進みください。</p>
+  <a class="btn solid" id="inquiry-link" href="https://contentsx.jp/irohanavi-contact.html">イロハナビ専用フォームへ</a>
+  <p style="margin-top:2rem">メール　<a href="mailto:office@contentsx.jp">office@contentsx.jp</a><br>電話　<a href="tel:0362610764">03-6261-0764</a></p>
+  <p><a href="privacy.html">プライバシーポリシー</a></p>
+ </section>
  </main>
 <footer class="footer">
   <div class="wrap">

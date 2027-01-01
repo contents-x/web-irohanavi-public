@@ -86,15 +86,15 @@ const quizzes={
   {q:'出張の予定便が満席です。別の便なら空席があります。どうしますか？',a:['出発当日まで空席を待つ','何も言わずに予定を変える','満席だと早めに相談し、別の便も提案する'],key:2,why:'迷ったら早めに相談しましょう。困っていることと自分の案を一緒に伝えると、次の行動を決めやすくなります。',at:82}
  ],
  '02':[
-  {q:'上司の名前で「大至急」と書かれたメールが届きました。まず何を確認しますか？',a:['差出人の表示名だけ','件名の緊急度','送信元のアドレスがいつものものか'],key:2,why:'表示名は変えられます。赤ずきんは、いつものアドレスと見比べて違いに気づきました。',at:22},
+  {q:'上司の名前で「大至急」と書かれたメールが届きました。まず何を確認しますか？',a:['差出人の表示名だけ','件名の緊急度','送信元のアドレスがいつものものか'],key:2,why:'表示名は変えられます。赤ずきんは、いつものアドレスと見比べて違いに気づきました。',at:27},
   {q:'不審なメールが本物かどうか、どう確かめますか？',a:['リンクを開いて画面を確認する','社内窓口に報告し、以前から知っている番号に電話する','添付ファイルを開いて内容を確認する'],key:1,why:'リンクや添付ファイルは開かず、まず社内の窓口へ。本人に確かめるときは、前から知っている番号を使います。',at:52},
-  {q:'不審なリンクを押してしまいました。次に何をしますか？',a:['すぐに会社の決めた窓口へ報告する','メールを消して様子を見る','何か異常が出るまで待つ'],key:0,why:'押してしまったときも、すぐに報告します。早く知らせるほど、会社が対処しやすくなります。',at:97}
+  {q:'不審なリンクを押してしまいました。次に何をしますか？',a:['すぐに会社の決めた窓口へ報告する','メールを消して様子を見る','何か異常が出るまで待つ'],key:0,why:'押してしまったときも、すぐに報告します。早く知らせるほど、会社が対処しやすくなります。',at:112}
  ],
  '03':[
   {q:'経費は、使った日からいつまでに申請しますか？',a:['7日以内','30日以内','60日以内'],key:1,why:'動画の規程第3条では、使った日から30日以内です。ため込まず、その週のうちに申請すると安心です。',at:13},
   {q:'領収書をなくしたら、どうしますか？',a:['金額だけを口頭で伝える','何も添付せず申請する','支払証明書を書き、上司の確認を受ける'],key:2,why:'第5条では、支払証明書に日付や金額、支払先などを書き、上司に確認してもらいます。',at:31},
   {q:'支払証明書に残す内容として、最も適切なのはどれですか？',a:['会計をした日付、金額、支払先','会計をした曜日だけ','領収書をなくした理由だけ'],key:0,why:'あとから取引の内容を確認できるよう、日付や金額、支払先などを記録します。',at:31},
-  {q:'取引先との会食で2万円かかりそうです。必要な手続きは？',a:['事前に上司の承認を得る','会食後に上司へ連絡する','領収書をもらえば承認は不要'],key:0,why:'第7条では、1万円以上の支出は事前の承認が必要です。金額がわかった時点で上司に相談しましょう。',at:55}
+  {q:'取引先との会食で2万円かかりそうです。必要な手続きは？',a:['事前に上司の承認を得る','会食後に上司へ連絡する','領収書をもらえば承認は不要'],key:0,why:'第7条では、1万円以上の支出は事前の承認が必要です。金額がわかった時点で上司に相談しましょう。',at:56}
 ]};
 const quizTopics={
   '01':['仕事の頼み方','変更時の連絡先','早めの相談'],
@@ -227,3 +227,42 @@ if (document.querySelector('main .hero #title')) {
   followOldLink();
   window.addEventListener('hashchange',followOldLink);
 }
+
+// 申込までの同一タブ内の経路。閲覧したURLのクエリや個人情報は保存しない。
+(()=>{
+  if(!['https://irohanavi.jp','https://www.irohanavi.jp'].includes(location.origin))return;
+  const key='iroha-entry-v1', q=new URLSearchParams(location.search);
+  const clean=p=>typeof p==='string'&&/^\/(?:[a-z0-9-]+\.html)?$/.test(p)?p:null;
+  const tag=v=>typeof v==='string'&&/^[a-zA-Z0-9_.-]{1,64}$/.test(v)?v:null;
+  const link=document.getElementById('inquiry-link');
+  let via,prev={};
+  try{if(document.referrer)via=new URL(document.referrer)}catch{}
+  try{prev=JSON.parse(sessionStorage.getItem(key))||{}}catch{}
+  const internal=via&&via.origin===location.origin;
+  const outside=via&&!internal;
+  const path=clean(location.pathname);
+  const ttl=Date.now()-Number(prev.time);
+  if(outside||q.has('utm_source')||!Number.isFinite(ttl)||ttl<0||ttl>1800000)prev={};
+  const first=clean(prev.entry)||(internal&&clean(via.pathname))||path;
+  const host=outside?via.hostname.replace(/^www\./,''):'';
+  const known=['google.com','google.co.jp','bing.com','search.yahoo.co.jp','chatgpt.com','chat.openai.com','gemini.google.com','perplexity.ai','claude.ai','copilot.microsoft.com','contentsx.jp'];
+  const entry={time:Date.now(),entry:first,from:path};
+  for(const k of ['utm_source','utm_medium','utm_campaign']) entry[k]=tag(q.get(k))||tag(prev[k]);
+  if(!entry.utm_source&&known.includes(host))entry.utm_source=host;
+  if(!link){try{sessionStorage.setItem(key,JSON.stringify(entry))}catch{} return}
+  const to=new URL('https://contentsx.jp/irohanavi-contact.html');
+  const source=q.get('source');
+  if(['contact','video','trial','meeting','estimate','document'].includes(source))to.searchParams.set('source',source);
+  if(source==='estimate')for(const k of ['people','months','files']){
+    const v=q.get(k);
+    if(v!==null&&/^\d{1,6}$/.test(v))to.searchParams.set(k,v);
+  }
+  const info=new URLSearchParams();
+  const from=(internal&&clean(via.pathname))||clean(prev.from);
+  if(first)info.set('entry',first);
+  if(from)info.set('from',from);
+  for(const k of ['utm_source','utm_medium','utm_campaign'])if(entry[k])info.set(k,entry[k]);
+  to.hash=info.toString();
+  link.href=to.href;
+  location.replace(to.href);
+})();
