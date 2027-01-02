@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://irohanavi.jp/</loc><lastmod>2027-01-01</lastmod>
+    <loc>https://irohanavi.jp/</loc><lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/home.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/portal-home.webp</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/portal-learn.webp</image:loc></image:image>
@@ -15,7 +15,7 @@
     <image:image><image:loc>https://irohanavi.jp/assets/screens/learn.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://irohanavi.jp/portal.html</loc><lastmod>2027-01-01</lastmod>
+    <loc>https://irohanavi.jp/portal.html</loc><lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/search.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/compare.jpg</image:loc></image:image>
     <image:image><image:loc>https://irohanavi.jp/assets/screens/learn.jpg</image:loc></image:image>
@@ -33,7 +33,7 @@
     <loc>https://irohanavi.jp/scenes.html</loc><lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://irohanavi.jp/movies.html</loc><lastmod>2027-01-01</lastmod>
+    <loc>https://irohanavi.jp/movies.html</loc><lastmod>2027-01-02</lastmod>
     <image:image><image:loc>https://irohanavi.jp/assets/01.jpg</image:loc></image:image>
   <image:image><image:loc>https://irohanavi.jp/assets/02.jpg</image:loc></image:image>
   <image:image><image:loc>https://irohanavi.jp/assets/03.jpg</image:loc></image:image>
